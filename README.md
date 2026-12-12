@@ -4,10 +4,7 @@
 [![Code licence: MIT](https://img.shields.io/badge/code%20licence-MIT-blue.svg)](LICENSE)
 [![Data licence: CC BY 4.0](https://img.shields.io/badge/data%20licence-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 
-Code, derived data and verification records for the article
-
-> **Integrating semantic BIM and physics-checked AI optimisation for verification-gated design of adaptive solar façades in low-carbon buildings**
-> Oriah Mudondo, Chunyan Yuan, Chen Nan, Bai Jiayi, Wei Zhaoxuan. Chang'an University, Xi'an, China. Submitted to *Automation in Construction*.
+Code, derived data and verification records for verification-gated semantic BIM design of adaptive solar façades.
 
 ## Overview
 
