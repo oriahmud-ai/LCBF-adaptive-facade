@@ -1,0 +1,5 @@
+tool or data,planned,used,status,note
+Stata,18,StataMP 18 on author PC,ran 2026-12-12 (v3 do-file),verification/results_v3/results_stata_v3_log.txt; 66 comparisons agree
+MATLAB,R2026a,R2026a on author PC,ran 2026-12-12 (run_all_v3),verification/results_v3/results_matlab_v3_log.txt; 48 comparisons agree (max rel. diff 0.0012)
+Revit / authoring tool,native re-import of written IFC,not available,not run,IFC4 re-import tested with IfcOpenShell only
+OSTI DOI 10.11578/dc.20230814.6,DOI check,osti.gov not reachable,not verified,authors to confirm

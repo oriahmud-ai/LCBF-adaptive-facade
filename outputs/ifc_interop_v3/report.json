@@ -1,0 +1,883 @@
+[
+ {
+  "model": "Ifc4_SampleHouse",
+  "sha256": "7606dc4e96b538d6fe7f2fa76655f26186d64d0226f8a10fbc141b9f2cd6cbfe",
+  "bytes": 2273870,
+  "authoring_tool": "Xbim version 4.0.0.0 | Xbim File Processor version 4.0.0.0",
+  "schema": "IFC4",
+  "entities": 47309,
+  "validation_input": {
+   "n_issues": 15,
+   "kinds": {
+    "With inverse": 15
+   },
+   "t_s": 0.98
+  },
+  "validation_output": {
+   "n_issues": 15,
+   "kinds": {
+    "With inverse": 15
+   },
+   "t_s": 0.94
+  },
+  "import_summary": {
+   "model": "Ifc4_SampleHouse",
+   "schema": "IFC4",
+   "unit_scale": 0.001,
+   "true_north_deg": 3.5082387819463323e-15,
+   "true_north_present": true,
+   "habitable_storeys": [
+    "Ground Floor"
+   ],
+   "z_bot": 0.0,
+   "z_top": 2.5,
+   "n_walls": 5,
+   "n_ext_walls": 3,
+   "ext_method": {
+    "Pset_WallCommon.IsExternal": 5
+   },
+   "n_curtain": 2,
+   "n_curtain_geom": 2,
+   "n_windows": 4,
+   "n_windows_geom": 4,
+   "window_host_found": 4,
+   "window_nearest_wall": 0,
+   "n_spaces": 4,
+   "n_habitable_spaces": 3,
+   "floor_area": 76.10511250000015,
+   "floor_area_source": "IfcSpace geometry (habitable spaces)",
+   "n_floors": 1,
+   "envelope_height": 2.5,
+   "storey_height": 2.5,
+   "rect_L": 14.164908657546718,
+   "rect_W": 6.12030541254119,
+   "rect_area": 86.69356712493473,
+   "hull_area": 71.93305000000049,
+   "rect_theta_deg": -0.18802099939580016,
+   "minrect_theta_deg": 0.0,
+   "minrect_area": 86.14305000000056,
+   "wall_area": {
+    "N": 34.99277506081925,
+    "E": 14.50503428917907,
+    "S": 34.63773043782695,
+    "W": 14.13750619847387
+   },
+   "win_area": {
+    "W": 14.13750619847387,
+    "S": 14.50060954765868,
+    "N": 6.752071219312766
+   },
+   "t_import_s": 0.44316822699988734,
+   "wwr": {
+    "N": 0.1929561518792756,
+    "E": 0.0,
+    "S": 0.4186362490950893,
+    "W": 1.0
+   }
+  },
+  "U_declared": {
+   "wall": {
+    "n_declared": 5,
+    "n_plausible": 5,
+    "median": 0.235926059936681,
+    "declared_range": [
+     0.235926059936681,
+     0.350997935306263
+    ]
+   },
+   "window": {
+    "n_declared": 4,
+    "n_plausible": 4,
+    "median": 5.5617,
+    "declared_range": [
+     5.5617,
+     5.5617
+    ]
+   },
+   "roof": {
+    "n_declared": 1,
+    "n_plausible": 0,
+    "median": null,
+    "declared_range": [
+     7.80566404478139,
+     7.80566404478139
+    ]
+   },
+   "ground": {
+    "n_declared": 2,
+    "n_plausible": 1,
+    "median": 0.117437608263296,
+    "declared_range": [
+     0.117437608263296,
+     6.33939393939394
+    ]
+   }
+  },
+  "provenance": {
+   "north_axis_rule": "C (IFC TrueNorth minus long-edge angle of the minimum-area rectangle)",
+   "floors": "P (IFC habitable storeys)",
+   "storey_h": "R (IFC storey elevations)",
+   "L": "R (IFC min-area rectangle)",
+   "W": "R (IFC floor area / L)",
+   "north_axis": "P (IFC TrueNorth)",
+   "wwr_N": "C (IFC glazed area facing S / rectangle facade area)",
+   "wwr_E": "C (IFC glazed area facing W / rectangle facade area)",
+   "wwr_S": "C (IFC glazed area facing N / rectangle facade area)",
+   "wwr_W": "C (IFC glazed area facing E / rectangle facade area)",
+   "U_wall": "P (IFC ThermalTransmittance, median of 5 plausible of 5 declared)",
+   "U_roof": "A (IFC values [7.80566404478139, 7.80566404478139] outside plausible range -> host default 3.38)",
+   "U_ground": "P (IFC ThermalTransmittance, median of 1 plausible of 2 declared)",
+   "U_window": "P (IFC ThermalTransmittance, median of 4 plausible of 4 declared)",
+   "g_window": "A (missing in IFC -> host default)",
+   "vt_window": "A (missing in IFC -> host default)",
+   "infiltration_ach": "A (missing in IFC -> host default)",
+   "equip_w_m2": "A (missing in IFC -> host default)",
+   "lights_w_m2": "A (missing in IFC -> host default)",
+   "people_m2": "A (missing in IFC -> host default)",
+   "heat_cop": "A (missing in IFC -> host default)",
+   "cool_cop": "A (missing in IFC -> host default)",
+   "construction": "R (insulated concrete layer set; tuning layer matched to the declared U)"
+  },
+  "abstraction_loss": {
+   "floor_area_rel": 0.0,
+   "wall_area_rel": {
+    "N": 0.01198809132223552,
+    "E": -0.07397800368783561,
+    "S": 0.022361199658566144,
+    "W": -0.04990451494960491
+   },
+   "window_area_rel": {
+    "W": -0.14491406345464442,
+    "S": 0.0,
+    "N": 1.3154162491054487e-16
+   },
+   "total_wall_rel": -0.005948132314562284,
+   "total_window_rel": -0.057889591607312725,
+   "rect_vs_hull_area": 1.2051979879197967
+  },
+  "b_dict": {
+   "L": 14.164908657546718,
+   "W": 5.3727923236168,
+   "floors": 1,
+   "storey_h": 2.5,
+   "wwr": {
+    "N": 0.4094797897601156,
+    "E": 0.9,
+    "S": 0.19067037797565825,
+    "W": 0.0
+   },
+   "north_axis": 180.1880209993958,
+   "gfa": 76.10511250000015
+  },
+  "D0": {
+   "WLC": 3617.1709177871157,
+   "LCC": 321.569014455872,
+   "upfront": 0.0,
+   "B6": 3617.1709177871157,
+   "UDI": 0.5438637424171722,
+   "overheat_h": 3084.0,
+   "fglare": 0.13474101726551563
+  },
+  "eplus_D0": {
+   "heat_kwh_m2": 122.93388039142975,
+   "cool_kwh_m2": 105.53431525822441,
+   "rc_heat_kwh_m2": 134.0354652889914,
+   "rc_cool_kwh_m2": 79.55272864953228,
+   "warnings": [
+    2,
+    0
+   ],
+   "n_surfaces": 12,
+   "n_windows": 4,
+   "timestep_per_h": 20,
+   "first_attempt_error": "EnergyPlus failed:    ** Severe  ** CalcHeatBalanceInsideSurf: The temperature of 64191.06 C for zone=\"F1_N\", for surface=\"F1_N_W0\"\n   **  Fatal  ** Program terminates due to preceding condition."
+  },
+  "radiance_D0": {
+   "oconv_ok": true,
+   "n_points": 18,
+   "lux_median": 1249.3725749999999,
+   "lux_min": 605.739511,
+   "lux_max": 3314.33634,
+   "scene_bytes": 1936
+  },
+  "structure": {
+   "section": "RHS120x50x2",
+   "util_uls": 0.5003373848296403,
+   "util_sls": 0.4749344226011916,
+   "beta": 4.071979603428816
+  },
+  "optimum": {
+   "x": {
+    "ec": 0,
+    "g1": 92.77038623305737,
+    "g2": 788.3145308965993,
+    "louvre": 0,
+    "hood": 1.1405857206114056,
+    "roof_pv": 0.9896412082937802,
+    "bipv": 0.49999812874087424,
+    "wall_ins": 0.0,
+    "roof_ins": 0.015755497653600903,
+    "new_window": 0,
+    "m_al": 1,
+    "m_pv": 1,
+    "m_ins": 1
+   },
+   "r": {
+    "WLC": 2531.7281134733016,
+    "LCC": 411.6004926131317,
+    "upfront": 142.15486570964407,
+    "B6": 2235.430963763534,
+    "UDI": 0.6635557629491368,
+    "overheat_h": 3082.5,
+    "fglare": 0.09122725151656556,
+    "L1": 0.0
+   }
+  },
+  "optimiser": {
+   "algorithm": "DE (pymoo)",
+   "evaluations": 1200,
+   "seed": 1,
+   "surrogate": false
+  },
+  "migration": null,
+  "n_new_elements": 5,
+  "roundtrip": {
+   "guids_orig": 1111,
+   "guids_preserved": 1111,
+   "guids_lost": 0,
+   "guids_added": 25,
+   "classes_changed": {
+    "IfcPropertySet": [
+     465,
+     475
+    ],
+    "IfcRelDefinesByProperties": [
+     414,
+     424
+    ]
+   },
+   "props_orig": 2692,
+   "props_changed_or_lost": 0,
+   "props_changed_examples": [],
+   "geom_elements": 15,
+   "geom_common": 15,
+   "geom_max_rel_area": 0.0,
+   "geom_max_rel_vol": 0.0,
+   "lcbf_vector_errors": 0,
+   "lcbf_result_max_rel_err": 0.0,
+   "reimport_abs_diff": {
+    "rect_L": 0.0,
+    "rect_W": 0.0,
+    "floor_area": 0.0,
+    "envelope_height": 0.0,
+    "n_floors": 0.0,
+    "wwr_N": 0.0,
+    "wwr_E": 0.0,
+    "wwr_S": 0.0,
+    "wwr_W": 0.0
+   },
+   "U_reimport_equal": true
+  },
+  "timing_s": {
+   "parse_s": 0.048,
+   "import_s": 0.443,
+   "context_s": 1.009,
+   "fast_eval_s": 0.187,
+   "idf_write_s": 0.02,
+   "eplus_run_s": 4.428,
+   "radiance_s": 0.465,
+   "structure_s": 0.035,
+   "optimise_s": 11.287,
+   "writeback_s": 0.5,
+   "roundtrip_s": 2.307
+  }
+ },
+ {
+  "model": "Ifc4_Revit_ARC",
+  "sha256": "c4dd3612f126a0ca5a57f0e75d28f3e5da62751def85a452d849883c2892b518",
+  "bytes": 13646137,
+  "authoring_tool": "21.0.0.383 - Exporter 21.0.0.383 - Alternate UI 21.0.0.383 | The EXPRESS Data Manager Version 5.02.0100.07 : 28 Aug 2013",
+  "schema": "IFC4",
+  "entities": 123939,
+  "validation_input": {
+   "n_issues": 4,
+   "kinds": {
+    "With attribute": 4
+   },
+   "t_s": 3.69
+  },
+  "validation_output": {
+   "n_issues": 4,
+   "kinds": {
+    "With attribute": 4
+   },
+   "t_s": 3.69
+  },
+  "import_summary": {
+   "model": "Ifc4_Revit_ARC",
+   "schema": "IFC4",
+   "unit_scale": 0.001,
+   "true_north_deg": 3.5082387819463323e-15,
+   "true_north_present": true,
+   "habitable_storeys": [
+    "Level 1 Living Rm.",
+    "Level 2"
+   ],
+   "z_bot": -0.55,
+   "z_top": 6.0,
+   "n_walls": 47,
+   "n_ext_walls": 28,
+   "ext_method": {
+    "Pset_WallCommon.IsExternal": 47
+   },
+   "n_curtain": 9,
+   "n_curtain_geom": 9,
+   "n_windows": 17,
+   "n_windows_geom": 17,
+   "window_host_found": 11,
+   "window_nearest_wall": 6,
+   "n_spaces": 0,
+   "n_habitable_spaces": 0,
+   "floor_area": 879.090894453446,
+   "floor_area_source": "IfcSlab FLOOR geometry inside the envelope hull (no IfcSpace)",
+   "n_floors": 2,
+   "envelope_height": 6.55,
+   "storey_height": 3.275,
+   "rect_L": 40.46370392318518,
+   "rect_W": 36.98897571859182,
+   "rect_area": 1496.710961898985,
+   "hull_area": 1074.6373886159895,
+   "rect_theta_deg": 127.19414066382998,
+   "minrect_theta_deg": 95.35406183476394,
+   "minrect_area": 1324.844404515992,
+   "wall_area": {
+    "E": 123.1724731186222,
+    "W": 188.447883280781,
+    "S": 405.65504582655575,
+    "N": 107.9220439399293
+   },
+   "win_area": {
+    "S": 117.30274816573086,
+    "W": 30.108736265092585,
+    "E": 26.91999999999954
+   },
+   "t_import_s": 0.9934904130000177,
+   "wwr": {
+    "N": 0.0,
+    "E": 0.2185553258646843,
+    "S": 0.2891687145828959,
+    "W": 0.15977221787220386
+   }
+  },
+  "U_declared": {
+   "wall": {
+    "n_declared": 12,
+    "n_plausible": 8,
+    "median": 0.75,
+    "declared_range": [
+     0.0961538461538461,
+     47.5454545454546
+    ]
+   },
+   "window": {
+    "n_declared": 2,
+    "n_plausible": 2,
+    "median": 3.6886,
+    "declared_range": [
+     3.6886,
+     3.6886
+    ]
+   },
+   "roof": {
+    "n_declared": 1,
+    "n_plausible": 1,
+    "median": 1.17399157134256,
+    "declared_range": [
+     1.17399157134256,
+     1.17399157134256
+    ]
+   },
+   "ground": {
+    "n_declared": 4,
+    "n_plausible": 1,
+    "median": 0.608392189447445,
+    "declared_range": [
+     0.608392189447445,
+     6.97333333333333
+    ]
+   }
+  },
+  "provenance": {
+   "north_axis_rule": "C (IFC TrueNorth minus long-edge angle of the minimum-area rectangle)",
+   "floors": "P (IFC habitable storeys)",
+   "storey_h": "R (IFC storey elevations)",
+   "L": "R (IFC min-area rectangle)",
+   "W": "R (IFC floor area / L)",
+   "north_axis": "P (IFC TrueNorth)",
+   "wwr_N": "C (IFC glazed area facing N / rectangle facade area)",
+   "wwr_E": "C (IFC glazed area facing E / rectangle facade area)",
+   "wwr_S": "C (IFC glazed area facing S / rectangle facade area)",
+   "wwr_W": "C (IFC glazed area facing W / rectangle facade area)",
+   "U_wall": "P (IFC ThermalTransmittance, median of 8 plausible of 12 declared)",
+   "U_roof": "P (IFC ThermalTransmittance, median of 1 plausible of 1 declared)",
+   "U_ground": "P (IFC ThermalTransmittance, median of 1 plausible of 4 declared)",
+   "U_window": "P (IFC ThermalTransmittance, median of 2 plausible of 2 declared)",
+   "g_window": "A (missing in IFC -> host default)",
+   "vt_window": "A (missing in IFC -> host default)",
+   "infiltration_ach": "A (missing in IFC -> host default)",
+   "equip_w_m2": "A (missing in IFC -> host default)",
+   "lights_w_m2": "A (missing in IFC -> host default)",
+   "people_m2": "A (missing in IFC -> host default)",
+   "heat_cop": "A (missing in IFC -> host default)",
+   "cool_cop": "A (missing in IFC -> host default)",
+   "construction": "R (insulated concrete layer set; tuning layer matched to the declared U)"
+  },
+  "abstraction_loss": {
+   "floor_area_rel": 0.0,
+   "wall_area_rel": {
+    "E": -0.42234865313553765,
+    "W": -0.6224380780781354,
+    "S": -0.3466437471353831,
+    "N": 1.455821359762106
+   },
+   "window_area_rel": {
+    "S": 0.0,
+    "W": 0.0,
+    "E": 1.3197301927193767e-16
+   },
+   "total_wall_rel": -0.18519378058550504,
+   "total_window_rel": 1.6303256708447357e-16,
+   "rect_vs_hull_area": 1.3927590625025417
+  },
+  "b_dict": {
+   "L": 40.46370392318518,
+   "W": 10.862709159328075,
+   "floors": 2,
+   "storey_h": 3.275,
+   "wwr": {
+    "N": 0.0,
+    "E": 0.3783516251645912,
+    "S": 0.4425896489320277,
+    "W": 0.423168250280462
+   },
+   "north_axis": 322.80585933617,
+   "gfa": 879.090894453446
+  },
+  "D0": {
+   "WLC": 2694.5293938551727,
+   "LCC": 239.5455402296756,
+   "upfront": 0.0,
+   "B6": 2694.5293938551727,
+   "UDI": 0.6306579561362576,
+   "overheat_h": 3318.75,
+   "fglare": 0.13719085394307046
+  },
+  "eplus_D0": {
+   "heat_kwh_m2": 80.26001151273275,
+   "cool_kwh_m2": 53.30515848870827,
+   "rc_heat_kwh_m2": 50.43965993235695,
+   "rc_cool_kwh_m2": 37.878571866663066,
+   "warnings": [
+    2,
+    0
+   ],
+   "n_surfaces": 24,
+   "n_windows": 10,
+   "timestep_per_h": 4,
+   "first_attempt_error": null
+  },
+  "radiance_D0": {
+   "oconv_ok": true,
+   "n_points": 18,
+   "lux_median": 63.1576754,
+   "lux_min": 3.34066874,
+   "lux_max": 2401.38179,
+   "scene_bytes": 1956
+  },
+  "structure": {
+   "section": "RHS140x50x2",
+   "util_uls": 0.5103861167719453,
+   "util_sls": 0.32681999406507184,
+   "beta": 4.008059177613357
+  },
+  "optimum": {
+   "x": {
+    "ec": 0,
+    "g1": 206.02716486149504,
+    "g2": 325.5787626574271,
+    "louvre": 0,
+    "hood": 1.1820597290510313,
+    "roof_pv": 0.9992588666550705,
+    "bipv": 0.15313767791788666,
+    "wall_ins": 0.01283635435720137,
+    "roof_ins": 0.07034071134459348,
+    "new_window": 0,
+    "m_al": 1,
+    "m_pv": 1,
+    "m_ins": 1
+   },
+   "r": {
+    "WLC": 1975.223690124591,
+    "LCC": 280.05859482904805,
+    "upfront": 69.81902687061029,
+    "B6": 1830.7482669945955,
+    "UDI": 0.7019365375641624,
+    "overheat_h": 3291.75,
+    "fglare": 0.07652823145123658,
+    "L1": 0.0
+   }
+  },
+  "optimiser": {
+   "algorithm": "DE (pymoo)",
+   "evaluations": 1200,
+   "seed": 1,
+   "surrogate": false
+  },
+  "migration": null,
+  "n_new_elements": 18,
+  "roundtrip": {
+   "guids_orig": 4712,
+   "guids_preserved": 4712,
+   "guids_lost": 0,
+   "guids_added": 90,
+   "classes_changed": {
+    "IfcPropertySet": [
+     1600,
+     1636
+    ],
+    "IfcRelDefinesByProperties": [
+     1409,
+     1445
+    ]
+   },
+   "props_orig": 3929,
+   "props_changed_or_lost": 0,
+   "props_changed_examples": [],
+   "geom_elements": 116,
+   "geom_common": 116,
+   "geom_max_rel_area": 0.0,
+   "geom_max_rel_vol": 0.0,
+   "lcbf_vector_errors": 0,
+   "lcbf_result_max_rel_err": 0.0,
+   "reimport_abs_diff": {
+    "rect_L": 0.0,
+    "rect_W": 0.0,
+    "floor_area": 0.0,
+    "envelope_height": 0.0,
+    "n_floors": 0.0,
+    "wwr_N": 0.0,
+    "wwr_E": 0.0,
+    "wwr_S": 5.551115123125783e-17,
+    "wwr_W": 2.7755575615628914e-17
+   },
+   "U_reimport_equal": true
+  },
+  "timing_s": {
+   "parse_s": 0.202,
+   "import_s": 0.993,
+   "context_s": 0.879,
+   "fast_eval_s": 0.014,
+   "idf_write_s": 0.019,
+   "eplus_run_s": 1.861,
+   "radiance_s": 0.493,
+   "structure_s": 0.057,
+   "optimise_s": 17.119,
+   "writeback_s": 2.225,
+   "roundtrip_s": 2.954
+  }
+ },
+ {
+  "model": "Ifc2x3_Duplex_Architecture",
+  "sha256": "b347a2c8aa8fff6db896a4417a9c50c22ac0ccd7c5cfc22b99b8d29336c606ed",
+  "bytes": 2380763,
+  "authoring_tool": "20100326_1700 | Autodesk Revit Architecture 2011 - 1.0",
+  "schema": "IFC2X3",
+  "entities": 38898,
+  "validation_input": {
+   "n_issues": 0,
+   "kinds": {},
+   "t_s": 0.78
+  },
+  "validation_output": {
+   "n_issues": 28,
+   "kinds": {
+    "Attribute not optional": 28
+   },
+   "t_s": 0.92
+  },
+  "import_summary": {
+   "model": "Ifc2x3_Duplex_Architecture",
+   "schema": "IFC2X3",
+   "unit_scale": 1.0,
+   "true_north_deg": 0.0,
+   "true_north_present": false,
+   "habitable_storeys": [
+    "Level 1",
+    "Level 2"
+   ],
+   "z_bot": 0.0,
+   "z_top": 6.00000000000039,
+   "n_walls": 57,
+   "n_ext_walls": 12,
+   "ext_method": {
+    "Pset_WallCommon.IsExternal": 36
+   },
+   "n_curtain": 0,
+   "n_curtain_geom": 0,
+   "n_windows": 24,
+   "n_windows_geom": 24,
+   "window_host_found": 22,
+   "window_nearest_wall": 2,
+   "n_spaces": 21,
+   "n_habitable_spaces": 20,
+   "floor_area": 226.81560999999925,
+   "floor_area_source": "IfcSpace geometry (habitable spaces)",
+   "n_floors": 2,
+   "envelope_height": 6.00000000000039,
+   "storey_height": 3.000000000000195,
+   "rect_L": 17.810235819715928,
+   "rect_W": 8.82072271824736,
+   "rect_area": 157.09915171231117,
+   "hull_area": 156.64000000000004,
+   "rect_theta_deg": 90.0667228341686,
+   "minrect_theta_deg": 90.0,
+   "minrect_area": 156.64000000000007,
+   "wall_area": {
+    "W": 159.57770316020043,
+    "N": 64.54179500000262,
+    "E": 105.50730000000343,
+    "S": 63.24909500000241
+   },
+   "win_area": {
+    "N": 20.5220402000314,
+    "S": 20.5220402000314,
+    "E": 11.912862999999968,
+    "W": 11.912862999999966
+   },
+   "t_import_s": 0.684467960999882,
+   "wwr": {
+    "N": 0.317965129417776,
+    "E": 0.11291031994942133,
+    "S": 0.32446377612249816,
+    "W": 0.07465242802774655
+   }
+  },
+  "U_declared": {
+   "wall": {
+    "n_declared": 0,
+    "n_plausible": 0,
+    "median": null,
+    "declared_range": null
+   },
+   "window": {
+    "n_declared": 0,
+    "n_plausible": 0,
+    "median": null,
+    "declared_range": null
+   },
+   "roof": {
+    "n_declared": 0,
+    "n_plausible": 0,
+    "median": null,
+    "declared_range": null
+   },
+   "ground": {
+    "n_declared": 0,
+    "n_plausible": 0,
+    "median": null,
+    "declared_range": null
+   }
+  },
+  "provenance": {
+   "north_axis_rule": "C (IFC TrueNorth minus long-edge angle of the minimum-area rectangle)",
+   "floors": "P (IFC habitable storeys)",
+   "storey_h": "R (IFC storey elevations)",
+   "L": "R (IFC min-area rectangle)",
+   "W": "R (IFC floor area / L)",
+   "north_axis": "A (IFC TrueNorth absent -> 0)",
+   "wwr_N": "C (IFC glazed area facing W / rectangle facade area)",
+   "wwr_E": "C (IFC glazed area facing N / rectangle facade area)",
+   "wwr_S": "C (IFC glazed area facing E / rectangle facade area)",
+   "wwr_W": "C (IFC glazed area facing S / rectangle facade area)",
+   "U_wall": "A (missing in IFC -> host default 1.95)",
+   "U_roof": "A (missing in IFC -> host default 3.38)",
+   "U_ground": "A (missing in IFC -> host default 0.6)",
+   "U_window": "A (missing in IFC -> host default 5.7)",
+   "g_window": "A (missing in IFC -> host default)",
+   "vt_window": "A (missing in IFC -> host default)",
+   "infiltration_ach": "A (missing in IFC -> host default)",
+   "equip_w_m2": "A (missing in IFC -> host default)",
+   "lights_w_m2": "A (missing in IFC -> host default)",
+   "people_m2": "A (missing in IFC -> host default)",
+   "heat_cop": "A (missing in IFC -> host default)",
+   "cool_cop": "A (missing in IFC -> host default)",
+   "construction": "R (insulated concrete layer set; tuning layer matched to the declared U)"
+  },
+  "abstraction_loss": {
+   "floor_area_rel": 1.2530755458323217e-16,
+   "wall_area_rel": {
+    "W": -0.3303487091111714,
+    "N": -0.4080520979157325,
+    "E": 0.01283432443346617,
+    "S": -0.39595372634180837
+   },
+   "window_area_rel": {
+    "N": 0.0,
+    "S": 0.0,
+    "E": 0.0,
+    "W": 0.0
+   },
+   "total_wall_rel": -0.26151338073496466,
+   "total_window_rel": 0.0,
+   "rect_vs_hull_area": 1.0029312545474407
+  },
+  "b_dict": {
+   "L": 17.810235819715928,
+   "W": 6.367563357833657,
+   "floors": 2,
+   "storey_h": 3.000000000000195,
+   "wwr": {
+    "N": 0.11147955517066253,
+    "E": 0.5371505301365384,
+    "S": 0.11147955517066256,
+    "W": 0.5371505301365384
+   },
+   "north_axis": 269.9332771658314,
+   "gfa": 226.81560999999925
+  },
+  "D0": {
+   "WLC": 3494.6902321591483,
+   "LCC": 310.6803961786466,
+   "upfront": 0.0,
+   "B6": 3494.6902321591483,
+   "UDI": 0.7109192720485301,
+   "overheat_h": 2363.5,
+   "fglare": 0.08877741483901073
+  },
+  "eplus_D0": {
+   "heat_kwh_m2": 149.44560034232236,
+   "cool_kwh_m2": 81.9825057975744,
+   "rc_heat_kwh_m2": 144.82368723686614,
+   "rc_cool_kwh_m2": 57.72612334517739,
+   "warnings": [
+    2,
+    0
+   ],
+   "n_surfaces": 24,
+   "n_windows": 12,
+   "timestep_per_h": 4,
+   "first_attempt_error": null
+  },
+  "radiance_D0": {
+   "oconv_ok": true,
+   "n_points": 18,
+   "lux_median": 583.3788015,
+   "lux_min": 260.480626,
+   "lux_max": 27605.9395,
+   "scene_bytes": 2410
+  },
+  "structure": {
+   "section": "RHS120x50x2",
+   "util_uls": 0.5415919848956059,
+   "util_sls": 0.35996235839931245,
+   "beta": 3.8189927889948274
+  },
+  "optimum": {
+   "x": {
+    "ec": 0,
+    "g1": 133.1220392748321,
+    "g2": 370.58410707101484,
+    "louvre": 0,
+    "hood": 1.1960271912732061,
+    "roof_pv": 0.9998302229265146,
+    "bipv": 0.35835169100044567,
+    "wall_ins": 0.01220429514077042,
+    "roof_ins": 0.054907141138911035,
+    "new_window": 0,
+    "m_al": 1,
+    "m_pv": 1,
+    "m_ins": 1
+   },
+   "r": {
+    "WLC": 2404.560843598212,
+    "LCC": 373.92310412063,
+    "upfront": 77.47266232592,
+    "B6": 2250.441526493196,
+    "UDI": 0.7666822211852543,
+    "overheat_h": 2357.25,
+    "fglare": 0.03114792347176855,
+    "L1": 0.0
+   }
+  },
+  "optimiser": {
+   "algorithm": "DE (pymoo)",
+   "evaluations": 1200,
+   "seed": 1,
+   "surrogate": false
+  },
+  "migration": {
+   "guids_orig": 3893,
+   "guids_preserved": 3893,
+   "props_orig": 13455,
+   "props_lost": 0,
+   "props_changed": 0,
+   "props_lost_examples": [],
+   "geom_elements": 116,
+   "geom_common": 116,
+   "geom_max_rel_vol": 0.0,
+   "class_renames": {}
+  },
+  "n_new_elements": 25,
+  "roundtrip": {
+   "guids_orig": 3893,
+   "guids_preserved": 3893,
+   "guids_lost": 0,
+   "guids_added": 125,
+   "classes_changed": {
+    "IfcPropertySet": [
+     1459,
+     1509
+    ],
+    "IfcRelDefinesByProperties": [
+     1480,
+     1530
+    ]
+   },
+   "props_orig": 13455,
+   "props_changed_or_lost": 0,
+   "props_changed_examples": [],
+   "geom_elements": 116,
+   "geom_common": 116,
+   "geom_max_rel_area": 0.0,
+   "geom_max_rel_vol": 0.0,
+   "lcbf_vector_errors": 0,
+   "lcbf_result_max_rel_err": 0.0,
+   "reimport_abs_diff": {
+    "rect_L": 0.0,
+    "rect_W": 0.0,
+    "floor_area": 5.684341886080802e-14,
+    "envelope_height": 0.0,
+    "n_floors": 0.0,
+    "wwr_N": 5.551115123125783e-17,
+    "wwr_E": 0.0,
+    "wwr_S": 0.0,
+    "wwr_W": 1.3877787807814457e-17
+   },
+   "U_reimport_equal": true
+  },
+  "timing_s": {
+   "parse_s": 0.06,
+   "import_s": 0.684,
+   "context_s": 0.828,
+   "fast_eval_s": 0.012,
+   "idf_write_s": 0.019,
+   "eplus_run_s": 1.805,
+   "radiance_s": 0.485,
+   "structure_s": 0.034,
+   "optimise_s": 17.536,
+   "migrate_s": 1.239,
+   "writeback_s": 0.814,
+   "roundtrip_s": 2.263
+  }
+ }
+]

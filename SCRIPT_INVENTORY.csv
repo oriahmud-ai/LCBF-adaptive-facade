@@ -1,0 +1,103 @@
+script,category,purpose,status
+scripts/lcbf_mc/,Core library,"Building model (5R1C), controller Eq. 9, smoothness Eq. 10, PV, LCA/WLC (EN 15978), structure, IFC I/O",library (imported by final scripts)
+scripts/anchor_v4.py,Structure,Anchor utilisation checks,final
+scripts/b1_violation_check.py,Optimisation,Constraint-violation check of B1 designs,final
+scripts/build_ifc_v2.py,BIM/IFC,"IFC4 write-back, second revision",earlier revision (superseded; kept for provenance)
+scripts/build_ifc_v3.py,BIM/IFC,IFC4 models with decision records and write-back,final
+scripts/build_master_excel.py,Provenance,"Master Excel, library",library (imported by final scripts)
+scripts/build_master_excel_v3.py,Provenance,"Master Excel, third revision",earlier revision (superseded; kept for provenance)
+scripts/build_master_excel_v4.py,Provenance,Master provenance workbook,final
+scripts/build_register.py,Provenance,Provenance register and file hashes,final
+scripts/build_table.py,Post-processing,"Tables, first revision",earlier revision (superseded; kept for provenance)
+scripts/build_weather.py,Inputs,Typical-year weather files,final
+scripts/build_weather_hist.py,Inputs,"Historical weather (DWD, NOAA ISD, NASA POWER) and bias-corrected EPW",final
+scripts/calib_bayes.py,Calibration,Bayesian calibration (emcee),library (imported by final scripts)
+scripts/calib_glare.py,Radiance,Glare rule calibrated to Radiance,final
+scripts/calibrate_regensburg.py,Calibration,Regensburg measured monthly data and calibration functions,library (imported by final scripts)
+scripts/calibrate_xian.py,Calibration,Xi'an utility data and calibration functions,library (imported by final scripts)
+scripts/case_setup.py,Set-up,"Case definitions for Harare, Regensburg and Xi'an (geometry, systems, scopes, grid factors)",library (imported by final scripts)
+scripts/check_manuscript_values.py,Manuscript,Recompute manuscript values and compare with the submitted reference,final
+scripts/clf_test_v3.py,Optimisation,"Independent test of feasibility classifiers on 5,000 new physics designs",final
+scripts/efficiency_v4.py,Optimisation,Computational efficiency,final
+scripts/eplus_dataset.py,EnergyPlus,EnergyPlus training/validation runs and thermal correction model,final
+scripts/eq10_compare_v3.py,Optimisation,Per-actuator vs aggregate smoothness (Eq. 10),final
+scripts/export_matlab_v2.py,Verification,"Export for MATLAB, second revision",earlier revision (superseded; kept for provenance)
+scripts/export_matlab_v3.py,Verification,Export for MATLAB verification,final
+scripts/export_stata_v2.py,Verification,"Export for Stata, second revision",earlier revision (superseded; kept for provenance)
+scripts/export_stata_v3.py,Verification,Export for Stata verification,final
+scripts/facade_irradiance_v7.py,Validation,Façade irradiance vs University of Burgos measurements,final
+scripts/fetch_oekobaudat.py,Inputs,Download ÖKOBAUDAT GWP datasets (API),final
+scripts/fig_bim_overview_v7.py,Figures,External IFC overview figure,final
+scripts/fig_case_overview_v7.py,Figures,Case overview figure (alternative Fig. 2),final
+scripts/fig_facade_irradiance_v7.py,Figures,Fig. S8,final
+scripts/fig_framework_academic.py,Figures,Figure script of an earlier revision,earlier revision (superseded; kept for provenance)
+scripts/fig_framework_flow.py,Figures,Figure script of an earlier revision,earlier revision (superseded; kept for provenance)
+scripts/fig_framework_flow_v2.py,Figures,Fig. 1 (alternative layout),final
+scripts/fig_framework_v2.py,Figures,Figure script of an earlier revision,earlier revision (superseded; kept for provenance)
+scripts/fig_framework_v3.py,Figures,Figure script of an earlier revision,earlier revision (superseded; kept for provenance)
+scripts/fig_framework_v4.py,Figures,Fig. 1,final
+scripts/fig_geometry.py,Figures,Figure script of an earlier revision,earlier revision (superseded; kept for provenance)
+scripts/fig_ifc_architecture_v7.py,Figures,Fig. 12,final
+scripts/fig_ifc_interop_v3.py,Figures,Figure script of an earlier revision,earlier revision (superseded; kept for provenance)
+scripts/fig_opensees3d.py,Figures,Figure script of an earlier revision,earlier revision (superseded; kept for provenance)
+scripts/fig_opensees3d_v3.py,Figures,Fig. 10,final
+scripts/fig_renders_white_v7.py,Figures,White-background renders,final
+scripts/fig_results.py,Figures,Figure script of an earlier revision,earlier revision (superseded; kept for provenance)
+scripts/fig_v2.py,Figures,Figure script of an earlier revision,earlier revision (superseded; kept for provenance)
+scripts/fig_v3.py,Figures,"Figs 2, 5, 6, 7, 8, 9, 11; Figs S1-S7",final
+scripts/fig_validation.py,Figures,Figure script of an earlier revision,earlier revision (superseded; kept for provenance)
+scripts/fig_validation_v3.py,Figures,Fig. 3,final
+scripts/fig_validation_v4.py,Figures,Fig. 4,final
+scripts/ifc_interop_v3.py,BIM/IFC,"Import, write-back and round trip on three external IFC models (Table 3)",final
+scripts/ifc_repair_v6.py,BIM/IFC,EXPRESS rule repair R1-R8,final
+scripts/make_manifest.py,Provenance,SHA-256 manifest,final
+scripts/manuscript_values.py,Manuscript,"Every number quoted in the manuscript, computed from outputs/ (original placeholder-value script of the manuscript build)",final
+scripts/mc_v2.py,Uncertainty,"Monte Carlo, second revision",earlier revision (superseded; kept for provenance)
+scripts/mc_v3.py,Uncertainty,"Monte Carlo (N = 10,000) and Sobol indices (SALib)",final
+scripts/optimise.py,Optimisation,"Closed loop, original version",earlier revision (superseded; kept for provenance)
+scripts/optimise_v2.py,Optimisation,"Closed loop, second revision",earlier revision (superseded; kept for provenance)
+scripts/optimise_v3.py,Optimisation,"Final closed loop: dataset, surrogates, conformal margins, classifier, B1-B4, O1/O2, control, landscape, EnergyPlus re-simulation",final
+scripts/postprocess.py,Post-processing,"Post-processing, first revision",earlier revision (superseded; kept for provenance)
+scripts/pv_uncertainty_v5.py,Validation,"PV yield uncertainty (system 11227, 48 months)",final
+scripts/pv_validation_v4.py,Validation,PV model vs NREL PVDAQ measured yield,final
+scripts/radiance_ase.py,Radiance,ASE with sun-source matrix,final
+scripts/radiance_ec_bound.py,Radiance,Bounds for VT-scaled tint states,final
+scripts/radiance_metrics.py,Radiance,"UDI, sDA, ASE, DGP metrics",library (imported by final scripts)
+scripts/recal_diag_v3.py,Calibration,Regensburg diagnostics (degree-day regression),final
+scripts/recal_regensburg_v3.py,Calibration,"Regensburg structures S0-S6, split-year calibration and validation",library (imported by final scripts)
+scripts/recal_regensburg_v4.py,Calibration,Regensburg reverse split and reading-shift tests,final
+scripts/recal_regensburg_v6.py,Calibration,"Regensburg S7-S8 structures, out-of-sample validation (Table 4, Table S10)",final
+scripts/recal_xian_v3.py,Calibration,Xi'an calibration,library (imported by final scripts)
+scripts/recal_xian_v5.py,Calibration,"Xi'an season-out, block and forward validation",final
+scripts/refit_correction.py,EnergyPlus,"Refit of correction model, first revision",earlier revision (superseded; kept for provenance)
+scripts/regof_calibration.py,Calibration,"Goodness-of-fit, first revision",earlier revision (superseded; kept for provenance)
+scripts/rerender_v2.py,Figures,Figure script of an earlier revision,earlier revision (superseded; kept for provenance)
+scripts/rerender_white_v7.py,Figures,Radiance renders on white ground,final
+scripts/run_chain_v2.sh,Driver,"Pipeline driver, second revision",earlier revision (superseded; kept for provenance)
+scripts/run_chain_v3.sh,Driver,Resumable driver of optimise_v3 stages,final
+scripts/run_radiance.py,Radiance,Radiance two-phase daylight engine,library (imported by final scripts)
+scripts/run_radiance_v3.py,Radiance,Daylight with explicit EC states (Table 8),final
+scripts/stats_v3.py,Optimisation,Statistical tests of algorithm benchmarks,final
+scripts/struct_v3.py,Structure,"OpenSeesPy 3D frame, FORM, importance sampling, crude MC",final
+scripts/train_correction.py,EnergyPlus,"Thermal correction model, first revision",earlier revision (superseded; kept for provenance)
+scripts/verify_equations.py,Verification,"Equation checks, second revision; its Eq. 10 test uses the earlier aggregate form (superseded by eq10_compare_v3.py); controller test used for Eq. 9",earlier revision (superseded; kept for provenance)
+scripts/verify_mendeley_v6.py,Inputs,SHA-256 check of Mendeley Regensburg files against published checksums,final
+scripts/wlc_v3.py,LCA,WLC by EN 15978 module (Table 9),final
+verification/matlab/run_all.m,Verification,Independent MATLAB recomputation (matlab),earlier revision (superseded; kept for provenance)
+verification/matlab/verify_form.m,Verification,Independent MATLAB recomputation (matlab),earlier revision (superseded; kept for provenance)
+verification/matlab/verify_frame.m,Verification,Independent MATLAB recomputation (matlab),earlier revision (superseded; kept for provenance)
+verification/matlab/verify_rc.m,Verification,Independent MATLAB recomputation (matlab),earlier revision (superseded; kept for provenance)
+verification/matlab/verify_surrogate.m,Verification,Independent MATLAB recomputation (matlab),earlier revision (superseded; kept for provenance)
+verification/matlab_v2/run_all.m,Verification,Independent MATLAB recomputation (matlab_v2),earlier revision (superseded; kept for provenance)
+verification/matlab_v2/verify_form.m,Verification,Independent MATLAB recomputation (matlab_v2),earlier revision (superseded; kept for provenance)
+verification/matlab_v2/verify_frame.m,Verification,Independent MATLAB recomputation (matlab_v2),earlier revision (superseded; kept for provenance)
+verification/matlab_v2/verify_rc.m,Verification,Independent MATLAB recomputation (matlab_v2),earlier revision (superseded; kept for provenance)
+verification/matlab_v2/verify_surrogate.m,Verification,Independent MATLAB recomputation (matlab_v2),earlier revision (superseded; kept for provenance)
+verification/matlab_v3/run_all_v3.m,Verification,Independent MATLAB recomputation (matlab_v3),final
+verification/matlab_v3/verify_conformal.m,Verification,Independent MATLAB recomputation (matlab_v3),final
+verification/matlab_v3/verify_eq10.m,Verification,Independent MATLAB recomputation (matlab_v3),final
+verification/matlab_v3/verify_form_v3.m,Verification,Independent MATLAB recomputation (matlab_v3),final
+verification/stata/verify_stats.do,Verification,Independent Stata recomputation (stata),earlier revision (superseded; kept for provenance)
+verification/stata_v2/verify_stats_v2.do,Verification,Independent Stata recomputation (stata_v2),earlier revision (superseded; kept for provenance)
+verification/stata_v3/verify_stats_v3.do,Verification,Independent Stata recomputation (stata_v3),final
+verification/compare_v3.py,Verification,Compare MATLAB and Stata results with Python (results_v3/*.csv),final

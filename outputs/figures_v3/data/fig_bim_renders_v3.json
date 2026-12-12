@@ -1,0 +1,32 @@
+[
+{
+"case": "Harare",
+"design": "D0",
+"file": "harare/bim_v3/Harare_D0_render.png"
+},
+{
+"case": "Harare",
+"design": "B1_best",
+"file": "harare/bim_v3/Harare_B1_best_render.png"
+},
+{
+"case": "Regensburg",
+"design": "D0",
+"file": "regensburg/bim_v3/Regensburg_D0_render.png"
+},
+{
+"case": "Regensburg",
+"design": "B1_best",
+"file": "regensburg/bim_v3/Regensburg_B1_best_render.png"
+},
+{
+"case": "Xian",
+"design": "D0",
+"file": "xian/bim_v3/Xian_D0_render.png"
+},
+{
+"case": "Xian",
+"design": "B1_best",
+"file": "xian/bim_v3/Xian_B1_best_render.png"
+}
+]

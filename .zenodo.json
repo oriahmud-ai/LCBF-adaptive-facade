@@ -1,0 +1,42 @@
+{
+  "title": "LCBF Adaptive Façade – Research Reproducibility Package v1.0.0",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-12",
+  "description": "<p>Computational scripts, derived data and verification records supporting the article <em>Integrating semantic BIM and physics-checked AI optimisation for verification-gated design of adaptive solar façades in low-carbon buildings</em> (submitted to Automation in Construction).</p><p>Contents: semantic IFC4 models with façade decision records; EnergyPlus and Radiance workflows; surrogate-based AI optimisation (NSGA-II, GA, DE, PSO, SA, random search, DIRECT) with split-conformal constraint margins; Monte Carlo (N = 10,000) and Sobol sensitivity analysis; calibration and validation against measured building energy, PV yield and façade irradiance data; OpenSeesPy structural and reliability checks; IFC interoperability and schema-repair tests on three external models; independent MATLAB and Stata verification. Three case buildings: Harare, Regensburg and Xi'an.</p><p>Code: MIT licence. Derived data: CC BY 4.0. Third-party datasets are not redistributed; their sources are listed in data/SOURCES.md.</p>",
+  "creators": [
+    {
+      "name": "Mudondo, Oriah",
+      "affiliation": "Chang'an University, Xi'an, China"
+    },
+    {
+      "name": "Yuan, Chunyan",
+      "affiliation": "Chang'an University, Xi'an, China"
+    },
+    {
+      "name": "Chen, Nan",
+      "affiliation": "Chang'an University, Xi'an, China"
+    },
+    {
+      "name": "Bai, Jiayi",
+      "affiliation": "Chang'an University, Xi'an, China"
+    },
+    {
+      "name": "Wei, Zhaoxuan",
+      "affiliation": "Chang'an University, Xi'an, China"
+    }
+  ],
+  "keywords": [
+    "building information modelling",
+    "IFC",
+    "adaptive façade",
+    "building-integrated photovoltaics",
+    "building energy simulation",
+    "AI optimisation",
+    "whole-life carbon",
+    "reproducibility",
+    "automation in construction"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

@@ -1,0 +1,221 @@
+{
+ "D0": {
+  "ifc": "xian/bim_v3/Xian_D0.ifc",
+  "counts": {
+   "wall": 48,
+   "window": 48,
+   "slab": 28,
+   "shading": 0,
+   "pv": 0,
+   "space": 24
+  },
+  "takeoff": {
+   "GFA_ifc": 1692.0,
+   "GFA_published": 1692.0,
+   "GFA_dev_pct": 0.0,
+   "window_area_ifc": 321.75,
+   "window_area_model": 321.75,
+   "window_dev_pct": 0.0,
+   "roof_area_ifc": 282.0,
+   "roof_area_model": 282.0,
+   "wall_volume_ifc": 239.95440000000139,
+   "wall_volume_expected": 239.95439999999996,
+   "wall_volume_dev_pct": 5.995204332975845e-13,
+   "entities": 5521,
+   "counts": {
+    "IfcWall": 48,
+    "IfcWindow": 48,
+    "IfcOpeningElement": 48,
+    "IfcSlab": 28,
+    "IfcSpace": 24,
+    "IfcShadingDevice": 0,
+    "IfcSolarDevice": 0,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "xian/bim_v3/Xian_D0_render.png",
+  "x": {
+   "ec": 0,
+   "g1": 150.0,
+   "g2": 500.0,
+   "louvre": 0,
+   "hood": 0.0,
+   "roof_pv": 0.0,
+   "bipv": 0.0,
+   "m_al": 0,
+   "m_pv": 0,
+   "wall_ins": 0.0,
+   "roof_ins": 0.0,
+   "new_window": 0,
+   "m_ins": 0
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "24.0 x 11.75 m four-zone plan reconstructed to the published 1692 m2 over 6 storeys"
+   ],
+   "storey": [
+    "A",
+    "storey height 3.0 m assumed"
+   ],
+   "wwr": [
+    "A",
+    "uniform WWR 0.25 assumed"
+   ],
+   "envelope": [
+    "P",
+    "wall/roof/window U-values of the source study; layers assumed"
+   ],
+   "orientation": [
+    "A",
+    "long side east-west assumed"
+   ]
+  }
+ },
+ "O1": {
+  "ifc": "xian/bim_v3/Xian_O1.ifc",
+  "counts": {
+   "wall": 48,
+   "window": 48,
+   "slab": 28,
+   "shading": 48,
+   "pv": 3,
+   "space": 24
+  },
+  "takeoff": {
+   "GFA_ifc": 1692.0,
+   "GFA_published": 1692.0,
+   "GFA_dev_pct": 0.0,
+   "window_area_ifc": 321.75,
+   "window_area_model": 321.75,
+   "window_dev_pct": 0.0,
+   "roof_area_ifc": 282.0,
+   "roof_area_model": 282.0,
+   "wall_volume_ifc": 239.95440000000139,
+   "wall_volume_expected": 239.95439999999996,
+   "wall_volume_dev_pct": 5.995204332975845e-13,
+   "entities": 6607,
+   "counts": {
+    "IfcWall": 48,
+    "IfcWindow": 48,
+    "IfcOpeningElement": 48,
+    "IfcSlab": 28,
+    "IfcSpace": 24,
+    "IfcShadingDevice": 48,
+    "IfcSolarDevice": 3,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "xian/bim_v3/Xian_O1_render.png",
+  "x": {
+   "ec": 0,
+   "g1": 288.46351763219093,
+   "g2": 702.9408631694147,
+   "louvre": 0,
+   "hood": 1.179785615053894,
+   "roof_pv": 0.9949780488545247,
+   "bipv": 0.041000124183832774,
+   "wall_ins": 0.002273426472261213,
+   "roof_ins": 6.928355707246537e-05,
+   "new_window": 0,
+   "m_al": 1,
+   "m_pv": 1,
+   "m_ins": 1
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "24.0 x 11.75 m four-zone plan reconstructed to the published 1692 m2 over 6 storeys"
+   ],
+   "storey": [
+    "A",
+    "storey height 3.0 m assumed"
+   ],
+   "wwr": [
+    "A",
+    "uniform WWR 0.25 assumed"
+   ],
+   "envelope": [
+    "P",
+    "wall/roof/window U-values of the source study; layers assumed"
+   ],
+   "orientation": [
+    "A",
+    "long side east-west assumed"
+   ]
+  }
+ },
+ "B1_best": {
+  "ifc": "xian/bim_v3/Xian_B1_best.ifc",
+  "counts": {
+   "wall": 48,
+   "window": 48,
+   "slab": 28,
+   "shading": 576,
+   "pv": 3,
+   "space": 24
+  },
+  "takeoff": {
+   "GFA_ifc": 1692.0,
+   "GFA_published": 1692.0,
+   "GFA_dev_pct": 0.0,
+   "window_area_ifc": 321.75,
+   "window_area_model": 321.75,
+   "window_dev_pct": 0.0,
+   "roof_area_ifc": 282.0,
+   "roof_area_model": 282.0,
+   "wall_volume_ifc": 320.5603220400038,
+   "wall_volume_expected": 320.56032203999996,
+   "wall_volume_dev_pct": 1.199040866595169e-12,
+   "entities": 15576,
+   "counts": {
+    "IfcWall": 48,
+    "IfcWindow": 48,
+    "IfcOpeningElement": 48,
+    "IfcSlab": 28,
+    "IfcSpace": 24,
+    "IfcShadingDevice": 576,
+    "IfcSolarDevice": 3,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "xian/bim_v3/Xian_B1_best_render.png",
+  "x": {
+   "ec": 0,
+   "g1": 300.0,
+   "g2": 800.0,
+   "louvre": 1,
+   "hood": 0.79194280180207,
+   "roof_pv": 1.0,
+   "bipv": 0.375,
+   "wall_ins": 0.07713589580636473,
+   "roof_ins": 0.0987528189402788,
+   "new_window": 0,
+   "m_al": 1,
+   "m_pv": 1,
+   "m_ins": 1
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "24.0 x 11.75 m four-zone plan reconstructed to the published 1692 m2 over 6 storeys"
+   ],
+   "storey": [
+    "A",
+    "storey height 3.0 m assumed"
+   ],
+   "wwr": [
+    "A",
+    "uniform WWR 0.25 assumed"
+   ],
+   "envelope": [
+    "P",
+    "wall/roof/window U-values of the source study; layers assumed"
+   ],
+   "orientation": [
+    "A",
+    "long side east-west assumed"
+   ]
+  }
+ }
+}

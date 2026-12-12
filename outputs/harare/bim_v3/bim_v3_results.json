@@ -1,0 +1,215 @@
+{
+ "D0": {
+  "ifc": "harare/bim_v3/Harare_D0.ifc",
+  "counts": {
+   "wall": 6,
+   "window": 6,
+   "slab": 4,
+   "shading": 0,
+   "pv": 0,
+   "space": 2
+  },
+  "takeoff": {
+   "GFA_ifc": 72.54,
+   "GFA_published": 72.54,
+   "GFA_dev_pct": 0.0,
+   "window_area_ifc": 11.947037142857145,
+   "window_area_model": 11.947037142857145,
+   "window_dev_pct": 0.0,
+   "roof_area_ifc": 72.54,
+   "roof_area_model": 72.54,
+   "wall_volume_ifc": 18.612637698571444,
+   "wall_volume_expected": 18.61263769857143,
+   "wall_volume_dev_pct": 6.661338147750939e-14,
+   "entities": 718,
+   "counts": {
+    "IfcWall": 6,
+    "IfcWindow": 6,
+    "IfcOpeningElement": 6,
+    "IfcSlab": 4,
+    "IfcSpace": 2,
+    "IfcShadingDevice": 0,
+    "IfcSolarDevice": 0,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "harare/bim_v3/Harare_D0_render.png",
+  "x": {
+   "ec": 0,
+   "g1": 150.0,
+   "g2": 500.0,
+   "louvre": 0,
+   "hood": 0.0,
+   "roof_pv": 0.0,
+   "bipv": 0.0,
+   "m_al": 0,
+   "m_pv": 0,
+   "wwr_n": 0.203,
+   "wwr_e": 0.085
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "12.6 m x 5.757 m rectangle of the published 72.54 m2 (drawn seven-block plan unavailable)"
+   ],
+   "storey": [
+    "P",
+    "ceiling height 2.600 m from the drawing"
+   ],
+   "wwr": [
+    "P/A",
+    "north 20.3 % and east 8.5 % drawn; south and west assumed"
+   ],
+   "envelope": [
+    "A",
+    "230 mm brick, clay-tile roof with ceiling; U-values assumed"
+   ],
+   "orientation": [
+    "A",
+    "long side east-west assumed"
+   ]
+  }
+ },
+ "O1": {
+  "ifc": "harare/bim_v3/Harare_O1.ifc",
+  "counts": {
+   "wall": 6,
+   "window": 6,
+   "slab": 4,
+   "shading": 6,
+   "pv": 1,
+   "space": 2
+  },
+  "takeoff": {
+   "GFA_ifc": 72.54,
+   "GFA_published": 72.54,
+   "GFA_dev_pct": 0.0,
+   "window_area_ifc": 7.965942650912071,
+   "window_area_model": 7.96594265091207,
+   "window_dev_pct": 2.220446049250313e-14,
+   "roof_area_ifc": 72.54,
+   "roof_area_model": 72.54,
+   "wall_volume_ifc": 19.4657862481953,
+   "wall_volume_expected": 19.465786248195258,
+   "wall_volume_dev_pct": 2.220446049250313e-13,
+   "entities": 888,
+   "counts": {
+    "IfcWall": 6,
+    "IfcWindow": 6,
+    "IfcOpeningElement": 6,
+    "IfcSlab": 4,
+    "IfcSpace": 2,
+    "IfcShadingDevice": 6,
+    "IfcSolarDevice": 1,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "harare/bim_v3/Harare_O1_render.png",
+  "x": {
+   "wwr_n": 0.05225817347362889,
+   "wwr_e": 0.14894783561187158,
+   "ec": 0,
+   "g1": 298.69763409953276,
+   "g2": 516.5215314246159,
+   "louvre": 0,
+   "hood": 0.2728013110406537,
+   "roof_pv": 0.12510570816602765,
+   "bipv": 0.00010871271245575884,
+   "m_al": 1,
+   "m_pv": 1
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "12.6 m x 5.757 m rectangle of the published 72.54 m2 (drawn seven-block plan unavailable)"
+   ],
+   "storey": [
+    "P",
+    "ceiling height 2.600 m from the drawing"
+   ],
+   "wwr": [
+    "P/A",
+    "north 20.3 % and east 8.5 % drawn; south and west assumed"
+   ],
+   "envelope": [
+    "A",
+    "230 mm brick, clay-tile roof with ceiling; U-values assumed"
+   ],
+   "orientation": [
+    "A",
+    "long side east-west assumed"
+   ]
+  }
+ },
+ "B1_best": {
+  "ifc": "harare/bim_v3/Harare_B1_best.ifc",
+  "counts": {
+   "wall": 6,
+   "window": 4,
+   "slab": 4,
+   "shading": 4,
+   "pv": 1,
+   "space": 2
+  },
+  "takeoff": {
+   "GFA_ifc": 72.54,
+   "GFA_published": 72.54,
+   "GFA_dev_pct": 0.0,
+   "window_area_ifc": 5.662428571428572,
+   "window_area_model": 5.662428571428572,
+   "window_dev_pct": 0.0,
+   "roof_area_ifc": 72.54,
+   "roof_area_model": 72.54,
+   "wall_volume_ifc": 19.95942931542862,
+   "wall_volume_expected": 19.95942931542857,
+   "wall_volume_dev_pct": 2.4424906541753444e-13,
+   "entities": 720,
+   "counts": {
+    "IfcWall": 6,
+    "IfcWindow": 4,
+    "IfcOpeningElement": 4,
+    "IfcSlab": 4,
+    "IfcSpace": 2,
+    "IfcShadingDevice": 4,
+    "IfcSolarDevice": 1,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "harare/bim_v3/Harare_B1_best_render.png",
+  "x": {
+   "wwr_n": 0.05,
+   "wwr_e": 0.0,
+   "ec": 0,
+   "g1": 300.0,
+   "g2": 800.0,
+   "louvre": 0,
+   "hood": 0.07214990618757863,
+   "roof_pv": 0.21649670433851895,
+   "bipv": 0.0,
+   "m_al": 1,
+   "m_pv": 1
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "12.6 m x 5.757 m rectangle of the published 72.54 m2 (drawn seven-block plan unavailable)"
+   ],
+   "storey": [
+    "P",
+    "ceiling height 2.600 m from the drawing"
+   ],
+   "wwr": [
+    "P/A",
+    "north 20.3 % and east 8.5 % drawn; south and west assumed"
+   ],
+   "envelope": [
+    "A",
+    "230 mm brick, clay-tile roof with ceiling; U-values assumed"
+   ],
+   "orientation": [
+    "A",
+    "long side east-west assumed"
+   ]
+  }
+ }
+}

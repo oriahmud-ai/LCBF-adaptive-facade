@@ -1,0 +1,4 @@
+model,schema_in,guids_orig,guids_preserved,guids_lost,guids_added,props_orig,props_changed_or_lost,geom_elements,geom_common,geom_max_rel_area,geom_max_rel_vol,lcbf_vector_errors,lcbf_result_max_rel_err,U_reimport_equal
+Ifc4_SampleHouse,IFC4,1111,1111,0,25,2692,0,15,15,0.0,0.0,0,0.0,True
+Ifc4_Revit_ARC,IFC4,4712,4712,0,90,3929,0,116,116,0.0,0.0,0,0.0,True
+Ifc2x3_Duplex_Architecture,IFC2X3,3893,3893,0,125,13455,0,116,116,0.0,0.0,0,0.0,True

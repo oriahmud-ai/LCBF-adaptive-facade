@@ -1,0 +1,791 @@
+--------------------------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\Administrator\Documents\LCBF_verification_v3\stata_v3\results_stata_v3_log.txt
+  log type:  text
+ opened on:  12 Dec 2026, 09:23:43
+
+. display "Stata " c(stata_version) "  " c(current_date) " " c(current_time)
+Stata 18  12 Dec 2026 09:23:43
+
+. foreach cs in harare regensburg xian {
+  2.     display _n "===== `cs' ====="
+  3.     capture confirm file "`cs'/b1_runs.csv"
+  4.     if _rc == 0 {
+  5.         foreach v in wlc_inf wlc_raw {
+  6.             import delimited using "`cs'/b1_runs.csv", clear varnames(1)
+  7.             kwallis `v', by(alg)
+  8.             display "B1 `v' KW p = " chi2tail(r(df), r(chi2_adj))
+  9.             levelsof alg, local(algs)
+ 10.             foreach a of local algs {
+ 11.                 if "`a'" != "NSGA-II" {
+ 12.                     preserve
+ 13.                     keep if alg == "NSGA-II" | alg == "`a'"
+ 14.                     quietly ranksum `v', by(alg)
+ 15.                     display "B1 `v' ranksum NSGA-II vs `a': p = " 2*normprob(-abs(r(z)))
+ 16.                     restore
+ 17.                 }
+ 18.             }
+ 19.         }
+ 20.         import delimited using "`cs'/b1_runs.csv", clear varnames(1)
+ 21.         tabulate alg feasible
+ 22.     }
+ 23.     capture confirm file "`cs'/b4_runs.csv"
+ 24.     if _rc == 0 {
+ 25.         foreach ord in physics surrogate {
+ 26.             foreach al in 1 2 5 10 {
+ 27.                 import delimited using "`cs'/b4_runs.csv", clear varnames(1)
+ 28.                 keep if order == "`ord'"
+ 29.                 generate a = round(alpha*100)
+ 30.                 keep if a == 0 | a == `al'
+ 31.                 keep seed a l1
+ 32.                 reshape wide l1, i(seed) j(a)
+ 33.                 capture noisily quietly signrank l10 = l1`al'
+ 34.                 if _rc == 0 display "B4 `ord' alpha `al'%: signrank p = " 2*normprob(-abs(r(z))) "  n = " r(N)
+ 35.             }
+ 36.         }
+ 37.         import delimited using "`cs'/b4_runs.csv", clear varnames(1)
+ 38.         keep if order == "physics"
+ 39.         spearman l1 l1agg
+ 40.         display "B4 Spearman L1 vs L1_agg (physics incumbents) rho = " r(rho)
+ 41.     }
+ 42. }
+
+===== harare =====
+(encoding automatically selected: ISO-8859-2)
+(5 vars, 180 obs)
+
+Kruskal–Wallis equality-of-populations rank test
+
+  +--------------------------+
+  |     alg | Obs | Rank sum |
+  |---------+-----+----------|
+  |      DE |  30 |  2206.00 |
+  |      GA |  30 |  2289.00 |
+  | NSGA-II |  30 |  2310.00 |
+  |     PSO |  30 |  1988.00 |
+  |  Random |  30 |  4659.00 |
+  |---------+-----+----------|
+  |      SA |  30 |  2838.00 |
+  +--------------------------+
+
+  chi2(5) = 60.496
+     Prob = 0.0001
+
+  chi2(5) with ties = 60.496
+               Prob = 0.0001
+B1 wlc_inf KW p = 9.600e-12
+`"DE"' `"GA"' `"NSGA-II"' `"PSO"' `"Random"' `"SA"'
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs DE: p = .64672458
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs GA: p = .96462281
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs PSO: p = .2675027
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs Random: p = 7.733e-10
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs SA: p = .17377704
+(encoding automatically selected: ISO-8859-2)
+(5 vars, 180 obs)
+
+Kruskal–Wallis equality-of-populations rank test
+
+  +--------------------------+
+  |     alg | Obs | Rank sum |
+  |---------+-----+----------|
+  |      DE |  30 |  2206.00 |
+  |      GA |  30 |  2289.00 |
+  | NSGA-II |  30 |  2310.00 |
+  |     PSO |  30 |  1988.00 |
+  |  Random |  30 |  4659.00 |
+  |---------+-----+----------|
+  |      SA |  30 |  2838.00 |
+  +--------------------------+
+
+  chi2(5) = 60.496
+     Prob = 0.0001
+
+  chi2(5) with ties = 60.496
+               Prob = 0.0001
+B1 wlc_raw KW p = 9.600e-12
+`"DE"' `"GA"' `"NSGA-II"' `"PSO"' `"Random"' `"SA"'
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs DE: p = .64672458
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs GA: p = .96462281
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs PSO: p = .2675027
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs Random: p = 7.733e-10
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs SA: p = .17377704
+(encoding automatically selected: ISO-8859-2)
+(5 vars, 180 obs)
+
+           |  feasible
+       alg |         1 |     Total
+-----------+-----------+----------
+        DE |        30 |        30 
+        GA |        30 |        30 
+   NSGA-II |        30 |        30 
+       PSO |        30 |        30 
+    Random |        30 |        30 
+        SA |        30 |        30 
+-----------+-----------+----------
+     Total |       180 |       180 
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 1)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l11
+-----------------------------------------------------------------------------
+B4 physics alpha 1%: signrank p = 1.734e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 2)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l12
+-----------------------------------------------------------------------------
+B4 physics alpha 2%: signrank p = 1.734e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 5)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l15
+-----------------------------------------------------------------------------
+B4 physics alpha 5%: signrank p = 1.734e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 10)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l110
+-----------------------------------------------------------------------------
+B4 physics alpha 10%: signrank p = 1.734e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 1)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l11
+-----------------------------------------------------------------------------
+B4 surrogate alpha 1%: signrank p = 1.734e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 2)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l12
+-----------------------------------------------------------------------------
+B4 surrogate alpha 2%: signrank p = 1.734e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 5)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l15
+-----------------------------------------------------------------------------
+B4 surrogate alpha 5%: signrank p = 1.734e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 10)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l110
+-----------------------------------------------------------------------------
+B4 surrogate alpha 10%: signrank p = 1.734e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+
+Number of observations =    150
+        Spearman's rho = 0.8881
+
+Test of H0: l1 and l1agg are independent
+                  Prob = 0.0000
+B4 Spearman L1 vs L1_agg (physics incumbents) rho = .88811788
+
+===== regensburg =====
+(encoding automatically selected: ISO-8859-2)
+(5 vars, 180 obs)
+
+Kruskal–Wallis equality-of-populations rank test
+
+  +--------------------------+
+  |     alg | Obs | Rank sum |
+  |---------+-----+----------|
+  |      DE |  30 |  2189.00 |
+  |      GA |  30 |  2572.00 |
+  | NSGA-II |  30 |  2697.00 |
+  |     PSO |  30 |  2205.00 |
+  |  Random |  30 |  4815.00 |
+  |---------+-----+----------|
+  |      SA |  30 |  1812.00 |
+  +--------------------------+
+
+  chi2(5) = 71.000
+     Prob = 0.0001
+
+  chi2(5) with ties = 71.000
+               Prob = 0.0001
+B1 wlc_inf KW p = 6.345e-14
+`"DE"' `"GA"' `"NSGA-II"' `"PSO"' `"Random"' `"SA"'
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs DE: p = .05649587
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs GA: p = .68976096
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs PSO: p = .13537779
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs Random: p = 6.415e-10
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs SA: p = .03450051
+(encoding automatically selected: ISO-8859-2)
+(5 vars, 180 obs)
+
+Kruskal–Wallis equality-of-populations rank test
+
+  +--------------------------+
+  |     alg | Obs | Rank sum |
+  |---------+-----+----------|
+  |      DE |  30 |  2189.00 |
+  |      GA |  30 |  2572.00 |
+  | NSGA-II |  30 |  2697.00 |
+  |     PSO |  30 |  2205.00 |
+  |  Random |  30 |  4815.00 |
+  |---------+-----+----------|
+  |      SA |  30 |  1812.00 |
+  +--------------------------+
+
+  chi2(5) = 71.000
+     Prob = 0.0001
+
+  chi2(5) with ties = 71.000
+               Prob = 0.0001
+B1 wlc_raw KW p = 6.345e-14
+`"DE"' `"GA"' `"NSGA-II"' `"PSO"' `"Random"' `"SA"'
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs DE: p = .05649587
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs GA: p = .68976096
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs PSO: p = .13537779
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs Random: p = 6.415e-10
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs SA: p = .03450051
+(encoding automatically selected: ISO-8859-2)
+(5 vars, 180 obs)
+
+           |  feasible
+       alg |         1 |     Total
+-----------+-----------+----------
+        DE |        30 |        30 
+        GA |        30 |        30 
+   NSGA-II |        30 |        30 
+       PSO |        30 |        30 
+    Random |        30 |        30 
+        SA |        30 |        30 
+-----------+-----------+----------
+     Total |       180 |       180 
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 1)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l11
+-----------------------------------------------------------------------------
+B4 physics alpha 1%: signrank p = .  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 2)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l12
+-----------------------------------------------------------------------------
+B4 physics alpha 2%: signrank p = .  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 5)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l15
+-----------------------------------------------------------------------------
+B4 physics alpha 5%: signrank p = .  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 10)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l110
+-----------------------------------------------------------------------------
+B4 physics alpha 10%: signrank p = .  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 1)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l11
+-----------------------------------------------------------------------------
+B4 surrogate alpha 1%: signrank p = .  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 2)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l12
+-----------------------------------------------------------------------------
+B4 surrogate alpha 2%: signrank p = .  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 5)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l15
+-----------------------------------------------------------------------------
+B4 surrogate alpha 5%: signrank p = .  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 10)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l110
+-----------------------------------------------------------------------------
+B4 surrogate alpha 10%: signrank p = .  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+
+Number of observations =    150
+        Spearman's rho = 1.0000
+
+Test of H0: l1 and l1agg are independent
+                  Prob = 0.0000
+B4 Spearman L1 vs L1_agg (physics incumbents) rho = 1
+
+===== xian =====
+(encoding automatically selected: ISO-8859-2)
+(5 vars, 180 obs)
+
+Kruskal–Wallis equality-of-populations rank test
+
+  +--------------------------+
+  |     alg | Obs | Rank sum |
+  |---------+-----+----------|
+  |      DE |  30 |  1494.00 |
+  |      GA |  30 |  1737.00 |
+  | NSGA-II |  30 |  1846.00 |
+  |     PSO |  30 |  2649.00 |
+  |  Random |  30 |  4809.00 |
+  |---------+-----+----------|
+  |      SA |  30 |  3755.00 |
+  +--------------------------+
+
+  chi2(5) = 106.486
+     Prob =  0.0001
+
+  chi2(5) with ties = 106.486
+               Prob =  0.0001
+B1 wlc_inf KW p = 2.264e-21
+`"DE"' `"GA"' `"NSGA-II"' `"PSO"' `"Random"' `"SA"'
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs DE: p = .16460906
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs GA: p = .68976096
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs PSO: p = .02108995
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs Random: p = 3.879e-11
+(120 observations deleted)
+B1 wlc_inf ranksum NSGA-II vs SA: p = 1.055e-08
+(encoding automatically selected: ISO-8859-2)
+(5 vars, 180 obs)
+
+Kruskal–Wallis equality-of-populations rank test
+
+  +--------------------------+
+  |     alg | Obs | Rank sum |
+  |---------+-----+----------|
+  |      DE |  30 |  1494.00 |
+  |      GA |  30 |  1737.00 |
+  | NSGA-II |  30 |  1846.00 |
+  |     PSO |  30 |  2649.00 |
+  |  Random |  30 |  4809.00 |
+  |---------+-----+----------|
+  |      SA |  30 |  3755.00 |
+  +--------------------------+
+
+  chi2(5) = 106.486
+     Prob =  0.0001
+
+  chi2(5) with ties = 106.486
+               Prob =  0.0001
+B1 wlc_raw KW p = 2.264e-21
+`"DE"' `"GA"' `"NSGA-II"' `"PSO"' `"Random"' `"SA"'
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs DE: p = .16460906
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs GA: p = .68976096
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs PSO: p = .02108995
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs Random: p = 3.879e-11
+(120 observations deleted)
+B1 wlc_raw ranksum NSGA-II vs SA: p = 1.055e-08
+(encoding automatically selected: ISO-8859-2)
+(5 vars, 180 obs)
+
+           |  feasible
+       alg |         1 |     Total
+-----------+-----------+----------
+        DE |        30 |        30 
+        GA |        30 |        30 
+   NSGA-II |        30 |        30 
+       PSO |        30 |        30 
+    Random |        30 |        30 
+        SA |        30 |        30 
+-----------+-----------+----------
+     Total |       180 |       180 
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 1)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l11
+-----------------------------------------------------------------------------
+B4 physics alpha 1%: signrank p = 5.939e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 2)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l12
+-----------------------------------------------------------------------------
+B4 physics alpha 2%: signrank p = 5.939e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 5)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l15
+-----------------------------------------------------------------------------
+B4 physics alpha 5%: signrank p = 5.939e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 10)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l110
+-----------------------------------------------------------------------------
+B4 physics alpha 10%: signrank p = 5.939e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 1)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l11
+-----------------------------------------------------------------------------
+B4 surrogate alpha 1%: signrank p = 1.838e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 2)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l12
+-----------------------------------------------------------------------------
+B4 surrogate alpha 2%: signrank p = 1.838e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 5)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l15
+-----------------------------------------------------------------------------
+B4 surrogate alpha 5%: signrank p = 1.838e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+(90 observations deleted)
+(j = 0 10)
+
+Data                               Long   ->   Wide
+-----------------------------------------------------------------------------
+Number of observations               60   ->   30          
+Number of variables                   3   ->   3           
+j variable (2 values)                 a   ->   (dropped)
+xij variables:
+                                     l1   ->   l10 l110
+-----------------------------------------------------------------------------
+B4 surrogate alpha 10%: signrank p = 1.838e-06  n = 30
+(encoding automatically selected: ISO-8859-2)
+(7 vars, 300 obs)
+(150 observations deleted)
+
+Number of observations =    150
+        Spearman's rho = 0.9998
+
+Test of H0: l1 and l1agg are independent
+                  Prob = 0.0000
+B4 Spearman L1 vs L1_agg (physics incumbents) rho = .9997942
+
+. * Regensburg 2018 out-of-sample goodness of fit (Eq. 16, p = 0) for every structure
+. import delimited using "regensburg/recal_2018.csv", clear varnames(1)
+(encoding automatically selected: ISO-8859-1)
+(5 vars, 168 obs)
+
+. levelsof set, local(sets)
+`"S0_H2_allyear"' `"S1_H1_thermal"' `"S2_H2_season2017"' `"S3_H2_changeover"' `"S4_changeover_partcool"' `"S5_changeover_partcool_cop"' `"S6
+> _H1_changeover_partcool"'
+
+. foreach s of local sets {
+  2.     foreach o in heat cool {
+  3.         preserve
+  4.         keep if set == "`s'" & out == "`o'"
+  5.         generate e = sim - meas
+  6.         generate e2 = e^2
+  7.         quietly summarize meas
+  8.         local mb = r(mean)
+  9.         local n = r(N)
+ 10.         generate d2 = (meas-`mb')^2
+ 11.         quietly summarize e
+ 12.         local nmbe = 100*r(sum)/(`n'*`mb')
+ 13.         quietly summarize e2
+ 14.         local sse = r(sum)
+ 15.         quietly summarize d2
+ 16.         display "`s' `o': NMBE = " %7.2f `nmbe' "  CVRMSE = " %7.2f 100*sqrt(`sse'/`n')/`mb' "  R2(Eq.16) = " %6.3f 1-`sse'/r(sum)
+ 17.         restore
+ 18.     }
+ 19. }
+(156 observations deleted)
+S0_H2_allyear heat: NMBE =  -18.63  CVRMSE =   58.83  R2(Eq.16) =  0.696
+(156 observations deleted)
+S0_H2_allyear cool: NMBE =  -23.59  CVRMSE =  110.70  R2(Eq.16) =  0.598
+(156 observations deleted)
+S1_H1_thermal heat: NMBE =  -20.15  CVRMSE =   59.30  R2(Eq.16) =  0.691
+(156 observations deleted)
+S1_H1_thermal cool: NMBE =  182.18  CVRMSE =  316.01  R2(Eq.16) = -2.276
+(156 observations deleted)
+S2_H2_season2017 heat: NMBE =  -19.35  CVRMSE =   58.81  R2(Eq.16) =  0.696
+(156 observations deleted)
+S2_H2_season2017 cool: NMBE =  -37.09  CVRMSE =  111.42  R2(Eq.16) =  0.593
+(156 observations deleted)
+S3_H2_changeover heat: NMBE =  -32.29  CVRMSE =   66.84  R2(Eq.16) =  0.608
+(156 observations deleted)
+S3_H2_changeover cool: NMBE =  -21.46  CVRMSE =  108.72  R2(Eq.16) =  0.612
+(156 observations deleted)
+S4_changeover_partcool heat: NMBE =  -32.29  CVRMSE =   66.84  R2(Eq.16) =  0.608
+(156 observations deleted)
+S4_changeover_partcool cool: NMBE =  -21.46  CVRMSE =  108.72  R2(Eq.16) =  0.612
+(156 observations deleted)
+S5_changeover_partcool_cop heat: NMBE =   -6.96  CVRMSE =   56.61  R2(Eq.16) =  0.719
+(156 observations deleted)
+S5_changeover_partcool_cop cool: NMBE =    1.98  CVRMSE =  116.35  R2(Eq.16) =  0.556
+(156 observations deleted)
+S6_H1_changeover_partcool heat: NMBE =  -36.16  CVRMSE =   71.49  R2(Eq.16) =  0.551
+(156 observations deleted)
+S6_H1_changeover_partcool cool: NMBE =   -9.45  CVRMSE =  106.83  R2(Eq.16) =  0.626
+
+. * Xi'an leave-one-month-out (each variant)
+. import delimited using "xian/lomo.csv", clear varnames(1)
+(encoding automatically selected: ISO-8859-2)
+(4 vars, 48 obs)
+
+. levelsof variant, local(vs)
+`"W0_C0"' `"W0_C1"' `"W1_C0"' `"W1_C1"'
+
+. foreach v of local vs {
+  2.     preserve
+  3.     keep if variant == "`v'"
+  4.     generate e = loo - meas
+  5.     generate e2 = e^2
+  6.     quietly summarize meas
+  7.     local mb = r(mean)
+  8.     local n = r(N)
+  9.     generate d2 = (meas-`mb')^2
+ 10.     quietly summarize e
+ 11.     local nmbe = 100*r(sum)/(`n'*`mb')
+ 12.     quietly summarize e2
+ 13.     local sse = r(sum)
+ 14.     quietly summarize d2
+ 15.     display "xian `v' LOMO: NMBE = " %7.2f `nmbe' "  CVRMSE = " %7.2f 100*sqrt(`sse'/`n')/`mb' "  R2(Eq.16) = " %6.3f 1-`sse'/r(sum)
+ 16.     restore
+ 17. }
+(36 observations deleted)
+xian W0_C0 LOMO: NMBE =    0.04  CVRMSE =   16.31  R2(Eq.16) =  0.728
+(36 observations deleted)
+xian W0_C1 LOMO: NMBE =   -0.03  CVRMSE =   17.64  R2(Eq.16) =  0.681
+(36 observations deleted)
+xian W1_C0 LOMO: NMBE =   -0.19  CVRMSE =   18.00  R2(Eq.16) =  0.668
+(36 observations deleted)
+xian W1_C1 LOMO: NMBE =    0.47  CVRMSE =   20.56  R2(Eq.16) =  0.567
+
+. log close
+      name:  <unnamed>
+       log:  C:\Users\Administrator\Documents\LCBF_verification_v3\stata_v3\results_stata_v3_log.txt
+  log type:  text
+ closed on:  12 Dec 2026, 09:23:44
+--------------------------------------------------------------------------------------------------------------------------------------------

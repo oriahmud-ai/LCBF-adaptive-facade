@@ -1,0 +1,500 @@
+{
+ "Xian_2022": {
+  "case": "Xian",
+  "year": 2022,
+  "tz": 8,
+  "power_lst_offset_h": 7,
+  "isd": {
+   "station": "57036",
+   "reports": 8691,
+   "name": "XIANYANG, CH",
+   "lat": 34.447119,
+   "lon": 108.751592,
+   "elev": 479.14
+  },
+  "isd_missing_h": {
+   "tdb": 77,
+   "tdp": 87,
+   "wdir": 1681,
+   "wspd": 76
+  },
+  "power_T2M_bias_vs_station_K": 0.17,
+  "power_T2M_rmse_vs_station_K": 2.66,
+  "filled_from_power_h": {
+   "tdb": 16,
+   "tdp": 16,
+   "wspd": 16,
+   "wdir": 178
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 1,
+   "ALLSKY_SFC_SW_DNI": 1,
+   "ALLSKY_SFC_SW_DIFF": 1,
+   "ALLSKY_SFC_LW_DWN": 8,
+   "PS": 1
+  },
+  "ghi_kwh": 1499.7,
+  "tmean": 15.11,
+  "hdd18": 2240.0,
+  "cdd18": 1185.0
+ },
+ "Harare_2014": {
+  "case": "Harare",
+  "year": 2014,
+  "tz": 2,
+  "power_lst_offset_h": 2,
+  "isd": {
+   "station": "67775",
+   "reports": 9098,
+   "name": "ROBERT GABRIEL MUGABE INTERNATIONAL HARARE, ZI",
+   "lat": -17.930219,
+   "lon": 31.094329,
+   "elev": 1489.56
+  },
+  "isd_missing_h": {
+   "tdb": 1878,
+   "tdp": 1887,
+   "wdir": 2435,
+   "wspd": 1898
+  },
+  "power_T2M_bias_vs_station_K": -0.04,
+  "power_T2M_rmse_vs_station_K": 2.11,
+  "filled_from_power_h": {
+   "tdb": 388,
+   "tdp": 397,
+   "wspd": 397,
+   "wdir": 561
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 0,
+   "ALLSKY_SFC_SW_DNI": 0,
+   "ALLSKY_SFC_SW_DIFF": 0,
+   "ALLSKY_SFC_LW_DWN": 2,
+   "PS": 0
+  },
+  "ghi_kwh": 2115.2,
+  "tmean": 18.87,
+  "hdd18": 662.0,
+  "cdd18": 979.0
+ },
+ "Harare_2015": {
+  "case": "Harare",
+  "year": 2015,
+  "tz": 2,
+  "power_lst_offset_h": 2,
+  "isd": {
+   "station": "67775",
+   "reports": 9426,
+   "name": "ROBERT GABRIEL MUGABE INTERNATIONAL HARARE, ZI",
+   "lat": -17.930219,
+   "lon": 31.094329,
+   "elev": 1489.56
+  },
+  "isd_missing_h": {
+   "tdb": 1478,
+   "tdp": 1510,
+   "wdir": 2230,
+   "wspd": 1533
+  },
+  "power_T2M_bias_vs_station_K": 0.05,
+  "power_T2M_rmse_vs_station_K": 2.17,
+  "filled_from_power_h": {
+   "tdb": 250,
+   "tdp": 255,
+   "wspd": 257,
+   "wdir": 447
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 0,
+   "ALLSKY_SFC_SW_DNI": 0,
+   "ALLSKY_SFC_SW_DIFF": 0,
+   "ALLSKY_SFC_LW_DWN": 2,
+   "PS": 0
+  },
+  "ghi_kwh": 2178.7,
+  "tmean": 19.15,
+  "hdd18": 632.0,
+  "cdd18": 1052.0
+ },
+ "Harare_2016": {
+  "case": "Harare",
+  "year": 2016,
+  "tz": 2,
+  "power_lst_offset_h": 2,
+  "isd": {
+   "station": "67775",
+   "reports": 9903,
+   "name": "ROBERT GABRIEL MUGABE INTERNATIONAL HARARE, ZI",
+   "lat": -17.930219,
+   "lon": 31.094329,
+   "elev": 1489.56
+  },
+  "isd_missing_h": {
+   "tdb": 1142,
+   "tdp": 1137,
+   "wdir": 1906,
+   "wspd": 1131
+  },
+  "power_T2M_bias_vs_station_K": -0.46,
+  "power_T2M_rmse_vs_station_K": 2.19,
+  "filled_from_power_h": {
+   "tdb": 280,
+   "tdp": 279,
+   "wspd": 279,
+   "wdir": 367
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 0,
+   "ALLSKY_SFC_SW_DNI": 0,
+   "ALLSKY_SFC_SW_DIFF": 0,
+   "ALLSKY_SFC_LW_DWN": 2,
+   "PS": 0
+  },
+  "ghi_kwh": 2173.5,
+  "tmean": 19.17,
+  "hdd18": 656.0,
+  "cdd18": 1083.0
+ },
+ "Harare_2017": {
+  "case": "Harare",
+  "year": 2017,
+  "tz": 2,
+  "power_lst_offset_h": 2,
+  "isd": {
+   "station": "67775",
+   "reports": 9555,
+   "name": "ROBERT GABRIEL MUGABE INTERNATIONAL HARARE, ZI",
+   "lat": -17.930219,
+   "lon": 31.094329,
+   "elev": 1489.56
+  },
+  "isd_missing_h": {
+   "tdb": 1374,
+   "tdp": 1380,
+   "wdir": 2282,
+   "wspd": 1392
+  },
+  "power_T2M_bias_vs_station_K": 0.27,
+  "power_T2M_rmse_vs_station_K": 2.02,
+  "filled_from_power_h": {
+   "tdb": 641,
+   "tdp": 642,
+   "wspd": 647,
+   "wdir": 789
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 0,
+   "ALLSKY_SFC_SW_DNI": 0,
+   "ALLSKY_SFC_SW_DIFF": 0,
+   "ALLSKY_SFC_LW_DWN": 2,
+   "PS": 0
+  },
+  "ghi_kwh": 2043.3,
+  "tmean": 18.61,
+  "hdd18": 659.0,
+  "cdd18": 881.0
+ },
+ "Harare_2018": {
+  "case": "Harare",
+  "year": 2018,
+  "tz": 2,
+  "power_lst_offset_h": 2,
+  "isd": {
+   "station": "67775",
+   "reports": 4151,
+   "name": "ROBERT GABRIEL MUGABE INTERNATIONAL HARARE, ZI",
+   "lat": -17.930219,
+   "lon": 31.094329,
+   "elev": 1489.56
+  },
+  "isd_missing_h": {
+   "tdb": 5220,
+   "tdp": 5222,
+   "wdir": 5665,
+   "wspd": 5232
+  },
+  "power_T2M_bias_vs_station_K": -0.41,
+  "power_T2M_rmse_vs_station_K": 2.2,
+  "filled_from_power_h": {
+   "tdb": 2590,
+   "tdp": 2588,
+   "wspd": 2594,
+   "wdir": 2962
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 0,
+   "ALLSKY_SFC_SW_DNI": 0,
+   "ALLSKY_SFC_SW_DIFF": 0,
+   "ALLSKY_SFC_LW_DWN": 2,
+   "PS": 0
+  },
+  "ghi_kwh": 2134.7,
+  "tmean": 18.61,
+  "hdd18": 711.0,
+  "cdd18": 935.0
+ },
+ "Harare_2019": {
+  "case": "Harare",
+  "year": 2019,
+  "tz": 2,
+  "power_lst_offset_h": 2,
+  "isd": {
+   "station": "67775",
+   "reports": 4835,
+   "name": "ROBERT GABRIEL MUGABE INTERNATIONAL HARARE, ZI",
+   "lat": -17.930219,
+   "lon": 31.094329,
+   "elev": 1489.56
+  },
+  "isd_missing_h": {
+   "tdb": 4413,
+   "tdp": 4421,
+   "wdir": 5117,
+   "wspd": 4400
+  },
+  "power_T2M_bias_vs_station_K": -1.17,
+  "power_T2M_rmse_vs_station_K": 2.23,
+  "filled_from_power_h": {
+   "tdb": 1946,
+   "tdp": 1947,
+   "wspd": 1946,
+   "wdir": 2447
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 0,
+   "ALLSKY_SFC_SW_DNI": 0,
+   "ALLSKY_SFC_SW_DIFF": 0,
+   "ALLSKY_SFC_LW_DWN": 2,
+   "PS": 0
+  },
+  "ghi_kwh": 2211.0,
+  "tmean": 18.99,
+  "hdd18": 715.0,
+  "cdd18": 1078.0
+ },
+ "Harare_2020": {
+  "case": "Harare",
+  "year": 2020,
+  "tz": 2,
+  "power_lst_offset_h": 2,
+  "isd": {
+   "station": "67775",
+   "reports": 2841,
+   "name": "ROBERT GABRIEL MUGABE INTERNATIONAL HARARE, ZI",
+   "lat": -17.930219,
+   "lon": 31.094329,
+   "elev": 1489.56
+  },
+  "isd_missing_h": {
+   "tdb": 6260,
+   "tdp": 6261,
+   "wdir": 6684,
+   "wspd": 6280
+  },
+  "power_T2M_bias_vs_station_K": -1.19,
+  "power_T2M_rmse_vs_station_K": 2.31,
+  "filled_from_power_h": {
+   "tdb": 4510,
+   "tdp": 4509,
+   "wspd": 4529,
+   "wdir": 4891
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 0,
+   "ALLSKY_SFC_SW_DNI": 0,
+   "ALLSKY_SFC_SW_DIFF": 0,
+   "ALLSKY_SFC_LW_DWN": 2,
+   "PS": 0
+  },
+  "ghi_kwh": 2100.2,
+  "tmean": 18.49,
+  "hdd18": 790.0,
+  "cdd18": 967.0
+ },
+ "Harare_2021": {
+  "case": "Harare",
+  "year": 2021,
+  "tz": 2,
+  "power_lst_offset_h": 2,
+  "isd": {
+   "station": "67775",
+   "reports": 4567,
+   "name": "ROBERT GABRIEL MUGABE INTERNATIONAL HARARE, ZI",
+   "lat": -17.930219,
+   "lon": 31.094329,
+   "elev": 1489.56
+  },
+  "isd_missing_h": {
+   "tdb": 4636,
+   "tdp": 4631,
+   "wdir": 5206,
+   "wspd": 4625
+  },
+  "power_T2M_bias_vs_station_K": 0.4,
+  "power_T2M_rmse_vs_station_K": 2.26,
+  "filled_from_power_h": {
+   "tdb": 2834,
+   "tdp": 2836,
+   "wspd": 2833,
+   "wdir": 3185
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 0,
+   "ALLSKY_SFC_SW_DNI": 0,
+   "ALLSKY_SFC_SW_DIFF": 0,
+   "ALLSKY_SFC_LW_DWN": 2,
+   "PS": 0
+  },
+  "ghi_kwh": 2118.9,
+  "tmean": 18.57,
+  "hdd18": 746.0,
+  "cdd18": 953.0
+ },
+ "Harare_2022": {
+  "case": "Harare",
+  "year": 2022,
+  "tz": 2,
+  "power_lst_offset_h": 2,
+  "isd": {
+   "station": "67775",
+   "reports": 5405,
+   "name": "ROBERT GABRIEL MUGABE INTERNATIONAL HARARE, ZI",
+   "lat": -17.930219,
+   "lon": 31.094329,
+   "elev": 1489.56
+  },
+  "isd_missing_h": {
+   "tdb": 3928,
+   "tdp": 3933,
+   "wdir": 4838,
+   "wspd": 3968
+  },
+  "power_T2M_bias_vs_station_K": -0.03,
+  "power_T2M_rmse_vs_station_K": 2.01,
+  "filled_from_power_h": {
+   "tdb": 2431,
+   "tdp": 2432,
+   "wspd": 2473,
+   "wdir": 2900
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 0,
+   "ALLSKY_SFC_SW_DNI": 0,
+   "ALLSKY_SFC_SW_DIFF": 0,
+   "ALLSKY_SFC_LW_DWN": 2,
+   "PS": 0
+  },
+  "ghi_kwh": 2043.9,
+  "tmean": 18.41,
+  "hdd18": 711.0,
+  "cdd18": 859.0
+ },
+ "Harare_2023": {
+  "case": "Harare",
+  "year": 2023,
+  "tz": 2,
+  "power_lst_offset_h": 2,
+  "isd": {
+   "station": "67775",
+   "reports": 7468,
+   "name": "ROBERT GABRIEL MUGABE INTERNATIONAL HARARE, ZI",
+   "lat": -17.930219,
+   "lon": 31.094329,
+   "elev": 1489.56
+  },
+  "isd_missing_h": {
+   "tdb": 2449,
+   "tdp": 2449,
+   "wdir": 3042,
+   "wspd": 2440
+  },
+  "power_T2M_bias_vs_station_K": -0.4,
+  "power_T2M_rmse_vs_station_K": 2.28,
+  "filled_from_power_h": {
+   "tdb": 1128,
+   "tdp": 1129,
+   "wspd": 1128,
+   "wdir": 1399
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 0,
+   "ALLSKY_SFC_SW_DNI": 0,
+   "ALLSKY_SFC_SW_DIFF": 0,
+   "ALLSKY_SFC_LW_DWN": 2,
+   "PS": 0
+  },
+  "ghi_kwh": 2117.2,
+  "tmean": 19.34,
+  "hdd18": 600.0,
+  "cdd18": 1090.0
+ },
+ "Harare_2024": {
+  "case": "Harare",
+  "year": 2024,
+  "tz": 2,
+  "power_lst_offset_h": 2,
+  "isd": {
+   "station": "67775",
+   "reports": 8186,
+   "name": "ROBERT GABRIEL MUGABE INTERNATIONAL HARARE, ZI",
+   "lat": -17.930219,
+   "lon": 31.094329,
+   "elev": 1489.56
+  },
+  "isd_missing_h": {
+   "tdb": 2473,
+   "tdp": 2475,
+   "wdir": 3106,
+   "wspd": 2450
+  },
+  "power_T2M_bias_vs_station_K": -0.79,
+  "power_T2M_rmse_vs_station_K": 2.44,
+  "filled_from_power_h": {
+   "tdb": 1018,
+   "tdp": 1019,
+   "wspd": 1013,
+   "wdir": 1162
+  },
+  "power_missing_h": {
+   "ALLSKY_SFC_SW_DWN": 0,
+   "ALLSKY_SFC_SW_DNI": 0,
+   "ALLSKY_SFC_SW_DIFF": 0,
+   "ALLSKY_SFC_LW_DWN": 2,
+   "PS": 0
+  },
+  "ghi_kwh": 2221.5,
+  "tmean": 19.72,
+  "hdd18": 602.0,
+  "cdd18": 1229.0
+ },
+ "Xian_CSWD": {
+  "tmean": 14.12,
+  "ghi_kwh": 1181.3,
+  "hdd18": 2399,
+  "cdd18": 982
+ },
+ "Harare_TMYx": {
+  "tmean": 19.14,
+  "ghi_kwh": 2126.1,
+  "hdd18": 601,
+  "cdd18": 1016
+ },
+ "Regensburg_2017_check": {
+  "ghi_dwd_kwh": 1235.5,
+  "ghi_power_kwh": 1152.9,
+  "monthly_ghi_r": 0.996,
+  "hourly_ghi_rmse_wm2": 80.5,
+  "t_dwd_mean": 9.71,
+  "t_power_mean": 8.75,
+  "t_hourly_rmse": 2.34
+ },
+ "Regensburg_2018_check": {
+  "ghi_dwd_kwh": 1299.8,
+  "ghi_power_kwh": 1194.5,
+  "monthly_ghi_r": 0.998,
+  "hourly_ghi_rmse_wm2": 77.8,
+  "t_dwd_mean": 10.87,
+  "t_power_mean": 10.09,
+  "t_hourly_rmse": 2.2
+ }
+}

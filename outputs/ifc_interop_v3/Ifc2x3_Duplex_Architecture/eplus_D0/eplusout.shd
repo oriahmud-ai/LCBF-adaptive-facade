@@ -1,0 +1,280 @@
+Shadowing Combinations
+..Solar Distribution=FullInteriorAndExterior
+..In the following, only the first 10 reference surfaces will be shown.
+..But all surfaces are used in the calculations.
+==================================
+Surface=F1_N_W0 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F1_N_W1
+...Surface=F1_N_W2
+...Surface=F1_N_I0
+...Surface=F1_N_FLR
+...Surface=F1_N_CLG
+...Surface=F1_N_W1_WIN
+...Surface=F1_N_W2_WIN
+Number of receiving sub surfaces=1
+....Surface=F1_N_W0_WIN
+==================================
+Surface=F1_N_W0_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F1_N_W1 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F1_N_W0
+...Surface=F1_N_W2
+...Surface=F1_N_I0
+...Surface=F1_N_FLR
+...Surface=F1_N_CLG
+...Surface=F1_N_W0_WIN
+...Surface=F1_N_W2_WIN
+Number of receiving sub surfaces=1
+....Surface=F1_N_W1_WIN
+==================================
+Surface=F1_N_W1_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F1_N_W2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F1_N_W0
+...Surface=F1_N_W1
+...Surface=F1_N_I0
+...Surface=F1_N_FLR
+...Surface=F1_N_CLG
+...Surface=F1_N_W0_WIN
+...Surface=F1_N_W1_WIN
+Number of receiving sub surfaces=1
+....Surface=F1_N_W2_WIN
+==================================
+Surface=F1_N_W2_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F1_N_I0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F1_N_FLR is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F1_N_CLG is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F1_S_W0 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F1_S_W1
+...Surface=F1_S_W2
+...Surface=F1_S_I0
+...Surface=F1_S_FLR
+...Surface=F1_S_CLG
+...Surface=F1_S_W1_WIN
+...Surface=F1_S_W2_WIN
+Number of receiving sub surfaces=1
+....Surface=F1_S_W0_WIN
+==================================
+Surface=F1_S_W0_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F1_S_W1 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F1_S_W0
+...Surface=F1_S_W2
+...Surface=F1_S_I0
+...Surface=F1_S_FLR
+...Surface=F1_S_CLG
+...Surface=F1_S_W0_WIN
+...Surface=F1_S_W2_WIN
+Number of receiving sub surfaces=1
+....Surface=F1_S_W1_WIN
+==================================
+Surface=F1_S_W1_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F1_S_W2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F1_S_W0
+...Surface=F1_S_W1
+...Surface=F1_S_I0
+...Surface=F1_S_FLR
+...Surface=F1_S_CLG
+...Surface=F1_S_W0_WIN
+...Surface=F1_S_W1_WIN
+Number of receiving sub surfaces=1
+....Surface=F1_S_W2_WIN
+==================================
+Surface=F1_S_W2_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F1_S_I0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F1_S_FLR is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F1_S_CLG is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_N_W0 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F2_N_W1
+...Surface=F2_N_W2
+...Surface=F2_N_I0
+...Surface=F2_N_FLR
+...Surface=F2_N_RF
+...Surface=F2_N_W1_WIN
+...Surface=F2_N_W2_WIN
+Number of receiving sub surfaces=1
+....Surface=F2_N_W0_WIN
+==================================
+Surface=F2_N_W0_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_N_W1 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F2_N_W0
+...Surface=F2_N_W2
+...Surface=F2_N_I0
+...Surface=F2_N_FLR
+...Surface=F2_N_RF
+...Surface=F2_N_W0_WIN
+...Surface=F2_N_W2_WIN
+Number of receiving sub surfaces=1
+....Surface=F2_N_W1_WIN
+==================================
+Surface=F2_N_W1_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_N_W2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F2_N_W0
+...Surface=F2_N_W1
+...Surface=F2_N_I0
+...Surface=F2_N_FLR
+...Surface=F2_N_RF
+...Surface=F2_N_W0_WIN
+...Surface=F2_N_W1_WIN
+Number of receiving sub surfaces=1
+....Surface=F2_N_W2_WIN
+==================================
+Surface=F2_N_W2_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_N_I0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_N_FLR is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_N_RF is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_S_W0 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F2_S_W1
+...Surface=F2_S_W2
+...Surface=F2_S_I0
+...Surface=F2_S_FLR
+...Surface=F2_S_RF
+...Surface=F2_S_W1_WIN
+...Surface=F2_S_W2_WIN
+Number of receiving sub surfaces=1
+....Surface=F2_S_W0_WIN
+==================================
+Surface=F2_S_W0_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_S_W1 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F2_S_W0
+...Surface=F2_S_W2
+...Surface=F2_S_I0
+...Surface=F2_S_FLR
+...Surface=F2_S_RF
+...Surface=F2_S_W0_WIN
+...Surface=F2_S_W2_WIN
+Number of receiving sub surfaces=1
+....Surface=F2_S_W1_WIN
+==================================
+Surface=F2_S_W1_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_S_W2 is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=7
+...Surface=F2_S_W0
+...Surface=F2_S_W1
+...Surface=F2_S_I0
+...Surface=F2_S_FLR
+...Surface=F2_S_RF
+...Surface=F2_S_W0_WIN
+...Surface=F2_S_W1_WIN
+Number of receiving sub surfaces=1
+....Surface=F2_S_W2_WIN
+==================================
+Surface=F2_S_W2_WIN is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_S_I0 is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_S_FLR is not used as Receiving Surface in calculations.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0
+==================================
+Surface=F2_S_RF is used as Receiving Surface in calculations and is convex.
+Number of general casting surfaces=0
+Number of back surfaces=0
+Number of receiving sub surfaces=0

@@ -1,0 +1,168 @@
+Version,25.2;
+Building,Xian,180.1880209993958,City,0.04,0.4,FullInteriorAndExterior,25,6;
+Timestep,20;
+SimulationControl,No,No,No,No,Yes,No,1;
+GlobalGeometryRules,UpperLeftCorner,Counterclockwise,Relative,Relative,Relative;
+RunPeriod,annual,1,1,,12,31,,Sunday,Yes,Yes,No,Yes,Yes;
+ShadowCalculation,PolygonClipping,Periodic,20,15000;
+SurfaceConvectionAlgorithm:Inside,TARP;
+SurfaceConvectionAlgorithm:Outside,DOE-2;
+HeatBalanceAlgorithm,ConductionTransferFunction;
+ScheduleTypeLimits,Fraction,0,1,Continuous;
+ScheduleTypeLimits,Temperature,-60,200,Continuous;
+ScheduleTypeLimits,Any,,,Continuous;
+ScheduleTypeLimits,Control,0,4,Discrete;
+Site:GroundTemperature:BuildingSurface,14.2,13.2,12.9,13.2,14.7,16.4,17.8,18.9,19.1,18.5,17.2,15.7;
+Material,plaster_15mm,MediumRough,0.015,0.7,1400,1000,0.9,0.6,0.6;
+Material,mineral_wool_137mm,MediumRough,0.1374,0.035,60,1030,0.9,0.7,0.7;
+Material,concrete_200mm,MediumRough,0.2,2.0,2400,900,0.9,0.7,0.7;
+Construction,C_wall,plaster_15mm,mineral_wool_137mm,concrete_200mm,plaster_15mm;
+Material,mineral_wool_5mm,MediumRough,0.005,0.035,60,1030,0.9,0.7,0.7;
+Material,concrete_250mm,MediumRough,0.25,2.0,2400,900,0.9,0.7,0.7;
+Construction,C_roof,mineral_wool_5mm,concrete_250mm;
+Material,mineral_wool_287mm,MediumRough,0.2867,0.035,60,1030,0.9,0.7,0.7;
+Material,screed_50mm,MediumRough,0.05,0.93,1800,1000,0.9,0.7,0.7;
+Construction,C_ground,mineral_wool_287mm,concrete_200mm,screed_50mm;
+Material,slab_int,MediumRough,0.15,2.0,2400,900,0.9,0.7,0.7;
+Material,gyp_int,Smooth,0.0125,0.25,900,1000,0.9,0.5,0.5;
+Material:AirGap,airgap_int,0.15;
+Construction,C_floor_int,slab_int;
+Construction,C_ceiling_int,slab_int;
+Material,brick_int,MediumRough,0.24,0.70,1800,840,0.9,0.7,0.7;
+Construction,C_part,brick_int;
+Material,furniture,MediumSmooth,0.05,0.15,600,1600,0.9,0.5,0.5;
+Construction,C_mass,furniture;
+WindowMaterial:SimpleGlazingSystem,GL0,5.5617,0.6500,0.7500;
+Construction,C_win0,GL0;
+WindowMaterial:SimpleGlazingSystem,GL1,5.5617,0.6500,0.7500;
+Construction,C_win1,GL1;
+WindowMaterial:SimpleGlazingSystem,GL2,5.5617,0.6500,0.7500;
+Construction,C_win2,GL2;
+WindowMaterial:SimpleGlazingSystem,GL3,5.5617,0.1300,0.1875;
+Construction,C_win3,GL3;
+WindowMaterial:SimpleGlazingSystem,GL4,5.5617,0.1300,0.1875;
+Construction,C_win4,GL4;
+WindowMaterial:SimpleGlazingSystem,GL5,5.5617,0.1300,0.1875;
+Construction,C_win5,GL5;
+Schedule:File,OCC,Fraction,/home/user/lcbf/outputs/ifc_interop_v3/Ifc4_SampleHouse/eplus_D0/sched.csv,1,0,8760,Comma,No,60;
+Schedule:File,LIGHTS,Fraction,/home/user/lcbf/outputs/ifc_interop_v3/Ifc4_SampleHouse/eplus_D0/sched.csv,2,0,8760,Comma,No,60;
+Schedule:File,EQUIP,Fraction,/home/user/lcbf/outputs/ifc_interop_v3/Ifc4_SampleHouse/eplus_D0/sched.csv,3,0,8760,Comma,No,60;
+Schedule:File,HTGSP,Temperature,/home/user/lcbf/outputs/ifc_interop_v3/Ifc4_SampleHouse/eplus_D0/sched.csv,4,0,8760,Comma,No,60;
+Schedule:File,CLGSP,Temperature,/home/user/lcbf/outputs/ifc_interop_v3/Ifc4_SampleHouse/eplus_D0/sched.csv,5,0,8760,Comma,No,60;
+Schedule:Constant,ALWAYS1,Any,1;
+Schedule:Constant,ACT,Any,110;
+ThermostatSetpoint:DualSetpoint,DUALSP,HTGSP,CLGSP;
+Schedule:Constant,CTRLTYPE,Control,4;
+Schedule:File,WS_E,Any,/home/user/lcbf/outputs/ifc_interop_v3/Ifc4_SampleHouse/eplus_D0/winstate.csv,1,0,8760,Comma,No,60;
+Schedule:File,WS_N,Any,/home/user/lcbf/outputs/ifc_interop_v3/Ifc4_SampleHouse/eplus_D0/winstate.csv,2,0,8760,Comma,No,60;
+Schedule:File,WS_S,Any,/home/user/lcbf/outputs/ifc_interop_v3/Ifc4_SampleHouse/eplus_D0/winstate.csv,3,0,8760,Comma,No,60;
+Schedule:File,WS_W,Any,/home/user/lcbf/outputs/ifc_interop_v3/Ifc4_SampleHouse/eplus_D0/winstate.csv,4,0,8760,Comma,No,60;
+Zone,F1_N,0,0,0,0,1,1,2.5,95.131;
+BuildingSurface:Detailed,F1_N_W0,Wall,C_wall,F1_N,,Outdoors,,SunExposed,WindExposed,AutoCalculate,4,14.1649,2.6864,2.5000,14.1649,2.6864,0.0000,14.1649,5.3728,0.0000,14.1649,5.3728,2.5000;
+FenestrationSurface:Detailed,F1_N_W0_WIN,Window,C_win0,F1_N_W0,,AutoCalculate,,1,4,14.1649,2.8864,2.3500,14.1649,2.8864,0.1500,14.1649,5.1728,0.1500,14.1649,5.1728,2.3500;
+BuildingSurface:Detailed,F1_N_W1,Wall,C_wall,F1_N,,Outdoors,,SunExposed,WindExposed,AutoCalculate,4,14.1649,5.3728,2.5000,14.1649,5.3728,0.0000,0.0000,5.3728,0.0000,0.0000,5.3728,2.5000;
+FenestrationSurface:Detailed,F1_N_W1_WIN,Window,C_win0,F1_N_W1,,AutoCalculate,,1,4,13.9649,5.3728,1.8767,13.9649,5.3728,0.8233,0.2000,5.3728,0.8233,0.2000,5.3728,1.8767;
+BuildingSurface:Detailed,F1_N_W2,Wall,C_wall,F1_N,,Outdoors,,SunExposed,WindExposed,AutoCalculate,4,0.0000,5.3728,2.5000,0.0000,5.3728,0.0000,0.0000,2.6864,0.0000,0.0000,2.6864,2.5000;
+BuildingSurface:Detailed,F1_N_I0,Wall,C_part,F1_N,,Surface,F1_S_I0,NoSun,NoWind,AutoCalculate,4,0.0000,2.6864,2.5000,0.0000,2.6864,0.0000,14.1649,2.6864,0.0000,14.1649,2.6864,2.5000;
+BuildingSurface:Detailed,F1_N_FLR,Floor,C_ground,F1_N,,Ground,,NoSun,NoWind,AutoCalculate,4,0.0000,5.3728,0.0000,14.1649,5.3728,0.0000,14.1649,2.6864,0.0000,0.0000,2.6864,0.0000;
+BuildingSurface:Detailed,F1_N_RF,Roof,C_roof,F1_N,,Outdoors,,SunExposed,WindExposed,AutoCalculate,4,0.0000,2.6864,2.5000,14.1649,2.6864,2.5000,14.1649,5.3728,2.5000,0.0000,5.3728,2.5000;
+People,F1_N_PPL,F1_N,OCC,People/Area,,0.035,,0.3,0.318,ACT;
+Lights,F1_N_LTS,F1_N,LIGHTS,Watts/Area,,6.0,,0,0.37,0.18;
+ElectricEquipment,F1_N_EQ,F1_N,EQUIP,Watts/Area,,7.860320609578308,,0,0.5,0;
+ZoneInfiltration:DesignFlowRate,F1_N_INF,F1_N,ALWAYS1,AirChanges/Hour,,,,0.4254420626709487,1,0,0,0;
+ZoneHVAC:IdealLoadsAirSystem,F1_N_IL,,F1_N_SUP,,,50,13,0.0156,0.0077,NoLimit,,,NoLimit,,,,,ConstantSupplyHumidityRatio,,ConstantSupplyHumidityRatio;
+ZoneHVAC:EquipmentList,F1_N_EQL,SequentialLoad,ZoneHVAC:IdealLoadsAirSystem,F1_N_IL,1,1,,;
+ZoneHVAC:EquipmentConnections,F1_N,F1_N_EQL,F1_N_SUP,,F1_N_AIR,F1_N_RET;
+ZoneControl:Thermostat,F1_N_TSTAT,F1_N,CTRLTYPE,ThermostatSetpoint:DualSetpoint,DUALSP;
+Zone,F1_S,0,0,0,0,1,1,2.5,95.131;
+BuildingSurface:Detailed,F1_S_W0,Wall,C_wall,F1_S,,Outdoors,,SunExposed,WindExposed,AutoCalculate,4,0.0000,0.0000,2.5000,0.0000,0.0000,0.0000,14.1649,0.0000,0.0000,14.1649,0.0000,2.5000;
+FenestrationSurface:Detailed,F1_S_W0_WIN,Window,C_win0,F1_S_W0,,AutoCalculate,,1,4,0.2000,0.0000,1.5953,0.2000,0.0000,1.1047,13.9649,0.0000,1.1047,13.9649,0.0000,1.5953;
+BuildingSurface:Detailed,F1_S_W1,Wall,C_wall,F1_S,,Outdoors,,SunExposed,WindExposed,AutoCalculate,4,14.1649,0.0000,2.5000,14.1649,0.0000,0.0000,14.1649,2.6864,0.0000,14.1649,2.6864,2.5000;
+FenestrationSurface:Detailed,F1_S_W1_WIN,Window,C_win0,F1_S_W1,,AutoCalculate,,1,4,14.1649,0.2000,2.3500,14.1649,0.2000,0.1500,14.1649,2.4864,0.1500,14.1649,2.4864,2.3500;
+BuildingSurface:Detailed,F1_S_W2,Wall,C_wall,F1_S,,Outdoors,,SunExposed,WindExposed,AutoCalculate,4,0.0000,2.6864,2.5000,0.0000,2.6864,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,2.5000;
+BuildingSurface:Detailed,F1_S_I0,Wall,C_part,F1_S,,Surface,F1_N_I0,NoSun,NoWind,AutoCalculate,4,14.1649,2.6864,2.5000,14.1649,2.6864,0.0000,0.0000,2.6864,0.0000,0.0000,2.6864,2.5000;
+BuildingSurface:Detailed,F1_S_FLR,Floor,C_ground,F1_S,,Ground,,NoSun,NoWind,AutoCalculate,4,0.0000,2.6864,0.0000,14.1649,2.6864,0.0000,14.1649,0.0000,0.0000,0.0000,0.0000,0.0000;
+BuildingSurface:Detailed,F1_S_RF,Roof,C_roof,F1_S,,Outdoors,,SunExposed,WindExposed,AutoCalculate,4,0.0000,0.0000,2.5000,14.1649,0.0000,2.5000,14.1649,2.6864,2.5000,0.0000,2.6864,2.5000;
+People,F1_S_PPL,F1_S,OCC,People/Area,,0.035,,0.3,0.318,ACT;
+Lights,F1_S_LTS,F1_S,LIGHTS,Watts/Area,,6.0,,0,0.37,0.18;
+ElectricEquipment,F1_S_EQ,F1_S,EQUIP,Watts/Area,,7.860320609578308,,0,0.5,0;
+ZoneInfiltration:DesignFlowRate,F1_S_INF,F1_S,ALWAYS1,AirChanges/Hour,,,,0.4254420626709487,1,0,0,0;
+ZoneHVAC:IdealLoadsAirSystem,F1_S_IL,,F1_S_SUP,,,50,13,0.0156,0.0077,NoLimit,,,NoLimit,,,,,ConstantSupplyHumidityRatio,,ConstantSupplyHumidityRatio;
+ZoneHVAC:EquipmentList,F1_S_EQL,SequentialLoad,ZoneHVAC:IdealLoadsAirSystem,F1_S_IL,1,1,,;
+ZoneHVAC:EquipmentConnections,F1_S,F1_S_EQL,F1_S_SUP,,F1_S_AIR,F1_S_RET;
+ZoneControl:Thermostat,F1_S_TSTAT,F1_S,CTRLTYPE,ThermostatSetpoint:DualSetpoint,DUALSP;
+EnergyManagementSystem:ConstructionIndexVariable,CI0,C_win0;
+EnergyManagementSystem:ConstructionIndexVariable,CI1,C_win1;
+EnergyManagementSystem:ConstructionIndexVariable,CI2,C_win2;
+EnergyManagementSystem:ConstructionIndexVariable,CI3,C_win3;
+EnergyManagementSystem:ConstructionIndexVariable,CI4,C_win4;
+EnergyManagementSystem:ConstructionIndexVariable,CI5,C_win5;
+EnergyManagementSystem:Sensor,S_E,WS_E,Schedule Value;
+EnergyManagementSystem:Actuator,A_F1_N_W0_WIN,F1_N_W0_WIN,Surface,Construction State;
+EnergyManagementSystem:Actuator,A_F1_S_W1_WIN,F1_S_W1_WIN,Surface,Construction State;
+EnergyManagementSystem:Sensor,S_N,WS_N,Schedule Value;
+EnergyManagementSystem:Actuator,A_F1_N_W1_WIN,F1_N_W1_WIN,Surface,Construction State;
+EnergyManagementSystem:Sensor,S_S,WS_S,Schedule Value;
+EnergyManagementSystem:Actuator,A_F1_S_W0_WIN,F1_S_W0_WIN,Surface,Construction State;
+EnergyManagementSystem:Sensor,S_W,WS_W,Schedule Value;
+EnergyManagementSystem:Program,WINSTATE,
+  IF S_E == 0,
+  SET A_F1_N_W0_WIN = CI0,
+  SET A_F1_S_W1_WIN = CI0,
+  ELSEIF S_E == 1,
+  SET A_F1_N_W0_WIN = CI1,
+  SET A_F1_S_W1_WIN = CI1,
+  ELSEIF S_E == 2,
+  SET A_F1_N_W0_WIN = CI2,
+  SET A_F1_S_W1_WIN = CI2,
+  ELSEIF S_E == 3,
+  SET A_F1_N_W0_WIN = CI3,
+  SET A_F1_S_W1_WIN = CI3,
+  ELSEIF S_E == 4,
+  SET A_F1_N_W0_WIN = CI4,
+  SET A_F1_S_W1_WIN = CI4,
+  ELSEIF S_E == 5,
+  SET A_F1_N_W0_WIN = CI5,
+  SET A_F1_S_W1_WIN = CI5,
+  ENDIF,
+  IF S_N == 0,
+  SET A_F1_N_W1_WIN = CI0,
+  ELSEIF S_N == 1,
+  SET A_F1_N_W1_WIN = CI1,
+  ELSEIF S_N == 2,
+  SET A_F1_N_W1_WIN = CI2,
+  ELSEIF S_N == 3,
+  SET A_F1_N_W1_WIN = CI3,
+  ELSEIF S_N == 4,
+  SET A_F1_N_W1_WIN = CI4,
+  ELSEIF S_N == 5,
+  SET A_F1_N_W1_WIN = CI5,
+  ENDIF,
+  IF S_S == 0,
+  SET A_F1_S_W0_WIN = CI0,
+  ELSEIF S_S == 1,
+  SET A_F1_S_W0_WIN = CI1,
+  ELSEIF S_S == 2,
+  SET A_F1_S_W0_WIN = CI2,
+  ELSEIF S_S == 3,
+  SET A_F1_S_W0_WIN = CI3,
+  ELSEIF S_S == 4,
+  SET A_F1_S_W0_WIN = CI4,
+  ELSEIF S_S == 5,
+  SET A_F1_S_W0_WIN = CI5,
+  ENDIF,
+  IF S_W == 0,
+  ELSEIF S_W == 1,
+  ELSEIF S_W == 2,
+  ELSEIF S_W == 3,
+  ELSEIF S_W == 4,
+  ELSEIF S_W == 5,
+  ENDIF;
+EnergyManagementSystem:ProgramCallingManager,WINMGR,BeginTimestepBeforePredictor,WINSTATE;
+Output:SQLite,SimpleAndTabular;
+Output:Variable,*,Zone Ideal Loads Supply Air Total Heating Energy,Hourly;
+Output:Variable,*,Zone Ideal Loads Supply Air Total Cooling Energy,Hourly;
+Output:Variable,*,Zone Ideal Loads Zone Sensible Heating Energy,Hourly;
+Output:Variable,*,Zone Ideal Loads Zone Sensible Cooling Energy,Hourly;
+Output:Meter,InteriorLights:Electricity,Hourly;
+Output:Meter,InteriorEquipment:Electricity,Hourly;

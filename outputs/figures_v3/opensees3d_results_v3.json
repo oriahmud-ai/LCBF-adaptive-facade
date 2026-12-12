@@ -1,0 +1,65 @@
+{
+ "Harare": {
+  "case": "Harare",
+  "section": "RHS100x50x2",
+  "beta": 3.9492410930575224,
+  "util_uls_design": 0.5209694485143863,
+  "util_sls_design": 0.6143977613532501,
+  "facade_length": 12.6,
+  "n_posts": 10,
+  "storeys": 1,
+  "nodes": 30,
+  "elements": 38,
+  "wk": 600.0,
+  "max_util": 0.5247713109169129,
+  "crit_element": "post",
+  "crit_xyz": [
+   3.0,
+   0.0,
+   0.65
+  ],
+  "max_disp_mm": 11.911826656234187
+ },
+ "Regensburg": {
+  "case": "Regensburg",
+  "section": "RHS120x40x2",
+  "beta": 4.119546611261278,
+  "util_uls_design": 0.4949151550798478,
+  "util_sls_design": 0.4896940936370767,
+  "facade_length": 27.0,
+  "n_posts": 19,
+  "storeys": 3,
+  "nodes": 133,
+  "elements": 222,
+  "wk": 600.0,
+  "max_util": 0.5210524244063318,
+  "crit_element": "post",
+  "crit_xyz": [
+   24.0,
+   0.0,
+   0.8125
+  ],
+  "max_disp_mm": 11.536786156508663
+ },
+ "Xian": {
+  "case": "Xian",
+  "section": "RHS120x50x2",
+  "beta": 4.11903238935776,
+  "util_uls_design": 0.49391944445563113,
+  "util_sls_design": 0.4310119788672879,
+  "facade_length": 12.0,
+  "n_posts": 9,
+  "storeys": 6,
+  "nodes": 117,
+  "elements": 204,
+  "wk": 820.0,
+  "max_util": 0.5454072313621777,
+  "crit_element": "post",
+  "crit_xyz": [
+   3.0,
+   0.0,
+   0.75
+  ],
+  "max_disp_mm": 9.686585220661316
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "case": "Harare",
+ "n": 1200,
+ "n_feasible": 0,
+ "agreement": {
+  "spearman": 0.9973614634454607,
+  "spearman_p": 0.0,
+  "kendall": 0.960650542118432,
+  "share_agg_below_revised": 1.0,
+  "cancelled_fraction_mean": 0.043210610607245625,
+  "cancelled_fraction_p95": 0.07451460625855316,
+  "L1_mean": 298.05809336117767,
+  "L1_agg_mean": 285.2965728128498,
+  "spearman_L1_ec_changes": 0.7315279769658916,
+  "spearman_L1agg_ec_changes": 0.708165565518593,
+  "spearman_L1_louvre_moves": 0.9284337008705336,
+  "spearman_L1agg_louvre_moves": 0.9380958512686388,
+  "spearman_L1_ec_magnitude": 0.9476190867900693,
+  "spearman_L1agg_ec_magnitude": 0.9374120963856452
+ },
+ "selection": {}
+}

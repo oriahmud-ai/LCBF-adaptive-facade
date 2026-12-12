@@ -1,0 +1,49 @@
+case,quantity,matlab,python,rel_err
+harare,Eq. (10) L1,192.711533,192.711534,4.11e-09
+harare,Eq. (10) L2,5.733608,5.733608,2.66e-08
+harare,Eq. (10) L1_agg,192.444981,192.444981,2.64e-09
+harare,Eq. (10) L2_agg,5.727392,5.727392,2.8e-08
+harare,Eq. (10) ec_changes,3052.0,3052.0,0.0
+harare,Eq. (10) louvre_moves,194.0,194.0,0.0
+harare,conformal margin fglare,0.000865,0.000865,0.0
+harare,conformal test coverage fglare,0.88,0.88,0.0
+harare,conformal margin overheat_h,25.976797,25.976797,0.0
+harare,conformal test coverage overheat_h,0.925,0.925,0.0
+harare,conformal margin LCC,10.129895,10.129895,0.0
+harare,conformal test coverage LCC,0.89,0.89,0.0
+harare,conformal margin WLC,15.797455,15.797455,0.0
+harare,conformal test coverage WLC,0.925,0.925,0.0
+harare,FORM beta,3.9493,3.9492,2.5321584118387364e-05
+harare,crude MC beta (independent samples),3.947,3.947,0.0
+regensburg,Eq. (10) L1,94.827332,94.827338,6.55e-08
+regensburg,Eq. (10) L2,2.902653,2.902653,5.52e-08
+regensburg,Eq. (10) L1_agg,89.892083,89.892086,3.15e-08
+regensburg,Eq. (10) L2_agg,2.739488,2.739487,8.77e-08
+regensburg,Eq. (10) ec_changes,1486.0,1486.0,0.0
+regensburg,Eq. (10) louvre_moves,42.0,42.0,0.0
+regensburg,conformal margin fglare,0.001225,0.001225,0.0
+regensburg,conformal test coverage fglare,0.92,0.92,0.0
+regensburg,conformal margin overheat_h,20.262094,20.262094,0.0
+regensburg,conformal test coverage overheat_h,0.92,0.92,0.0
+regensburg,conformal margin LCC,3.630818,3.630818,0.0
+regensburg,conformal test coverage LCC,0.865,0.865,0.0
+regensburg,conformal margin WLC,6.833547,6.833547,0.0
+regensburg,conformal test coverage WLC,0.89,0.89,0.0
+regensburg,FORM beta,4.1196,4.1195,2.427479062983018e-05
+regensburg,crude MC beta (independent samples),4.096,4.091,0.001222195062331899
+xian,Eq. (10) L1,293.461538,293.461538,9.68e-16
+xian,Eq. (10) L2,9.071696,9.071696,5.87e-16
+xian,Eq. (10) L1_agg,271.90035,271.90035,6.27e-16
+xian,Eq. (10) L2_agg,8.699023,8.699023,4.08e-16
+xian,Eq. (10) ec_changes,3390.0,3390.0,0.0
+xian,Eq. (10) louvre_moves,620.0,620.0,0.0
+xian,conformal margin fglare,0.000407,0.000407,0.0
+xian,conformal test coverage fglare,0.925,0.925,0.0
+xian,conformal margin overheat_h,213.432869,213.432869,0.0
+xian,conformal test coverage overheat_h,0.905,0.905,0.0
+xian,conformal margin LCC,1.788803,1.788803,0.0
+xian,conformal test coverage LCC,0.895,0.895,0.0
+xian,conformal margin WLC,24.196648,24.196648,0.0
+xian,conformal test coverage WLC,0.96,0.96,0.0
+xian,FORM beta,4.1191,4.119,2.427773731494831e-05
+xian,crude MC beta (independent samples),4.096,4.091,0.001222195062331899

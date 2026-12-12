@@ -1,0 +1,21 @@
+{
+ "status": {
+  "verified": 55,
+  "no DOI (standard, software, data or web source)": 22,
+  "verified (DataCite, Mendeley API)": 2,
+  "NOT VERIFIED (host not reachable)": 1
+ },
+ "n": 80,
+ "y2019_2026": 70,
+ "pre2019": 8,
+ "pre2019_refs": [
+  22,
+  55,
+  56,
+  57,
+  58,
+  61,
+  71,
+  76
+ ]
+}

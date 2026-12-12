@@ -1,0 +1,67 @@
+software,case,quantity,stata,python,abs_diff,agree
+Stata 18,Harare,B1 Kruskal–Wallis p,9.6e-12,9.600229246053805e-12,2.2924605380550075e-16,yes
+Stata 18,Harare,B1 Mann–Whitney p NSGA-II vs DE (unadjusted),0.64672458,0.6520436224006357,0.005319042400635743,yes
+Stata 18,Harare,B1 Mann–Whitney p NSGA-II vs GA (unadjusted),0.96462281,0.9705160513002812,0.005893241300281127,yes
+Stata 18,Harare,B1 Mann–Whitney p NSGA-II vs PSO (unadjusted),0.2675027,0.2707053377245183,0.0032026377245183424,yes
+Stata 18,Harare,B1 Mann–Whitney p NSGA-II vs Random (unadjusted),7.733e-10,8.101362326146452e-10,3.6836232614645235e-11,yes
+Stata 18,Harare,B1 Mann–Whitney p NSGA-II vs SA (unadjusted),0.17377704,0.1761275454839878,0.002350505483987797,yes
+Stata 18,Harare,B4 Wilcoxon p alpha 1% (Stata normal approx.; Python exact),1.734e-06,1.862645149230957e-09,1.732137354850769e-06,yes
+Stata 18,Harare,B4 Wilcoxon p alpha 2% (Stata normal approx.; Python exact),1.734e-06,1.862645149230957e-09,1.732137354850769e-06,yes
+Stata 18,Harare,B4 Wilcoxon p alpha 5% (Stata normal approx.; Python exact),1.734e-06,1.862645149230957e-09,1.732137354850769e-06,yes
+Stata 18,Harare,B4 Wilcoxon p alpha 10% (Stata normal approx.; Python exact),1.734e-06,1.862645149230957e-09,1.732137354850769e-06,yes
+Stata 18,Regensburg,B1 Kruskal–Wallis p,6.345e-14,6.345264017854265e-14,2.6401785426531835e-18,yes
+Stata 18,Regensburg,B1 Mann–Whitney p NSGA-II vs DE (unadjusted),0.05649587,0.05745954602854528,0.0009636760285452808,yes
+Stata 18,Regensburg,B1 Mann–Whitney p NSGA-II vs GA (unadjusted),0.68976096,0.6952153990669099,0.0054544390669099,yes
+Stata 18,Regensburg,B1 Mann–Whitney p NSGA-II vs PSO (unadjusted),0.13537779,0.13732283484699295,0.0019450448469929549,yes
+Stata 18,Regensburg,B1 Mann–Whitney p NSGA-II vs Random (unadjusted),6.415e-10,6.72195435841357e-10,3.069543584135698e-11,yes
+Stata 18,Regensburg,B1 Mann–Whitney p NSGA-II vs SA (unadjusted),0.03450051,0.03513659994217983,0.0006360899421798336,yes
+Stata 18,Regensburg,B4 Wilcoxon p alpha 1% (Stata normal approx.; Python exact),,nan,,both undefined (no differences)
+Stata 18,Regensburg,B4 Wilcoxon p alpha 2% (Stata normal approx.; Python exact),,nan,,both undefined (no differences)
+Stata 18,Regensburg,B4 Wilcoxon p alpha 5% (Stata normal approx.; Python exact),,nan,,both undefined (no differences)
+Stata 18,Regensburg,B4 Wilcoxon p alpha 10% (Stata normal approx.; Python exact),,nan,,both undefined (no differences)
+Stata 18,Xian,B1 Kruskal–Wallis p,2.264e-21,2.263657087580738e-21,3.429124192620865e-25,yes
+Stata 18,Xian,B1 Mann–Whitney p NSGA-II vs DE (unadjusted),0.16460906,0.1668661704632597,0.0022571104632596872,yes
+Stata 18,Xian,B1 Mann–Whitney p NSGA-II vs GA (unadjusted),0.68976096,0.6952153990669099,0.0054544390669099,yes
+Stata 18,Xian,B1 Mann–Whitney p NSGA-II vs PSO (unadjusted),0.02108995,0.021506179932511887,0.00041622993251188775,yes
+Stata 18,Xian,B1 Mann–Whitney p NSGA-II vs Random (unadjusted),3.879e-11,4.0771648468253186e-11,1.981648468253184e-12,yes
+Stata 18,Xian,B1 Mann–Whitney p NSGA-II vs SA (unadjusted),1.055e-08,1.1023399461097623e-08,4.733994610976233e-10,yes
+Stata 18,Xian,B4 Wilcoxon p alpha 1% (Stata normal approx.; Python exact),5.939e-06,2.684275835835317e-05,2.090375835835317e-05,yes
+Stata 18,Xian,B4 Wilcoxon p alpha 2% (Stata normal approx.; Python exact),5.939e-06,2.684275835835317e-05,2.090375835835317e-05,yes
+Stata 18,Xian,B4 Wilcoxon p alpha 5% (Stata normal approx.; Python exact),5.939e-06,2.684275835835317e-05,2.090375835835317e-05,yes
+Stata 18,Xian,B4 Wilcoxon p alpha 10% (Stata normal approx.; Python exact),5.939e-06,2.684275835835317e-05,2.090375835835317e-05,yes
+Stata 18,Regensburg,S0_H2_allyear heat NMBE 2018 (%),-18.63,-18.631878891316166,0.0018788913161671417,yes
+Stata 18,Regensburg,S0_H2_allyear heat CVRMSE 2018 (%),58.83,58.83446764201826,0.004467642018262552,yes
+Stata 18,Regensburg,S0_H2_allyear cool NMBE 2018 (%),-23.59,-23.591380087365724,0.0013800873657245916,yes
+Stata 18,Regensburg,S0_H2_allyear cool CVRMSE 2018 (%),110.7,110.70434795482049,0.004347954820488553,yes
+Stata 18,Regensburg,S1_H1_thermal heat NMBE 2018 (%),-20.15,-20.147607052734227,0.002392947265771994,yes
+Stata 18,Regensburg,S1_H1_thermal heat CVRMSE 2018 (%),59.3,59.296464410347966,0.00353558965203149,yes
+Stata 18,Regensburg,S1_H1_thermal cool NMBE 2018 (%),182.18,182.1774550462623,0.002544953737697142,yes
+Stata 18,Regensburg,S1_H1_thermal cool CVRMSE 2018 (%),316.01,316.0137864649458,0.003786464945790158,yes
+Stata 18,Regensburg,S2_H2_season2017 heat NMBE 2018 (%),-19.35,-19.34883041552013,0.0011695844798715882,yes
+Stata 18,Regensburg,S2_H2_season2017 heat CVRMSE 2018 (%),58.81,58.81277947664007,0.0027794766400646154,yes
+Stata 18,Regensburg,S2_H2_season2017 cool NMBE 2018 (%),-37.09,-37.09265881606373,0.002658816063728864,yes
+Stata 18,Regensburg,S2_H2_season2017 cool CVRMSE 2018 (%),111.42,111.41960817104166,0.0003918289583424439,yes
+Stata 18,Regensburg,S3_H2_changeover heat NMBE 2018 (%),-32.29,-32.28843754924444,0.0015624507555571654,yes
+Stata 18,Regensburg,S3_H2_changeover heat CVRMSE 2018 (%),66.84,66.84299932718056,0.00299932718056084,yes
+Stata 18,Regensburg,S3_H2_changeover cool NMBE 2018 (%),-21.46,-21.464748483690705,0.004748483690704575,yes
+Stata 18,Regensburg,S3_H2_changeover cool CVRMSE 2018 (%),108.72,108.72335705442836,0.0033570544283634263,yes
+Stata 18,Regensburg,S4_changeover_partcool heat NMBE 2018 (%),-32.29,-32.28843754924444,0.0015624507555571654,yes
+Stata 18,Regensburg,S4_changeover_partcool heat CVRMSE 2018 (%),66.84,66.84299932718056,0.00299932718056084,yes
+Stata 18,Regensburg,S4_changeover_partcool cool NMBE 2018 (%),-21.46,-21.464748483690705,0.004748483690704575,yes
+Stata 18,Regensburg,S4_changeover_partcool cool CVRMSE 2018 (%),108.72,108.72335705442836,0.0033570544283634263,yes
+Stata 18,Regensburg,S5_changeover_partcool_cop heat NMBE 2018 (%),-6.96,-6.9599973445446075,2.6554553924640345e-06,yes
+Stata 18,Regensburg,S5_changeover_partcool_cop heat CVRMSE 2018 (%),56.61,56.61399160921788,0.003991609217877112,yes
+Stata 18,Regensburg,S5_changeover_partcool_cop cool NMBE 2018 (%),1.98,1.9789594892107223,0.0010405107892776932,yes
+Stata 18,Regensburg,S5_changeover_partcool_cop cool CVRMSE 2018 (%),116.35,116.35383071977606,0.003830719776061642,yes
+Stata 18,Regensburg,S6_H1_changeover_partcool heat NMBE 2018 (%),-36.16,-36.15841294835501,0.0015870516449894012,yes
+Stata 18,Regensburg,S6_H1_changeover_partcool heat CVRMSE 2018 (%),71.49,71.49265112130944,0.002651121309440896,yes
+Stata 18,Regensburg,S6_H1_changeover_partcool cool NMBE 2018 (%),-9.45,-9.447619041365291,0.002380958634708108,yes
+Stata 18,Regensburg,S6_H1_changeover_partcool cool CVRMSE 2018 (%),106.83,106.82518355018436,0.0048164498156353375,yes
+Stata 18,Xian,LOMO W0_C0 NMBE (%),0.04,0.03510124463641795,0.004898755363582051,yes
+Stata 18,Xian,LOMO W0_C0 CVRMSE (%),16.31,16.307872242531168,0.002127757468830538,yes
+Stata 18,Xian,LOMO W0_C1 NMBE (%),-0.03,-0.026147210289930063,0.0038527897100699357,yes
+Stata 18,Xian,LOMO W0_C1 CVRMSE (%),17.64,17.640781799954,0.0007817999539980747,yes
+Stata 18,Xian,LOMO W1_C0 NMBE (%),-0.19,-0.1858156979391803,0.004184302060819711,yes
+Stata 18,Xian,LOMO W1_C0 CVRMSE (%),18.0,17.997371420798377,0.0026285792016231824,yes
+Stata 18,Xian,LOMO W1_C1 NMBE (%),0.47,0.47237345678043496,0.0023734567804349904,yes
+Stata 18,Xian,LOMO W1_C1 CVRMSE (%),20.56,20.55528100882646,0.004718991173540132,yes

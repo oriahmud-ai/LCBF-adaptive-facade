@@ -1,0 +1,416 @@
+{
+ "D0_ECL": {
+  "ifc": "regensburg/bim_v2/Regensburg_D0_ECL.ifc",
+  "counts": {
+   "wall": 12,
+   "window": 12,
+   "slab": 20,
+   "shading": 180,
+   "pv": 0,
+   "space": 15
+  },
+  "takeoff": {
+   "GFA_ifc": 1190.6999999999998,
+   "GFA_published": 1200.0,
+   "GFA_dev_pct": -0.7750000000000146,
+   "window_area_ifc": 268.33950000000004,
+   "window_area_model": 268.3395,
+   "window_dev_pct": 2.220446049250313e-14,
+   "roof_area_ifc": 396.9,
+   "roof_area_model": 396.9,
+   "wall_volume_ifc": 231.9474495000001,
+   "wall_volume_expected": 231.94744949999995,
+   "wall_volume_dev_pct": 6.661338147750939e-14,
+   "entities": 4940,
+   "counts": {
+    "IfcWall": 12,
+    "IfcWindow": 12,
+    "IfcOpeningElement": 12,
+    "IfcSlab": 20,
+    "IfcSpace": 15,
+    "IfcShadingDevice": 180,
+    "IfcSolarDevice": 0,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "regensburg/bim_v2/Regensburg_D0_ECL_render.png",
+  "x": {
+   "ec": 1,
+   "g1": 150.0,
+   "g2": 500.0,
+   "louvre": 1,
+   "hood": 0.0,
+   "roof_pv": 0.0,
+   "bipv": 0.0,
+   "m_al": 0,
+   "m_pv": 0
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "27.0 x 14.7 m core-perimeter plan reconstructed to the published 1200 m2 over 3 storeys (no drawings released)"
+   ],
+   "storey": [
+    "A",
+    "storey height 3.25 m assumed"
+   ],
+   "wwr": [
+    "P",
+    "WWR 0.33 per facade, one-zone EnergyPlus model of the data record"
+   ],
+   "envelope": [
+    "P",
+    "U-values of the data record; layer build-up assumed to meet them"
+   ],
+   "orientation": [
+    "P*",
+    "'Orientation 20' of the one-zone model applied to the plan"
+   ]
+  }
+ },
+ "D0": {
+  "ifc": "regensburg/bim_v2/Regensburg_D0.ifc",
+  "counts": {
+   "wall": 12,
+   "window": 12,
+   "slab": 20,
+   "shading": 0,
+   "pv": 0,
+   "space": 15
+  },
+  "takeoff": {
+   "GFA_ifc": 1190.6999999999998,
+   "GFA_published": 1200.0,
+   "GFA_dev_pct": -0.7750000000000146,
+   "window_area_ifc": 268.33950000000004,
+   "window_area_model": 268.3395,
+   "window_dev_pct": 2.220446049250313e-14,
+   "roof_area_ifc": 396.9,
+   "roof_area_model": 396.9,
+   "wall_volume_ifc": 231.9474495000001,
+   "wall_volume_expected": 231.94744949999995,
+   "wall_volume_dev_pct": 6.661338147750939e-14,
+   "entities": 1880,
+   "counts": {
+    "IfcWall": 12,
+    "IfcWindow": 12,
+    "IfcOpeningElement": 12,
+    "IfcSlab": 20,
+    "IfcSpace": 15,
+    "IfcShadingDevice": 0,
+    "IfcSolarDevice": 0,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "regensburg/bim_v2/Regensburg_D0_render.png",
+  "x": {
+   "ec": 0,
+   "g1": 150.0,
+   "g2": 500.0,
+   "louvre": 0,
+   "hood": 0.0,
+   "roof_pv": 0.0,
+   "bipv": 0.0,
+   "m_al": 0,
+   "m_pv": 0
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "27.0 x 14.7 m core-perimeter plan reconstructed to the published 1200 m2 over 3 storeys (no drawings released)"
+   ],
+   "storey": [
+    "A",
+    "storey height 3.25 m assumed"
+   ],
+   "wwr": [
+    "P",
+    "WWR 0.33 per facade, one-zone EnergyPlus model of the data record"
+   ],
+   "envelope": [
+    "P",
+    "U-values of the data record; layer build-up assumed to meet them"
+   ],
+   "orientation": [
+    "P*",
+    "'Orientation 20' of the one-zone model applied to the plan"
+   ]
+  }
+ },
+ "O1": {
+  "ifc": "regensburg/bim_v2/Regensburg_O1.ifc",
+  "counts": {
+   "wall": 12,
+   "window": 12,
+   "slab": 20,
+   "shading": 12,
+   "pv": 4,
+   "space": 15
+  },
+  "takeoff": {
+   "GFA_ifc": 1190.6999999999998,
+   "GFA_published": 1200.0,
+   "GFA_dev_pct": -0.7750000000000146,
+   "window_area_ifc": 268.33950000000004,
+   "window_area_model": 268.3395,
+   "window_dev_pct": 2.220446049250313e-14,
+   "roof_area_ifc": 396.9,
+   "roof_area_model": 396.9,
+   "wall_volume_ifc": 231.9474495000001,
+   "wall_volume_expected": 231.94744949999995,
+   "wall_volume_dev_pct": 6.661338147750939e-14,
+   "entities": 2223,
+   "counts": {
+    "IfcWall": 12,
+    "IfcWindow": 12,
+    "IfcOpeningElement": 12,
+    "IfcSlab": 20,
+    "IfcSpace": 15,
+    "IfcShadingDevice": 12,
+    "IfcSolarDevice": 4,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "regensburg/bim_v2/Regensburg_O1_render.png",
+  "x": {
+   "ec": 0,
+   "g1": 201.34281323824644,
+   "g2": 317.31520548666487,
+   "louvre": 0,
+   "hood": 1.1183479065715622,
+   "roof_pv": 0.9992875368596127,
+   "bipv": 0.00015185024985847617,
+   "m_al": 1,
+   "m_pv": 1
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "27.0 x 14.7 m core-perimeter plan reconstructed to the published 1200 m2 over 3 storeys (no drawings released)"
+   ],
+   "storey": [
+    "A",
+    "storey height 3.25 m assumed"
+   ],
+   "wwr": [
+    "P",
+    "WWR 0.33 per facade, one-zone EnergyPlus model of the data record"
+   ],
+   "envelope": [
+    "P",
+    "U-values of the data record; layer build-up assumed to meet them"
+   ],
+   "orientation": [
+    "P*",
+    "'Orientation 20' of the one-zone model applied to the plan"
+   ]
+  }
+ },
+ "O2": {
+  "ifc": "regensburg/bim_v2/Regensburg_O2.ifc",
+  "counts": {
+   "wall": 12,
+   "window": 12,
+   "slab": 20,
+   "shading": 192,
+   "pv": 4,
+   "space": 15
+  },
+  "takeoff": {
+   "GFA_ifc": 1190.6999999999998,
+   "GFA_published": 1200.0,
+   "GFA_dev_pct": -0.7750000000000146,
+   "window_area_ifc": 268.33950000000004,
+   "window_area_model": 268.3395,
+   "window_dev_pct": 2.220446049250313e-14,
+   "roof_area_ifc": 396.9,
+   "roof_area_model": 396.9,
+   "wall_volume_ifc": 231.9474495000001,
+   "wall_volume_expected": 231.94744949999995,
+   "wall_volume_dev_pct": 6.661338147750939e-14,
+   "entities": 5283,
+   "counts": {
+    "IfcWall": 12,
+    "IfcWindow": 12,
+    "IfcOpeningElement": 12,
+    "IfcSlab": 20,
+    "IfcSpace": 15,
+    "IfcShadingDevice": 192,
+    "IfcSolarDevice": 4,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "regensburg/bim_v2/Regensburg_O2_render.png",
+  "x": {
+   "ec": 1,
+   "g1": 70.97252605930206,
+   "g2": 302.4305892485692,
+   "louvre": 1,
+   "hood": 0.6377274987987473,
+   "roof_pv": 0.999059339416152,
+   "bipv": 0.08976768736077584,
+   "m_al": 1,
+   "m_pv": 1
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "27.0 x 14.7 m core-perimeter plan reconstructed to the published 1200 m2 over 3 storeys (no drawings released)"
+   ],
+   "storey": [
+    "A",
+    "storey height 3.25 m assumed"
+   ],
+   "wwr": [
+    "P",
+    "WWR 0.33 per facade, one-zone EnergyPlus model of the data record"
+   ],
+   "envelope": [
+    "P",
+    "U-values of the data record; layer build-up assumed to meet them"
+   ],
+   "orientation": [
+    "P*",
+    "'Orientation 20' of the one-zone model applied to the plan"
+   ]
+  }
+ },
+ "B1_best": {
+  "ifc": "regensburg/bim_v2/Regensburg_B1_best.ifc",
+  "counts": {
+   "wall": 12,
+   "window": 12,
+   "slab": 20,
+   "shading": 0,
+   "pv": 4,
+   "space": 15
+  },
+  "takeoff": {
+   "GFA_ifc": 1190.6999999999998,
+   "GFA_published": 1200.0,
+   "GFA_dev_pct": -0.7750000000000146,
+   "window_area_ifc": 268.33950000000004,
+   "window_area_model": 268.3395,
+   "window_dev_pct": 2.220446049250313e-14,
+   "roof_area_ifc": 396.9,
+   "roof_area_model": 396.9,
+   "wall_volume_ifc": 231.9474495000001,
+   "wall_volume_expected": 231.94744949999995,
+   "wall_volume_dev_pct": 6.661338147750939e-14,
+   "entities": 1971,
+   "counts": {
+    "IfcWall": 12,
+    "IfcWindow": 12,
+    "IfcOpeningElement": 12,
+    "IfcSlab": 20,
+    "IfcSpace": 15,
+    "IfcShadingDevice": 0,
+    "IfcSolarDevice": 4,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "regensburg/bim_v2/Regensburg_B1_best_render.png",
+  "x": {
+   "ec": 0,
+   "g1": 72.6538147438595,
+   "g2": 576.254451440219,
+   "louvre": 0,
+   "hood": 0.007505681812834342,
+   "roof_pv": 0.9994828865611074,
+   "bipv": 0.4985612116941153,
+   "m_al": 1,
+   "m_pv": 1
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "27.0 x 14.7 m core-perimeter plan reconstructed to the published 1200 m2 over 3 storeys (no drawings released)"
+   ],
+   "storey": [
+    "A",
+    "storey height 3.25 m assumed"
+   ],
+   "wwr": [
+    "P",
+    "WWR 0.33 per facade, one-zone EnergyPlus model of the data record"
+   ],
+   "envelope": [
+    "P",
+    "U-values of the data record; layer build-up assumed to meet them"
+   ],
+   "orientation": [
+    "P*",
+    "'Orientation 20' of the one-zone model applied to the plan"
+   ]
+  }
+ },
+ "B4_a0.05": {
+  "ifc": "regensburg/bim_v2/Regensburg_B4_a0.05.ifc",
+  "counts": {
+   "wall": 12,
+   "window": 12,
+   "slab": 20,
+   "shading": 192,
+   "pv": 4,
+   "space": 15
+  },
+  "takeoff": {
+   "GFA_ifc": 1190.6999999999998,
+   "GFA_published": 1200.0,
+   "GFA_dev_pct": -0.7750000000000146,
+   "window_area_ifc": 268.33950000000004,
+   "window_area_model": 268.3395,
+   "window_dev_pct": 2.220446049250313e-14,
+   "roof_area_ifc": 396.9,
+   "roof_area_model": 396.9,
+   "wall_volume_ifc": 231.9474495000001,
+   "wall_volume_expected": 231.94744949999995,
+   "wall_volume_dev_pct": 6.661338147750939e-14,
+   "entities": 5273,
+   "counts": {
+    "IfcWall": 12,
+    "IfcWindow": 12,
+    "IfcOpeningElement": 12,
+    "IfcSlab": 20,
+    "IfcSpace": 15,
+    "IfcShadingDevice": 192,
+    "IfcSolarDevice": 4,
+    "IfcMaterialLayerSet": 3
+   }
+  },
+  "render": "regensburg/bim_v2/Regensburg_B4_a0.05_render.png",
+  "x": {
+   "ec": 1,
+   "g1": 297.73509294695396,
+   "g2": 799.994140991992,
+   "louvre": 1,
+   "hood": 0.043691642841200626,
+   "roof_pv": 0.9938509607281423,
+   "bipv": 0.49985585920727443,
+   "m_al": 1,
+   "m_pv": 1
+  },
+  "provenance": {
+   "footprint": [
+    "R",
+    "27.0 x 14.7 m core-perimeter plan reconstructed to the published 1200 m2 over 3 storeys (no drawings released)"
+   ],
+   "storey": [
+    "A",
+    "storey height 3.25 m assumed"
+   ],
+   "wwr": [
+    "P",
+    "WWR 0.33 per facade, one-zone EnergyPlus model of the data record"
+   ],
+   "envelope": [
+    "P",
+    "U-values of the data record; layer build-up assumed to meet them"
+   ],
+   "orientation": [
+    "P*",
+    "'Orientation 20' of the one-zone model applied to the plan"
+   ]
+  }
+ }
+}

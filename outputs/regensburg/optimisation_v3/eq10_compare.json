@@ -1,0 +1,326 @@
+{
+ "case": "Regensburg",
+ "n": 1200,
+ "n_feasible": 989,
+ "agreement": {
+  "spearman": 0.9952348138697131,
+  "spearman_p": 0.0,
+  "kendall": 0.9445154171459643,
+  "share_agg_below_revised": 1.0,
+  "cancelled_fraction_mean": 0.0892491860713211,
+  "cancelled_fraction_p95": 0.1488613684705251,
+  "L1_mean": 214.5787050359712,
+  "L1_agg_mean": 195.26775479616308,
+  "spearman_L1_ec_changes": 0.7658210449268543,
+  "spearman_L1agg_ec_changes": 0.7607234418809716,
+  "spearman_L1_louvre_moves": 0.9531772385933559,
+  "spearman_L1agg_louvre_moves": 0.9483203131185414,
+  "spearman_L1_ec_magnitude": 0.9070595341189043,
+  "spearman_L1agg_ec_magnitude": 0.9060301892637316
+ },
+ "front": {
+  "n": 2,
+  "WLC": [
+   786.8450913853789,
+   792.1033884338623
+  ],
+  "L1": [
+   99.5359712230216,
+   94.8273381294964
+  ],
+  "ec_changes": [
+   1514.0,
+   1486.0
+  ],
+  "louvre_moves": [
+   58.0,
+   42.0
+  ],
+  "L1_reduction_pct_at_WLC_plus_1pct": 4.730584366304102,
+  "L1_reduction_pct_at_WLC_plus_5pct": 4.730584366304102
+ },
+ "selection": {
+  "0.0": {
+   "n_candidates": 1,
+   "revised": {
+    "WLC": 786.8450913853789,
+    "L1": 99.5359712230216,
+    "L1_agg": 94.60071942446042,
+    "ec_changes": 1514,
+    "louvre_moves": 58,
+    "ec_magnitude": 761.0
+   },
+   "original": {
+    "WLC": 786.8450913853789,
+    "L1": 99.5359712230216,
+    "L1_agg": 94.60071942446042,
+    "ec_changes": 1514,
+    "louvre_moves": 58,
+    "ec_magnitude": 761.0
+   },
+   "same_design": true,
+   "L1_penalty_of_original_pct": 0.0,
+   "ec_changes_diff": 0
+  },
+  "0.01": {
+   "n_candidates": 2,
+   "revised": {
+    "WLC": 792.1033884338623,
+    "L1": 94.8273381294964,
+    "L1_agg": 89.98021582733813,
+    "ec_changes": 1486,
+    "louvre_moves": 42,
+    "ec_magnitude": 747.0
+   },
+   "original": {
+    "WLC": 792.1033884338623,
+    "L1": 94.8273381294964,
+    "L1_agg": 89.98021582733813,
+    "ec_changes": 1486,
+    "louvre_moves": 42,
+    "ec_magnitude": 747.0
+   },
+   "same_design": true,
+   "L1_penalty_of_original_pct": 0.0,
+   "ec_changes_diff": 0
+  },
+  "0.02": {
+   "n_candidates": 3,
+   "revised": {
+    "WLC": 792.1033884338623,
+    "L1": 94.8273381294964,
+    "L1_agg": 89.98021582733813,
+    "ec_changes": 1486,
+    "louvre_moves": 42,
+    "ec_magnitude": 747.0
+   },
+   "original": {
+    "WLC": 792.1033884338623,
+    "L1": 94.8273381294964,
+    "L1_agg": 89.98021582733813,
+    "ec_changes": 1486,
+    "louvre_moves": 42,
+    "ec_magnitude": 747.0
+   },
+   "same_design": true,
+   "L1_penalty_of_original_pct": 0.0,
+   "ec_changes_diff": 0
+  },
+  "0.05": {
+   "n_candidates": 32,
+   "revised": {
+    "WLC": 792.1033884338623,
+    "L1": 94.8273381294964,
+    "L1_agg": 89.98021582733813,
+    "ec_changes": 1486,
+    "louvre_moves": 42,
+    "ec_magnitude": 747.0
+   },
+   "original": {
+    "WLC": 792.1033884338623,
+    "L1": 94.8273381294964,
+    "L1_agg": 89.98021582733813,
+    "ec_changes": 1486,
+    "louvre_moves": 42,
+    "ec_magnitude": 747.0
+   },
+   "same_design": true,
+   "L1_penalty_of_original_pct": 0.0,
+   "ec_changes_diff": 0
+  },
+  "0.1": {
+   "n_candidates": 170,
+   "revised": {
+    "WLC": 792.1033884338623,
+    "L1": 94.8273381294964,
+    "L1_agg": 89.98021582733813,
+    "ec_changes": 1486,
+    "louvre_moves": 42,
+    "ec_magnitude": 747.0
+   },
+   "original": {
+    "WLC": 792.1033884338623,
+    "L1": 94.8273381294964,
+    "L1_agg": 89.98021582733813,
+    "ec_changes": 1486,
+    "louvre_moves": 42,
+    "ec_magnitude": 747.0
+   },
+   "same_design": true,
+   "L1_penalty_of_original_pct": 0.0,
+   "ec_changes_diff": 0
+  }
+ },
+ "incumbents": {
+  "NSGA-II": {
+   "feasible": true,
+   "WLC": 780.7719786679863,
+   "L1": 94.82733812949641,
+   "L1_agg": 89.89208633093526,
+   "ec_switches_per_facade": {
+    "E": 460,
+    "N": 0,
+    "S": 602,
+    "W": 424
+   },
+   "louvre_moves_per_facade": {
+    "E": 0,
+    "N": 0,
+    "S": 42,
+    "W": 0
+   }
+  },
+  "GA": {
+   "feasible": true,
+   "WLC": 779.460883109617,
+   "L1": 94.82733812949641,
+   "L1_agg": 89.80395683453239,
+   "ec_switches_per_facade": {
+    "E": 460,
+    "N": 0,
+    "S": 602,
+    "W": 424
+   },
+   "louvre_moves_per_facade": {
+    "E": 0,
+    "N": 0,
+    "S": 42,
+    "W": 0
+   }
+  },
+  "DE": {
+   "feasible": true,
+   "WLC": 779.6127128201007,
+   "L1": 94.82733812949641,
+   "L1_agg": 89.89208633093526,
+   "ec_switches_per_facade": {
+    "E": 460,
+    "N": 0,
+    "S": 602,
+    "W": 424
+   },
+   "louvre_moves_per_facade": {
+    "E": 0,
+    "N": 0,
+    "S": 42,
+    "W": 0
+   }
+  },
+  "PSO": {
+   "feasible": true,
+   "WLC": 779.0147603600296,
+   "L1": 94.50359712230217,
+   "L1_agg": 89.6564748201439,
+   "ec_switches_per_facade": {
+    "E": 460,
+    "N": 0,
+    "S": 602,
+    "W": 424
+   },
+   "louvre_moves_per_facade": {
+    "E": 0,
+    "N": 0,
+    "S": 40,
+    "W": 0
+   }
+  },
+  "SA": {
+   "feasible": true,
+   "WLC": 778.831192406156,
+   "L1": 94.50359712230217,
+   "L1_agg": 89.6564748201439,
+   "ec_switches_per_facade": {
+    "E": 460,
+    "N": 0,
+    "S": 602,
+    "W": 424
+   },
+   "louvre_moves_per_facade": {
+    "E": 0,
+    "N": 0,
+    "S": 40,
+    "W": 0
+   }
+  },
+  "Gurobi": {
+   "feasible": true,
+   "WLC": 783.3450655477945,
+   "L1": 96.63669064748201,
+   "L1_agg": 92.05395683453239,
+   "ec_switches_per_facade": {
+    "E": 462,
+    "N": 20,
+    "S": 604,
+    "W": 430
+   },
+   "louvre_moves_per_facade": {
+    "E": 0,
+    "N": 0,
+    "S": 40,
+    "W": 0
+   }
+  },
+  "NSGA-II_a5": {
+   "feasible": true,
+   "WLC": 778.906827914742,
+   "L1": 94.50359712230217,
+   "L1_agg": 89.6564748201439,
+   "ec_switches_per_facade": {
+    "E": 460,
+    "N": 0,
+    "S": 602,
+    "W": 424
+   },
+   "louvre_moves_per_facade": {
+    "E": 0,
+    "N": 0,
+    "S": 40,
+    "W": 0
+   }
+  }
+ },
+ "ec_cycles_30a": {
+  "NSGA-II": {
+   "E": 6900.0,
+   "N": 0.0,
+   "S": 9030.0,
+   "W": 6360.0
+  },
+  "GA": {
+   "E": 6900.0,
+   "N": 0.0,
+   "S": 9030.0,
+   "W": 6360.0
+  },
+  "DE": {
+   "E": 6900.0,
+   "N": 0.0,
+   "S": 9030.0,
+   "W": 6360.0
+  },
+  "PSO": {
+   "E": 6900.0,
+   "N": 0.0,
+   "S": 9030.0,
+   "W": 6360.0
+  },
+  "SA": {
+   "E": 6900.0,
+   "N": 0.0,
+   "S": 9030.0,
+   "W": 6360.0
+  },
+  "Gurobi": {
+   "E": 6930.0,
+   "N": 300.0,
+   "S": 9060.0,
+   "W": 6450.0
+  },
+  "NSGA-II_a5": {
+   "E": 6900.0,
+   "N": 0.0,
+   "S": 9030.0,
+   "W": 6360.0
+  }
+ }
+}

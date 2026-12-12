@@ -1,0 +1,590 @@
+{
+ "benchmarks": {
+  "section": "RHS120x50x2",
+  "E": 70000000000.0,
+  "L": 3.0,
+  "P": 1000.0,
+  "results": [
+   {
+    "case": "simply supported, central point load",
+    "M_ops": 749.9999999999999,
+    "M_exact": 750.0,
+    "d_ops": 0.006605246808814452,
+    "d_exact": 0.006605246808814451,
+    "R_ops": [
+     -499.99999999999955,
+     -499.9999999999998
+    ],
+    "R_exact": [
+     -500.0,
+     -500.0
+    ],
+    "M_rel_err": 1.5158245029548803e-16,
+    "d_rel_err": 2.6262810856089203e-16,
+    "R_max_abs_err_N": 4.547473508864641e-13
+   },
+   {
+    "case": "two-span continuous, central point load in each span",
+    "M_ops": 562.4999999999977,
+    "M_exact": 562.5,
+    "d_ops": 0.002889795478856339,
+    "d_exact": 0.0028897954788563223,
+    "R_ops": [
+     -312.5000000000019,
+     -1374.9999999999873,
+     -312.4999999999925
+    ],
+    "R_exact": [
+     -312.5,
+     -1375.0,
+     -312.5
+    ],
+    "M_rel_err": 4.042198674546348e-15,
+    "d_rel_err": 5.702781785893655e-15,
+    "R_max_abs_err_N": 1.2732925824820995e-11
+   }
+  ]
+ },
+ "cases": {
+  "Harare": {
+   "louvre": {
+    "section": "RHS100x50x2",
+    "mass_kg_per_m": 1.576800000000003,
+    "wk_Pa": 600.0,
+    "wind_basis": "assumed characteristic net wind pressure 0.60 kN/m2 for a single-storey facade (q_p 0.50 kN/m2 x c_p,net 1.2) (A)",
+    "dead_Pa": 150.0,
+    "d_lim_mm": 13.000000000000002,
+    "util_uls": 0.5209694485143863,
+    "util_sls": 0.6143977613532501,
+    "FORM": {
+     "beta": 3.9492410930575224,
+     "iterations": 39,
+     "x_star": [
+      167806152.43876404,
+      1.1298198750176875,
+      1782.731367122732
+     ]
+    },
+    "IS": {
+     "beta": 3.9517181798354537,
+     "pf": 3.879604257910997e-05,
+     "cov_pf": 0.003339099662217187,
+     "n": 400000
+    },
+    "MC": {
+     "n": 2000000,
+     "n_fail": 79,
+     "pf": 3.95e-05,
+     "cov_pf": 0.1125065680220549,
+     "beta": 3.9474136409657543,
+     "beta_ci95": [
+      3.899427212870572,
+      4.006675079958021
+     ]
+    },
+    "combinations": {
+     "ULS 1.35G+1.5W pressure": {
+      "Mmax_Nm": 1174.8200799227673,
+      "dmax_mm": 11.98077758509406,
+      "util_uls": 0.5209694485143863,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 1.7963952537867436,
+      "anchor_vertical_kN": 0.7902126154372566
+     },
+     "ULS 1.35G+1.5W suction": {
+      "Mmax_Nm": 1174.8126154427948,
+      "dmax_mm": 11.981159881796296,
+      "util_uls": 0.5209661384194355,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 1.7995210441540723,
+      "anchor_vertical_kN": 0.7902126154372566
+     },
+     "ULS 1.0G+1.5W pressure": {
+      "Mmax_Nm": 1169.7060254146545,
+      "dmax_mm": 11.980827142073979,
+      "util_uls": 0.5187016407008366,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 1.7885238657035802,
+      "anchor_vertical_kN": 0.5853426781016716
+     },
+     "ULS 1.0G+1.5W suction": {
+      "Mmax_Nm": 1169.6893699974714,
+      "dmax_mm": 11.981110324816376,
+      "util_uls": 0.518694254920109,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 1.7916431339861492,
+      "anchor_vertical_kN": 0.5853426781016716
+     },
+     "SLS G+W pressure": {
+      "Mmax_Nm": 784.6745450460677,
+      "dmax_mm": 7.987170897592252,
+      "util_uls": null,
+      "util_sls": 0.6143977613532501,
+      "anchor_out_of_plane_kN": 1.1998458038815907,
+      "anchor_vertical_kN": 0.5853426781016716
+     },
+     "SLS G+W suction": {
+      "Mmax_Nm": 784.6721947081455,
+      "dmax_mm": 7.987454080334649,
+      "util_uls": null,
+      "util_sls": 0.6144195446411267,
+      "anchor_out_of_plane_kN": 1.2019315275792637,
+      "anchor_vertical_kN": 0.5853426781016716
+     }
+    },
+    "frame_kg_per_facade_m_per_storey": 5.778720000000003,
+    "FORM_60a_approx": 3.8372799686462224
+   },
+   "bipv": {
+    "section": "RHS100x50x2",
+    "mass_kg_per_m": 1.576800000000003,
+    "wk_Pa": 600.0,
+    "wind_basis": "assumed characteristic net wind pressure 0.60 kN/m2 for a single-storey facade (q_p 0.50 kN/m2 x c_p,net 1.2) (A)",
+    "dead_Pa": 200.0,
+    "d_lim_mm": 13.000000000000002,
+    "util_uls": 0.5238852014175219,
+    "util_sls": 0.6143941308052707,
+    "FORM": {
+     "beta": 3.9423858908020373,
+     "iterations": 55,
+     "x_star": [
+      167807634.51844653,
+      1.1297922539561553,
+      1778.9893498050797
+     ]
+    },
+    "IS": {
+     "beta": 3.9449143724299733,
+     "pf": 3.9914249619126765e-05,
+     "cov_pf": 0.0033361756667872862,
+     "n": 400000
+    },
+    "MC": {
+     "n": 2000000,
+     "n_fail": 80,
+     "pf": 4e-05,
+     "cov_pf": 0.11180116278465085,
+     "beta": 3.9444000841594518,
+     "beta_ci95": [
+      3.896654937640968,
+      4.003282707967248
+     ]
+    },
+    "combinations": {
+     "ULS 1.35G+1.5W pressure": {
+      "Mmax_Nm": 1181.3952928617698,
+      "dmax_mm": 11.980713868977016,
+      "util_uls": 0.5238852014175219,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 1.8065156098936699,
+      "anchor_vertical_kN": 1.053616820583009
+     },
+     "ULS 1.35G+1.5W suction": {
+      "Mmax_Nm": 1181.3996453010668,
+      "dmax_mm": 11.98122359791334,
+      "util_uls": 0.5238871314899977,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 1.8096497857985432,
+      "anchor_vertical_kN": 1.053616820583009
+     },
+     "ULS 1.0G+1.5W pressure": {
+      "Mmax_Nm": 1174.5765535176192,
+      "dmax_mm": 11.980779944950244,
+      "util_uls": 0.5208614576661221,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 1.7960204257827843,
+      "anchor_vertical_kN": 0.780456904135562
+     },
+     "ULS 1.0G+1.5W suction": {
+      "Mmax_Nm": 1174.5686513739695,
+      "dmax_mm": 11.98115752194011,
+      "util_uls": 0.5208579534908959,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 1.7991459055746468,
+      "anchor_vertical_kN": 0.780456904135562
+     },
+     "SLS G+W pressure": {
+      "Mmax_Nm": 789.5450731490324,
+      "dmax_mm": 7.98712370046852,
+      "util_uls": null,
+      "util_sls": 0.6143941308052707,
+      "anchor_out_of_plane_kN": 1.207342363960794,
+      "anchor_vertical_kN": 0.780456904135562
+     },
+     "SLS G+W suction": {
+      "Mmax_Nm": 789.5514760846432,
+      "dmax_mm": 7.987501277458382,
+      "util_uls": null,
+      "util_sls": 0.6144231751891063,
+      "anchor_out_of_plane_kN": 1.209434299167761,
+      "anchor_vertical_kN": 0.780456904135562
+     }
+    },
+    "frame_kg_per_facade_m_per_storey": 5.778720000000003,
+    "FORM_60a_approx": 3.830488970319015
+   }
+  },
+  "Regensburg": {
+   "louvre": {
+    "section": "RHS120x40x2",
+    "mass_kg_per_m": 1.6847999999999987,
+    "wk_Pa": 600.0,
+    "wind_basis": "EN 1991-1-4 + DE NA: wind zone 1, simplified q_p = 0.50 kN/m2 (h <= 10 m); c_p,net = 1.2 (A)",
+    "dead_Pa": 150.0,
+    "d_lim_mm": 15.833333333333334,
+    "util_uls": 0.4949151550798478,
+    "util_sls": 0.4896940936370767,
+    "FORM": {
+     "beta": 4.119546611261278,
+     "iterations": 100,
+     "x_star": [
+      167418809.09261477,
+      1.1370726720971283,
+      1863.0825808263662
+     ]
+    },
+    "IS": {
+     "beta": 4.122515424634893,
+     "pf": 1.873787541026995e-05,
+     "cov_pf": 0.0034119239932552154,
+     "n": 400000
+    },
+    "MC": {
+     "n": 2000000,
+     "n_fail": 43,
+     "pf": 2.15e-05,
+     "cov_pf": 0.15249693096416195,
+     "beta": 4.090739447944051,
+     "beta_ci95": [
+      4.02968165102655,
+      4.172348850952979
+     ]
+    },
+    "combinations": {
+     "ULS 1.35G+1.5W pressure": {
+      "Mmax_Nm": 1292.5528134530439,
+      "dmax_mm": 11.630246230466575,
+      "util_uls": 0.4949151550798478,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 4.754695616250699,
+      "anchor_vertical_kN": 2.974781271710897
+     },
+     "ULS 1.35G+1.5W suction": {
+      "Mmax_Nm": 1292.929925935875,
+      "dmax_mm": 11.6304533490146,
+      "util_uls": 0.4950595504817071,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 4.754706639009772,
+      "anchor_vertical_kN": 2.974781271710897
+     },
+     "ULS 1.0G+1.5W pressure": {
+      "Mmax_Nm": 1286.1569477206556,
+      "dmax_mm": 11.630273079167244,
+      "util_uls": 0.4924661945051859,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 4.754697045126874,
+      "anchor_vertical_kN": 2.2035416827488135
+     },
+     "ULS 1.0G+1.5W suction": {
+      "Mmax_Nm": 1286.5292065168787,
+      "dmax_mm": 11.63042650031393,
+      "util_uls": 0.49260873144289946,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 4.754705210133595,
+      "anchor_vertical_kN": 2.2035416827488135
+     },
+     "SLS G+W pressure": {
+      "Mmax_Nm": 863.5292658446162,
+      "dmax_mm": 7.753489815920382,
+      "util_uls": null,
+      "util_sls": 0.4896940936370767,
+      "anchor_out_of_plane_kN": 3.16979666925013,
+      "anchor_vertical_kN": 2.2035416827488135
+     },
+     "SLS G+W suction": {
+      "Mmax_Nm": 863.782060934106,
+      "dmax_mm": 7.753643237067066,
+      "util_uls": null,
+      "util_sls": 0.4897037833937094,
+      "anchor_out_of_plane_kN": 3.169804834256851,
+      "anchor_vertical_kN": 2.2035416827488135
+     }
+    },
+    "frame_kg_per_facade_m_per_storey": 6.695999999999995,
+    "FORM_60a_approx": 4.006899289120418
+   },
+   "bipv": {
+    "section": "RHS120x40x2",
+    "mass_kg_per_m": 1.6847999999999987,
+    "wk_Pa": 600.0,
+    "wind_basis": "EN 1991-1-4 + DE NA: wind zone 1, simplified q_p = 0.50 kN/m2 (h <= 10 m); c_p,net = 1.2 (A)",
+    "dead_Pa": 200.0,
+    "d_lim_mm": 15.833333333333334,
+    "util_uls": 0.49806381867584165,
+    "util_sls": 0.489692478677638,
+    "FORM": {
+     "beta": 4.112034543647078,
+     "iterations": 61,
+     "x_star": [
+      167420328.16261485,
+      1.1370441046383712,
+      1858.8207587448292
+     ]
+    },
+    "IS": {
+     "beta": 4.114987473481349,
+     "pf": 1.9360022089556446e-05,
+     "cov_pf": 0.0034086958130661936,
+     "n": 400000
+    },
+    "MC": {
+     "n": 2000000,
+     "n_fail": 43,
+     "pf": 2.15e-05,
+     "cov_pf": 0.15249693096416195,
+     "beta": 4.090739447944051,
+     "beta_ci95": [
+      4.02968165102655,
+      4.172348850952979
+     ]
+    },
+    "combinations": {
+     "ULS 1.35G+1.5W pressure": {
+      "Mmax_Nm": 1300.776069394686,
+      "dmax_mm": 11.630211710708574,
+      "util_uls": 0.49806381867584165,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 4.754693779124187,
+      "anchor_vertical_kN": 3.966375028947863
+     },
+     "ULS 1.35G+1.5W suction": {
+      "Mmax_Nm": 1301.1594223317277,
+      "dmax_mm": 11.630487868772603,
+      "util_uls": 0.4982106035316028,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 4.754708476136285,
+      "anchor_vertical_kN": 3.966375028947863
+     },
+     "ULS 1.0G+1.5W pressure": {
+      "Mmax_Nm": 1292.2482484181683,
+      "dmax_mm": 11.630247508976131,
+      "util_uls": 0.4947985379096258,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 4.754695684292422,
+      "anchor_vertical_kN": 2.9380555769984147
+     },
+     "ULS 1.0G+1.5W suction": {
+      "Mmax_Nm": 1292.6251297730655,
+      "dmax_mm": 11.630452070505042,
+      "util_uls": 0.4949428448131924,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 4.754706570968049,
+      "anchor_vertical_kN": 2.9380555769984147
+     },
+     "SLS G+W pressure": {
+      "Mmax_Nm": 869.620566542129,
+      "dmax_mm": 7.753464245729268,
+      "util_uls": null,
+      "util_sls": 0.489692478677638,
+      "anchor_out_of_plane_kN": 3.169795308415677,
+      "anchor_vertical_kN": 2.9380555769984147
+     },
+     "SLS G+W suction": {
+      "Mmax_Nm": 869.8779841902932,
+      "dmax_mm": 7.753668807258181,
+      "util_uls": null,
+      "util_sls": 0.48970539835314825,
+      "anchor_out_of_plane_kN": 3.1698061950913043,
+      "anchor_vertical_kN": 2.9380555769984147
+     }
+    },
+    "frame_kg_per_facade_m_per_storey": 6.695999999999995,
+    "FORM_60a_approx": 3.999462773701645
+   }
+  },
+  "Xian": {
+   "louvre": {
+    "section": "RHS120x50x2",
+    "mass_kg_per_m": 1.7928000000000015,
+    "wk_Pa": 820.0,
+    "wind_basis": "GB 50009-2012: w0 = 0.35 kN/m2 (50 a), terrain B, z = 18 m: mu_z = 1.19, beta_gz = 1.64, mu_sl = 1.2 (A)",
+    "dead_Pa": 150.0,
+    "d_lim_mm": 15.0,
+    "util_uls": 0.49391944445563113,
+    "util_sls": 0.4310119788672879,
+    "FORM": {
+     "beta": 4.11903238935776,
+     "iterations": 100,
+     "x_star": [
+      167428535.89075813,
+      1.1368897680828025,
+      2546.3689331766454
+     ]
+    },
+    "IS": {
+     "beta": 4.121993382225236,
+     "pf": 1.8780399684584426e-05,
+     "cov_pf": 0.0034117307604630514,
+     "n": 400000
+    },
+    "MC": {
+     "n": 2000000,
+     "n_fail": 43,
+     "pf": 2.15e-05,
+     "cov_pf": 0.15249693096416195,
+     "beta": 4.090739447944051,
+     "beta_ci95": [
+      4.02968165102655,
+      4.172348850952979
+     ]
+    },
+    "combinations": {
+     "ULS 1.35G+1.5W pressure": {
+      "Mmax_Nm": 1456.6915723247987,
+      "dmax_mm": 9.697774113557697,
+      "util_uls": 0.49391944445563113,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 6.128863393968974,
+      "anchor_vertical_kN": 5.4869061916471615
+     },
+     "ULS 1.35G+1.5W suction": {
+      "Mmax_Nm": 1457.0109584180532,
+      "dmax_mm": 9.697856716344525,
+      "util_uls": 0.4940277384862579,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 6.128874028370276,
+      "anchor_vertical_kN": 5.4869061916471615
+     },
+     "ULS 1.0G+1.5W pressure": {
+      "Mmax_Nm": 1450.7867562037736,
+      "dmax_mm": 9.697784821326358,
+      "util_uls": 0.49191730237317594,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 6.128864772502474,
+      "anchor_vertical_kN": 4.064374956775673
+     },
+     "ULS 1.0G+1.5W suction": {
+      "Mmax_Nm": 1451.103456256734,
+      "dmax_mm": 9.697846008575864,
+      "util_uls": 0.4920246856499032,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 6.128872649836772,
+      "anchor_vertical_kN": 4.064374956775673
+     },
+     "SLS G+W pressure": {
+      "Mmax_Nm": 972.8148052034915,
+      "dmax_mm": 6.465179683009319,
+      "util_uls": null,
+      "util_sls": 0.4310119788672879,
+      "anchor_out_of_plane_kN": 4.085908535445933,
+      "anchor_vertical_kN": 4.064374956775673
+     },
+     "SLS G+W suction": {
+      "Mmax_Nm": 973.0284967057463,
+      "dmax_mm": 6.465240870258826,
+      "util_uls": null,
+      "util_sls": 0.4310160580172551,
+      "anchor_out_of_plane_kN": 4.085916412780232,
+      "anchor_vertical_kN": 4.064374956775673
+     }
+    },
+    "frame_kg_per_facade_m_per_storey": 6.6312000000000015,
+    "FORM_60a_approx": 4.006363736728401
+   },
+   "bipv": {
+    "section": "RHS120x50x2",
+    "mass_kg_per_m": 1.7928000000000015,
+    "wk_Pa": 820.0,
+    "wind_basis": "GB 50009-2012: w0 = 0.35 kN/m2 (50 a), terrain B, z = 18 m: mu_z = 1.19, beta_gz = 1.64, mu_sl = 1.2 (A)",
+    "dead_Pa": 200.0,
+    "d_lim_mm": 15.0,
+    "util_uls": 0.4964936271330731,
+    "util_sls": 0.43101129900896007,
+    "FORM": {
+     "beta": 4.11290165503873,
+     "iterations": 50,
+     "x_star": [
+      167429772.09628645,
+      1.1368665166666534,
+      2541.615106356575
+     ]
+    },
+    "IS": {
+     "beta": 4.115827610411303,
+     "pf": 1.928962918386112e-05,
+     "cov_pf": 0.0034090787882584796,
+     "n": 400000
+    },
+    "MC": {
+     "n": 2000000,
+     "n_fail": 43,
+     "pf": 2.15e-05,
+     "cov_pf": 0.15249693096416195,
+     "beta": 4.090739447944051,
+     "beta_ci95": [
+      4.02968165102655,
+      4.172348850952979
+     ]
+    },
+    "combinations": {
+     "ULS 1.35G+1.5W pressure": {
+      "Mmax_Nm": 1464.2834787661152,
+      "dmax_mm": 9.697760346426548,
+      "util_uls": 0.4964936271330731,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 6.128861621568754,
+      "anchor_vertical_kN": 7.31587492219621
+     },
+     "ULS 1.35G+1.5W suction": {
+      "Mmax_Nm": 1464.60631833975,
+      "dmax_mm": 9.697870483475665,
+      "util_uls": 0.49660309213299997,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 6.128875800770492,
+      "anchor_vertical_kN": 7.31587492219621
+     },
+     "ULS 1.0G+1.5W pressure": {
+      "Mmax_Nm": 1456.4103906047496,
+      "dmax_mm": 9.697774623451437,
+      "util_uls": 0.4938241043564665,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 6.1288634596134255,
+      "anchor_vertical_kN": 5.419166609034233
+     },
+     "ULS 1.0G+1.5W suction": {
+      "Mmax_Nm": 1456.7296487913243,
+      "dmax_mm": 9.697856206450782,
+      "util_uls": 0.49393235501786026,
+      "util_sls": null,
+      "anchor_out_of_plane_kN": 6.128873962725823,
+      "anchor_vertical_kN": 5.419166609034233
+     },
+     "SLS G+W pressure": {
+      "Mmax_Nm": 978.4384396044675,
+      "dmax_mm": 6.4651694851344015,
+      "util_uls": null,
+      "util_sls": 0.43101129900896007,
+      "anchor_out_of_plane_kN": 4.085907222556883,
+      "anchor_vertical_kN": 5.419166609034233
+     },
+     "SLS G+W suction": {
+      "Mmax_Nm": 978.6546892403364,
+      "dmax_mm": 6.465251068133743,
+      "util_uls": null,
+      "util_sls": 0.4310167378755829,
+      "anchor_out_of_plane_kN": 4.085917725669281,
+      "anchor_vertical_kN": 5.419166609034233
+     }
+    },
+    "frame_kg_per_facade_m_per_storey": 6.6312000000000015,
+    "FORM_60a_approx": 4.000294624510546
+   }
+  }
+ },
+ "basis": {
+  "target": "beta_t = 3.8 for a 50-year reference period, EN 1990 Annex C, consequence class CC2 / RC2 (facade element whose failure can injure people)",
+  "note": "the 60-year service life of the LCA exceeds the 50-year reference period; beta for 60 a is reported from the Gumbel extension (annual maxima scaled to 60 a)",
+  "anchorage": "anchor demand only (characteristic geometry, ULS reactions); anchor resistance requires a product ETA and EN 1992-4 check (not available here)"
+ },
+ "time_s": 2.346907615661621
+}

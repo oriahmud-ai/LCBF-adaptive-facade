@@ -1,0 +1,40 @@
+MATLAB 26.1.0.3346908 (R2026a) Update 5  12-Dec-2026 09:37:10
+
+===== harare =====
+Eq10 L1           MATLAB     192.711533  Python     192.711534  rel.err 4.11e-09
+Eq10 L2           MATLAB       5.733608  Python       5.733608  rel.err 2.66e-08
+Eq10 L1_agg       MATLAB     192.444981  Python     192.444981  rel.err 2.64e-09
+Eq10 L2_agg       MATLAB       5.727392  Python       5.727392  rel.err 2.80e-08
+Eq10 ec_changes   MATLAB    3052.000000  Python    3052.000000  rel.err 0.00e+00
+Eq10 louvre_moves MATLAB     194.000000  Python     194.000000  rel.err 0.00e+00
+conformal fglare       q MATLAB     0.000865 Python     0.000865 | coverage MATLAB 0.880 Python 0.880
+conformal overheat_h   q MATLAB    25.976797 Python    25.976797 | coverage MATLAB 0.925 Python 0.925
+conformal LCC          q MATLAB    10.129895 Python    10.129895 | coverage MATLAB 0.890 Python 0.890
+conformal WLC          q MATLAB    15.797455 Python    15.797455 | coverage MATLAB 0.925 Python 0.925
+FORM Harare louvre RHS100x50x2 beta MATLAB 3.9493 Python 3.9492 | MC pf 3.950e-05 beta 3.947 (Python MC beta 3.947)
+
+===== regensburg =====
+Eq10 L1           MATLAB      94.827332  Python      94.827338  rel.err 6.55e-08
+Eq10 L2           MATLAB       2.902653  Python       2.902653  rel.err 5.52e-08
+Eq10 L1_agg       MATLAB      89.892083  Python      89.892086  rel.err 3.15e-08
+Eq10 L2_agg       MATLAB       2.739488  Python       2.739487  rel.err 8.77e-08
+Eq10 ec_changes   MATLAB    1486.000000  Python    1486.000000  rel.err 0.00e+00
+Eq10 louvre_moves MATLAB      42.000000  Python      42.000000  rel.err 0.00e+00
+conformal fglare       q MATLAB     0.001225 Python     0.001225 | coverage MATLAB 0.920 Python 0.920
+conformal overheat_h   q MATLAB    20.262094 Python    20.262094 | coverage MATLAB 0.920 Python 0.920
+conformal LCC          q MATLAB     3.630818 Python     3.630818 | coverage MATLAB 0.865 Python 0.865
+conformal WLC          q MATLAB     6.833547 Python     6.833547 | coverage MATLAB 0.890 Python 0.890
+FORM Regensburg louvre RHS120x40x2 beta MATLAB 4.1196 Python 4.1195 | MC pf 2.100e-05 beta 4.096 (Python MC beta 4.091)
+
+===== xian =====
+Eq10 L1           MATLAB     293.461538  Python     293.461538  rel.err 9.68e-16
+Eq10 L2           MATLAB       9.071696  Python       9.071696  rel.err 5.87e-16
+Eq10 L1_agg       MATLAB     271.900350  Python     271.900350  rel.err 6.27e-16
+Eq10 L2_agg       MATLAB       8.699023  Python       8.699023  rel.err 4.08e-16
+Eq10 ec_changes   MATLAB    3390.000000  Python    3390.000000  rel.err 0.00e+00
+Eq10 louvre_moves MATLAB     620.000000  Python     620.000000  rel.err 0.00e+00
+conformal fglare       q MATLAB     0.000407 Python     0.000407 | coverage MATLAB 0.925 Python 0.925
+conformal overheat_h   q MATLAB   213.432869 Python   213.432869 | coverage MATLAB 0.905 Python 0.905
+conformal LCC          q MATLAB     1.788803 Python     1.788803 | coverage MATLAB 0.895 Python 0.895
+conformal WLC          q MATLAB    24.196648 Python    24.196648 | coverage MATLAB 0.960 Python 0.960
+FORM Xian louvre RHS120x50x2 beta MATLAB 4.1191 Python 4.1190 | MC pf 2.100e-05 beta 4.096 (Python MC beta 4.091)

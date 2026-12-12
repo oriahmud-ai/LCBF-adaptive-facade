@@ -1,0 +1,35 @@
+[
+ {
+  "file": "Ifc4_SampleHouse_LCBF_IFC4",
+  "geom_elements": 15,
+  "geom_keys_identical": true,
+  "geom_max_abs_diff": 0.0,
+  "import_fields": 36,
+  "import_fields_differing": [
+   "model",
+   "t_import_s"
+  ]
+ },
+ {
+  "file": "Ifc2x3_Duplex_Architecture_LCBF_IFC4",
+  "geom_elements": 116,
+  "geom_keys_identical": true,
+  "geom_max_abs_diff": 0.0,
+  "import_fields": 36,
+  "import_fields_differing": [
+   "model",
+   "t_import_s"
+  ]
+ },
+ {
+  "file": "Ifc4_Revit_ARC_LCBF_IFC4",
+  "geom_elements": 116,
+  "geom_keys_identical": true,
+  "geom_max_abs_diff": 0.0,
+  "import_fields": 36,
+  "import_fields_differing": [
+   "model",
+   "t_import_s"
+  ]
+ }
+]

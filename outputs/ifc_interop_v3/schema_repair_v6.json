@@ -1,0 +1,121 @@
+[
+ {
+  "file": "outputs/ifc_interop_v3/Ifc4_SampleHouse/Ifc4_SampleHouse_LCBF_IFC4.ifc",
+  "output": "outputs/ifc_interop_v3/Ifc4_SampleHouse/Ifc4_SampleHouse_LCBF_IFC4_valid.ifc",
+  "errors_before": 43,
+  "errors_after": 0,
+  "repairs": {
+   "R1": 0,
+   "R2": 0,
+   "R3": 15,
+   "R4": 73,
+   "R5": 0,
+   "R6": 0,
+   "R7": 0,
+   "R8": 0
+  },
+  "roundtrip": {
+   "products_before": 80,
+   "products_after": 80,
+   "guids_identical": true,
+   "psets_identical": false,
+   "property_values_preserved": true,
+   "n_property_values": 1620,
+   "virtual_elements_added": 0,
+   "reclassified": []
+  },
+  "error_types_before": [
+   "(sizeof(isdefinedby) == 0 or IfcUniqueDefinitionNames(isdefinedby)) | IfcObject.UniquePropertySetNames",
+   "With inverse: | IfcExtrudedAreaSolid.StyledByItem"
+  ],
+  "remaining": []
+ },
+ {
+  "file": "outputs/ifc_interop_v3/Ifc2x3_Duplex_Architecture/Ifc2x3_Duplex_Architecture_LCBF_IFC4.ifc",
+  "output": "outputs/ifc_interop_v3/Ifc2x3_Duplex_Architecture/Ifc2x3_Duplex_Architecture_LCBF_IFC4_valid.ifc",
+  "errors_before": 94,
+  "errors_after": 0,
+  "repairs": {
+   "R1": 28,
+   "R2": 0,
+   "R3": 0,
+   "R4": 0,
+   "R5": 12,
+   "R6": 0,
+   "R7": 0,
+   "R8": 0
+  },
+  "roundtrip": {
+   "products_before": 320,
+   "products_after": 320,
+   "guids_identical": true,
+   "psets_identical": true,
+   "property_values_preserved": true,
+   "n_property_values": 13713,
+   "virtual_elements_added": 28,
+   "reclassified": []
+  },
+  "error_types_before": [
+   "(physicalorvirtualboundary == IfcPhysicalOrVirtualEnum.Physical and (not 'ifc4.ifcvirtualelement' in typeof(relatedbuildingelement)) or (physicalorvirtualboundary == IfcPhysicalOrVirtualEnum.Virtual and ('ifc4.ifcvirtualelement' in typeof(relatedbuildingelement) or 'ifc4.ifcopeningelement' in typeof(relatedbuildingelement))) or physicalorvirtualboundary == IfcPhysicalOrVirtualEnum.NotDefined) | IfcRelSpaceBoundary.CorrectPhysOrVirt",
+   "(sizeof(istypedby) == 0 or 'ifc4.ifcdoortype' in typeof(SELF.IsTypedBy[1].RelatingType)) | IfcDoor.CorrectStyleAssigned",
+   "(sizeof(istypedby) == 0 or 'ifc4.ifcwindowtype' in typeof(SELF.IsTypedBy[1].RelatingType)) | IfcWindow.CorrectStyleAssigned",
+   "Attribute not optional | IfcRelSpaceBoundary.RelatedBuildingElement"
+  ],
+  "remaining": []
+ },
+ {
+  "file": "outputs/ifc_interop_v3/Ifc4_Revit_ARC/Ifc4_Revit_ARC_LCBF_IFC4.ifc",
+  "output": "outputs/ifc_interop_v3/Ifc4_Revit_ARC/Ifc4_Revit_ARC_LCBF_IFC4_valid.ifc",
+  "errors_before": 66,
+  "errors_after": 0,
+  "repairs": {
+   "R1": 0,
+   "R2": 4,
+   "R3": 0,
+   "R4": 17,
+   "R5": 0,
+   "R6": 94,
+   "R7": 3,
+   "R8": 1
+  },
+  "roundtrip": {
+   "products_before": 578,
+   "products_after": 578,
+   "guids_identical": true,
+   "psets_identical": false,
+   "property_values_preserved": true,
+   "n_property_values": 2060,
+   "virtual_elements_added": 0,
+   "reclassified": [
+    {
+     "GlobalId": "3OLNF2_DL6hfPgh8Bw7f6X",
+     "Name": "M_Wind Power Generator:9 Meters High:418977",
+     "from_class": "IfcSite",
+     "to_class": "IfcBuildingElementProxy"
+    },
+    {
+     "GlobalId": "3OLNF2_DL6hfPgh8Bw7f6f",
+     "Name": "M_Wind Power Generator:9 Meters High:418985",
+     "from_class": "IfcSite",
+     "to_class": "IfcBuildingElementProxy"
+    },
+    {
+     "GlobalId": "1fDVjCQ0z66Oe22CDTFPEb",
+     "Name": "M_Wind Power Generator:9 Meters High:554644",
+     "from_class": "IfcSite",
+     "to_class": "IfcBuildingElementProxy"
+    }
+   ]
+  },
+  "error_types_before": [
+   "(hiindex(SELF.Decomposes) == 1 and 'ifc4.ifcrelaggregates' in typeof(SELF.Decomposes[1]) and ('ifc4.ifcproject' in typeof(SELF.Decomposes[1].RelatingObject) or 'ifc4.ifcspatialstructureelement' in typeof(SELF.Decomposes[1].RelatingObject))) | IfcSpatialStructureElement.WR41",
+   "(sizeof([temp for temp in SELF.HasAssociations if 'ifc4.ifcrelassociatesmaterial' in typeof(temp)]) <= 1) | IfcBuildingElement.MaxOneMaterialAssociation",
+   "(sizeof([temp for temp in SELF.RelatedObjects if sizeof(typeof(temp) * ['ifc4.ifcelement', 'ifc4.ifcelementtype', 'ifc4.ifcwindowstyle', 'ifc4.ifcdoorstyle', 'ifc4.ifcstructuralmember', 'ifc4.ifcport']) == 0]) == 0) | IfcRelAssociatesMaterial.AllowedElements",
+   "(sizeof([temp for temp in relatedelements if 'ifc4.ifcspatialstructureelement' in typeof(temp)]) == 0) | IfcRelContainedInSpatialStructure.WR31",
+   "(sizeof(isdefinedby) == 0 or IfcUniqueDefinitionNames(isdefinedby)) | IfcObject.UniquePropertySetNames",
+   "IfcUniqueQuantityNames(quantities) | IfcElementQuantity.UniqueQuantityNames",
+   "With attribute: | RelatedObjects"
+  ],
+  "remaining": []
+ }
+]

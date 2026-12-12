@@ -1,0 +1,28 @@
+{
+ "Ifc4_SampleHouse.ifc": {
+  "schema": "IFC4",
+  "n": 43,
+  "by_rule": {
+   "IfcExtrudedAreaSolid.StyledByItem": 15,
+   "IfcObject.UniquePropertySetNames": 28
+  }
+ },
+ "Ifc4_Revit_ARC.ifc": {
+  "schema": "IFC4",
+  "n": 66,
+  "by_rule": {
+   "RelatedObjects": 4,
+   "IfcBuildingElement.MaxOneMaterialAssociation": 1,
+   "IfcElementQuantity.UniqueQuantityNames": 47,
+   "IfcObject.UniquePropertySetNames": 9,
+   "IfcRelAssociatesMaterial.AllowedElements": 1,
+   "IfcRelContainedInSpatialStructure.WR31": 1,
+   "IfcSpatialStructureElement.WR41": 3
+  }
+ },
+ "Ifc2x3_Duplex_Architecture.ifc": {
+  "schema": "IFC2X3",
+  "n": 0,
+  "by_rule": {}
+ }
+}

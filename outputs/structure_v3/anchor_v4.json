@@ -1,0 +1,199 @@
+{
+ "note": "Anchorage check of the facade support posts (EN 1992-4:2018 design method; a design CALCULATION, not a test).\n\nDemands: maximum ULS anchor reactions from the OpenSeesPy frames (outputs/structure_v3/struct_results.json).\nAnchor assumed (no product chosen in the study, stated in the manuscript): one torque-controlled expansion anchor\nM10, steel 8.8, effective embedment h_ef = 60 mm, in the slab edge of cracked concrete C20/25, edge distance\nc = 100 mm (mid-depth of a 200 mm slab), shear acting towards the edge. Pull-out and splitting resistances are\nproduct-specific (ETA) and are reported as 'not checked'.\nRegensburg (concrete structure assumed) and Xi'an (ring beams of the brick-concrete building) use EN 1992-4.\nHarare (230 mm solid brick, no concrete edge beam documented): EN 1992-4 does not apply; the required characteristic\nresistance from job-site tests (EOTA TR 053) is reported instead, with gamma_M = 2.5 for anchors in masonry.\n",
+ "assumption": "cracked C20/25, edge distance 100 mm, shear towards the edge; selection = first candidate with governing utilisation <= 1",
+ "candidates": [
+  {
+   "d": 10,
+   "hef": 60,
+   "n": 1,
+   "s": 0.0
+  },
+  {
+   "d": 10,
+   "hef": 80,
+   "n": 1,
+   "s": 0.0
+  },
+  {
+   "d": 10,
+   "hef": 100,
+   "n": 1,
+   "s": 0.0
+  },
+  {
+   "d": 12,
+   "hef": 60,
+   "n": 1,
+   "s": 0.0
+  },
+  {
+   "d": 12,
+   "hef": 80,
+   "n": 1,
+   "s": 0.0
+  },
+  {
+   "d": 12,
+   "hef": 100,
+   "n": 1,
+   "s": 0.0
+  },
+  {
+   "d": 16,
+   "hef": 60,
+   "n": 1,
+   "s": 0.0
+  },
+  {
+   "d": 16,
+   "hef": 80,
+   "n": 1,
+   "s": 0.0
+  },
+  {
+   "d": 16,
+   "hef": 100,
+   "n": 1,
+   "s": 0.0
+  },
+  {
+   "d": 10,
+   "hef": 60,
+   "n": 2,
+   "s": 150.0
+  },
+  {
+   "d": 10,
+   "hef": 80,
+   "n": 2,
+   "s": 150.0
+  },
+  {
+   "d": 10,
+   "hef": 100,
+   "n": 2,
+   "s": 150.0
+  },
+  {
+   "d": 12,
+   "hef": 60,
+   "n": 2,
+   "s": 150.0
+  },
+  {
+   "d": 12,
+   "hef": 80,
+   "n": 2,
+   "s": 150.0
+  },
+  {
+   "d": 12,
+   "hef": 100,
+   "n": 2,
+   "s": 150.0
+  },
+  {
+   "d": 16,
+   "hef": 60,
+   "n": 2,
+   "s": 150.0
+  },
+  {
+   "d": 16,
+   "hef": 80,
+   "n": 2,
+   "s": 150.0
+  },
+  {
+   "d": 16,
+   "hef": 100,
+   "n": 2,
+   "s": 150.0
+  }
+ ],
+ "cases": {
+  "Harare": {
+   "NEd": 1.8096497857985432,
+   "VEd": 1.053616820583009,
+   "method": "EOTA TR 053 job-site tests required (masonry)",
+   "required_NRk_kN": 4.524124464496358,
+   "required_VRk_kN": 2.6340420514575227
+  },
+  "Regensburg": {
+   "NEd": 4.754708476136285,
+   "VEd": 3.966375028947863,
+   "default_M10_hef60_single": {
+    "utilisation_N": {
+     "steel": 0.1537082481509575,
+     "cone": 0.4456383471778375
+    },
+    "utilisation_V": {
+     "steel": 0.2137055511286564,
+     "pryout": 0.18587562424269952,
+     "edge": 0.5056705823615874
+    },
+    "interaction_steel": 0.06929628813283911,
+    "interaction_concrete": 0.6570759728498299,
+    "governing": 0.6570759728498299
+   },
+   "selected": {
+    "d": 10,
+    "hef": 60,
+    "n": 1,
+    "s": 0.0,
+    "utilisation_N": {
+     "steel": 0.1537082481509575,
+     "cone": 0.4456383471778375
+    },
+    "utilisation_V": {
+     "steel": 0.2137055511286564,
+     "pryout": 0.18587562424269952,
+     "edge": 0.5056705823615874
+    },
+    "interaction_steel": 0.06929628813283911,
+    "interaction_concrete": 0.6570759728498299,
+    "governing": 0.6570759728498299
+   },
+   "pull_out": "not checked (product ETA)",
+   "splitting": "not checked (product ETA)"
+  },
+  "Xian": {
+   "NEd": 6.128875800770492,
+   "VEd": 7.31587492219621,
+   "default_M10_hef60_single": {
+    "utilisation_N": {
+     "steel": 0.19813176080077022,
+     "cone": 0.5744331320462056
+    },
+    "utilisation_V": {
+     "steel": 0.394174295376951,
+     "pryout": 0.34284272367594265,
+     "edge": 0.9326961533873952
+    },
+    "interaction_steel": 0.19462956977392942,
+    "interaction_concrete": 1.3361331839628552,
+    "governing": 1.3361331839628552
+   },
+   "selected": {
+    "d": 12,
+    "hef": 100,
+    "n": 1,
+    "s": 0.0,
+    "utilisation_N": {
+     "steel": 0.13631841193884547,
+     "cone": 0.3559631926279552
+    },
+    "utilisation_V": {
+     "steel": 0.2711993965820066,
+     "pryout": 0.21245186546645073,
+     "edge": 0.8329091039641566
+    },
+    "interaction_steel": 0.09213182213997326,
+    "interaction_concrete": 0.9725220256255209,
+    "governing": 0.9725220256255209
+   },
+   "pull_out": "not checked (product ETA)",
+   "splitting": "not checked (product ETA)"
+  }
+ }
+}

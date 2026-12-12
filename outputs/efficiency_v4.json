@@ -1,0 +1,88 @@
+{
+ "harare": {
+  "t_eplus_s": 1.7764519123653821,
+  "t_corrected_rc_s": 0.009952731967307326,
+  "t_dataset_per_design_s": 0.02297073443730672,
+  "speedup_rc_vs_eplus": 178.48887302508103,
+  "surrogate_s_per_design": {
+   "WLC": 3.043505399989499e-06,
+   "LCC": 1.911679199997707e-06,
+   "UDI": 1.8554655999992065e-06,
+   "overheat_h": 1.8486784000060652e-06,
+   "fglare": 2.5816820599993662e-05,
+   "upfront": 2.0191928000031114e-06,
+   "L1": 1.9245805999958064e-06,
+   "E_net": 0.00023963072259999761,
+   "WLC_nostruct": 2.0553017999986877e-06,
+   "LCC_nostruct": 1.9960949999926925e-06,
+   "WLC_nogp": 2.0092251999926703e-06,
+   "LCC_nogp": 1.995338000006086e-06
+  },
+  "b1_surrogate_evaluations": 1800000.0,
+  "b1_equivalent_eplus_days": 37.00941484094546
+ },
+ "regensburg": {
+  "t_eplus_s": 14.700236497155753,
+  "t_corrected_rc_s": 0.10218970987502521,
+  "t_dataset_per_design_s": 0.12868445714314777,
+  "speedup_rc_vs_eplus": 143.85241444695046,
+  "surrogate_s_per_design": {
+   "WLC": 2.0536772000014025e-06,
+   "LCC": 1.9824984000024414e-06,
+   "UDI": 1.831794299999956e-05,
+   "overheat_h": 2.060043799997402e-06,
+   "fglare": 1.925071800008027e-06,
+   "upfront": 1.9763546000035604e-06,
+   "L1": 1.7509324600007404e-05,
+   "E_net": 1.9904085999996823e-06,
+   "WLC_nostruct": 1.993512000001374e-06,
+   "LCC_nostruct": 1.9707629999970776e-06,
+   "WLC_nogp": 1.989574599997468e-06,
+   "LCC_nogp": 2.1363768000014714e-06
+  },
+  "b1_surrogate_evaluations": 1800000.0,
+  "b1_equivalent_eplus_days": 306.2549270240782
+ },
+ "xian": {
+  "t_eplus_s": 20.83422493768269,
+  "t_corrected_rc_s": 0.1637815152346139,
+  "t_dataset_per_design_s": 0.2562128559748332,
+  "speedup_rc_vs_eplus": 127.20742574543935,
+  "surrogate_s_per_design": {
+   "WLC": 2.1499424000012367e-06,
+   "LCC": 2.4631588000033843e-06,
+   "UDI": 2.0395047999954842e-06,
+   "overheat_h": 2.03848599999219e-06,
+   "fglare": 1.9849971999974513e-06,
+   "upfront": 2.051588000006177e-06,
+   "L1": 2.029957399997784e-06,
+   "E_net": 2.106137400005537e-06,
+   "WLC_nostruct": 2.080820399999084e-06,
+   "LCC_nostruct": 2.077602199994999e-06,
+   "WLC_nogp": 2.0332135999979075e-06,
+   "LCC_nogp": 2.07437699999673e-06
+  },
+  "b1_surrogate_evaluations": 1800000.0,
+  "b1_equivalent_eplus_days": 434.04635286838936
+ },
+ "ifc_models": [
+  {
+   "model": "Ifc4_SampleHouse",
+   "entities": 47309,
+   "bytes": 2273870,
+   "t_import_s": 0.5571855879999816
+  },
+  {
+   "model": "Ifc4_Revit_ARC",
+   "entities": 123939,
+   "bytes": 13646137,
+   "t_import_s": 1.494424859999981
+  },
+  {
+   "model": "Ifc2x3_Duplex_Architecture",
+   "entities": 38898,
+   "bytes": 2380763,
+   "t_import_s": 1.181476862000011
+  }
+ ]
+}

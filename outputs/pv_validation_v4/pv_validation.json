@@ -1,0 +1,124 @@
+{
+ "note": "Empirical check of the LCBF photovoltaic chain against monitored PV systems (NREL PVDAQ, OEDI data lake).\n\nThe chain is exactly the one used in lcbf_mc/lca.py:pv_hourly (Hay-Davies transposition, NOCT cell temperature,\nPVWatts DC with gamma -0.4 %/K, 14 % system losses, 96 % inverter), applied WITHOUT any tuning to the measured systems.\nWeather comes from NASA POWER hourly (the source used for the Xi'an and Harare reconstructions), so the comparison\ntests the full weather-to-energy chain, not only the module model.\n  A  NREL x-Si 6 (PVDAQ 50, Golden CO, 6.0 kWp, tilt 45, azimuth 158), 2012, 1-min data (POA sensor faulty after 2012):\n     A1 cell temperature model vs measured module temperature (measured POA and ambient as inputs)\n     A2 DC model vs measured DC power (measured POA, measured module temperature; isolates the electrical model)\n     A3 POA from POWER weather vs measured POA (transposition + weather data)\n     A4 full chain (POWER weather -> AC) vs measured AC energy: hourly, daily, monthly\n  B  Vertical south-facing array (PVDAQ 11227, Palmer AK, 5.85 kWp, tilt 90, azimuth 180), 2021-2024, daily AC energy:\n     full chain vs measured daily and monthly energy (a facade-mounted case; snow albedo not modelled)\nOutput: outputs/pv_validation_v4/pv_validation.json, monthly CSVs, figure data.\n",
+ "system50": {
+  "n_days": 358,
+  "n_minutes": 501252,
+  "A1_temperature": {
+   "n": 13110,
+   "mean_error_K": 1.6692642381005365,
+   "rmse_K": 9.162102402387532,
+   "note": "NOCT 45 C as in lca.py"
+  },
+  "A2_dc_model_15min": {
+   "n": 13110,
+   "NMBE": -10.803416607878267,
+   "CVRMSE": 18.00909839422934,
+   "R2": 0.8910492994714209,
+   "r2_corr": 0.9359454848780588,
+   "MAE": 458.0334929351407,
+   "RMSE": 587.3693661790458,
+   "annual_ratio_sim_meas": 0.8919658339212173
+  },
+  "A3_poa_hourly": {
+   "n": 8342,
+   "NMBE": 5.938542788124249,
+   "CVRMSE": 49.48592395961244,
+   "R2": 0.8858795316930095,
+   "r2_corr": 0.8920556977524872,
+   "MAE": 54.13445631099133,
+   "RMSE": 117.53693687785267
+  },
+  "A4_ac_hourly": {
+   "n": 8342,
+   "NMBE": -0.776041907526207,
+   "CVRMSE": 51.25337579310574,
+   "R2": 0.8779496692374804,
+   "r2_corr": 0.8781280856781277,
+   "MAE": 0.29316359770050354,
+   "RMSE": 0.606265701310481
+  },
+  "A4_ac_daily": {
+   "n": 338,
+   "NMBE": -0.6824239936231702,
+   "CVRMSE": 21.188761816547945,
+   "R2": 0.6647921733871578,
+   "r2_corr": 0.6733089488263511,
+   "MAE": 4.282032481576848,
+   "RMSE": 5.96667737274364
+  },
+  "A4_ac_monthly_common_hours": {
+   "n": 12,
+   "NMBE": -0.7760419075262084,
+   "CVRMSE": 6.035192320784992,
+   "R2": 0.7745977449536672,
+   "r2_corr": 0.7865920740661301,
+   "MAE": 42.03360389456401,
+   "RMSE": 49.62729196336784
+  },
+  "A4_annual_ratio": 0.9922395809247381
+ },
+ "system11227": {
+  "albedo_0.25_as_in_LCBF": {
+   "daily": {
+    "n": 1372,
+    "NMBE": 4.378340761439012,
+    "CVRMSE": 47.060600671419024,
+    "R2": 0.7233815744973928,
+    "r2_corr": 0.7401479677378349,
+    "MAE": 4.356375523204251,
+    "RMSE": 5.679345663565781
+   },
+   "monthly": {
+    "n": 45,
+    "NMBE": 4.601319507253354,
+    "CVRMSE": 30.668145516599818,
+    "R2": 0.7969986111100316,
+    "r2_corr": 0.8869615796649031,
+    "MAE": 92.9380995169536,
+    "RMSE": 111.664680587253
+   },
+   "n_days": 1372,
+   "annual_ratio": 1.0437834076143904,
+   "monthly_snowfree_Apr_Sep": {
+    "n": 21,
+    "NMBE": -11.592533103316162,
+    "CVRMSE": 22.64777934376816,
+    "R2": 0.5433401949777731,
+    "r2_corr": 0.7555731642669725,
+    "MAE": 95.95239572918757,
+    "RMSE": 123.53385463651017
+   }
+  },
+  "albedo_POWER_hourly": {
+   "daily": {
+    "n": 1372,
+    "NMBE": 7.999014834386357,
+    "CVRMSE": 49.44964253387957,
+    "R2": 0.6945835071745059,
+    "r2_corr": 0.7082004137853483,
+    "MAE": 4.583377249571291,
+    "RMSE": 5.9676589096370884
+   },
+   "monthly": {
+    "n": 45,
+    "NMBE": 8.287334695532724,
+    "CVRMSE": 31.688905436020423,
+    "R2": 0.7832603060515086,
+    "r2_corr": 0.8436376783838674,
+    "MAE": 95.7016196092273,
+    "RMSE": 115.38133278249826
+   },
+   "n_days": 1372,
+   "annual_ratio": 1.0799901483438639,
+   "monthly_snowfree_Apr_Sep": {
+    "n": 21,
+    "NMBE": -8.910789270435801,
+    "CVRMSE": 22.694906235212756,
+    "R2": 0.5414377260604835,
+    "r2_corr": 0.6244622072747571,
+    "MAE": 91.8102865564598,
+    "RMSE": 123.79091147501161
+   }
+  }
+ }
+}

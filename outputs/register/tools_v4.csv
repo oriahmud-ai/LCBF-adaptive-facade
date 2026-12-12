@@ -1,0 +1,12 @@
+tool or data,planned,used,status,note
+pvlib python,PV chain validation,pvlib 0.16.1 (Python),ran 2026-12-12,scripts/pv_validation_v4.py; outputs/pv_validation_v4
+NREL PVDAQ (OEDI data lake),monitored PV data,systems 50 (2012) and 11227 (2021-2024),downloaded 2026-12-12,data/raw/pvdaq; system 50 2022 data excluded (faulty POA sensor)
+NASA POWER hourly API,weather for PV validation,Golden 2012 and Palmer 2021-2024,downloaded 2026-12-12,data/raw/pvdaq/power_*.json
+EN 1992-4 anchor checks,anchor design,"Python implementation of EN 1992-4 steel, concrete cone and edge checks",ran 2026-12-12,scripts/anchor_v4.py; product-specific pull-out not checked
+LibreOffice document compare,Word tracked changes,LibreOffice 24.2 via UNO,ran 2026-12-12,scripts/track_changes_v4.py; output has native w:ins/w:del revisions
+MATLAB / Stata recomputation of v4 analyses,independent check,not run,not available,user PC not reachable during this revision
+Revit native re-import,interoperability,not run,not available,no authoring tool reachable
+Mendeley original Tausendpfund files,re-check metered series,not obtained,blocked,repository bot protection; not circumvented
+Mendeley original files (final revision),re-check metered series,not obtained,blocked,HTTP 403 on 2026-12-12 (second attempt); not circumvented
+Hilti HST3 ETA-98/0001,product-specific anchor resistance,DIBt ETA PDFs consulted (2019 and 2021 issues),not used,annex tables not machine-readable in this environment; no product values used
+Monte Carlo PV yield multiplier,measured PV uncertainty,pv_uncertainty_v5.py + mc_v3.py,ran 2026-12-12,N(1 0.062) from PVDAQ 11227 windows and Golden 2012; MC and Sobol re-run for all buildings

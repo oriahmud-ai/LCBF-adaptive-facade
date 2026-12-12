@@ -1,0 +1,32 @@
+[
+ {
+  "eq": "9",
+  "test": "EC tint and louvre states, hour-by-hour mismatches",
+  "case": "Harare",
+  "max_diff": 0.0,
+  "tol": 0,
+  "relative": false,
+  "result": "PASS",
+  "note": ""
+ },
+ {
+  "eq": "9",
+  "test": "EC tint and louvre states, hour-by-hour mismatches",
+  "case": "Regensburg",
+  "max_diff": 0.0,
+  "tol": 0,
+  "relative": false,
+  "result": "PASS",
+  "note": ""
+ },
+ {
+  "eq": "9",
+  "test": "EC tint and louvre states, hour-by-hour mismatches",
+  "case": "Xian",
+  "max_diff": 0.0,
+  "tol": 0,
+  "relative": false,
+  "result": "PASS",
+  "note": ""
+ }
+]

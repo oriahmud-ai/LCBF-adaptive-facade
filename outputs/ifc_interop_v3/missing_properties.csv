@@ -1,0 +1,64 @@
+model,ifc_class,pset,property,used_for,n_elements,n_present,n_missing
+Ifc4_SampleHouse,IfcWall,Pset_WallCommon,IsExternal,envelope classification,5,5,0
+Ifc4_SampleHouse,IfcWall,Pset_WallCommon,ThermalTransmittance,U-value,5,5,0
+Ifc4_SampleHouse,IfcWall,Pset_WallCommon,LoadBearing,structural role,5,5,0
+Ifc4_SampleHouse,IfcWall,Qto_WallBaseQuantities,NetSideArea,quantity take-off,5,0,5
+Ifc4_SampleHouse,IfcWall,_material,(association),material / EPD mapping,5,5,0
+Ifc4_SampleHouse,IfcWindow,Pset_WindowCommon,ThermalTransmittance,U-value,4,4,0
+Ifc4_SampleHouse,IfcWindow,Pset_WindowCommon,IsExternal,envelope classification,4,4,0
+Ifc4_SampleHouse,IfcWindow,Pset_DoorWindowGlazingType,SolarHeatGainTransmittance,g-value,4,0,4
+Ifc4_SampleHouse,IfcWindow,Pset_DoorWindowGlazingType,VisibleLightTransmittance,VT,4,0,4
+Ifc4_SampleHouse,IfcWindow,_attr,OverallWidth,glazing area,4,4,0
+Ifc4_SampleHouse,IfcWindow,_attr,OverallHeight,glazing area,4,4,0
+Ifc4_SampleHouse,IfcWindow,_material,(association),material / EPD mapping,4,4,0
+Ifc4_SampleHouse,IfcSlab,Pset_SlabCommon,ThermalTransmittance,U-value,2,2,0
+Ifc4_SampleHouse,IfcSlab,Pset_SlabCommon,IsExternal,envelope classification,2,2,0
+Ifc4_SampleHouse,IfcSlab,Qto_SlabBaseQuantities,NetArea,quantity take-off,2,0,2
+Ifc4_SampleHouse,IfcSlab,_material,(association),material / EPD mapping,2,2,0
+Ifc4_SampleHouse,IfcRoof,Pset_RoofCommon,ThermalTransmittance,U-value,1,1,0
+Ifc4_SampleHouse,IfcRoof,_material,(association),material / EPD mapping,1,1,0
+Ifc4_SampleHouse,IfcSpace,Qto_SpaceBaseQuantities,NetFloorArea,floor area,4,0,4
+Ifc4_SampleHouse,IfcSpace,Pset_SpaceOccupancyRequirements,OccupancyNumber,internal gains,4,0,4
+Ifc4_SampleHouse,IfcSpace,Pset_SpaceThermalRequirements,SpaceTemperatureMin,heating set-point,4,0,4
+Ifc4_Revit_ARC,IfcWall,Pset_WallCommon,IsExternal,envelope classification,47,47,0
+Ifc4_Revit_ARC,IfcWall,Pset_WallCommon,ThermalTransmittance,U-value,47,12,35
+Ifc4_Revit_ARC,IfcWall,Pset_WallCommon,LoadBearing,structural role,47,46,1
+Ifc4_Revit_ARC,IfcWall,Qto_WallBaseQuantities,NetSideArea,quantity take-off,47,47,0
+Ifc4_Revit_ARC,IfcWall,_material,(association),material / EPD mapping,47,47,0
+Ifc4_Revit_ARC,IfcWindow,Pset_WindowCommon,ThermalTransmittance,U-value,17,2,15
+Ifc4_Revit_ARC,IfcWindow,Pset_WindowCommon,IsExternal,envelope classification,17,17,0
+Ifc4_Revit_ARC,IfcWindow,Pset_DoorWindowGlazingType,SolarHeatGainTransmittance,g-value,17,0,17
+Ifc4_Revit_ARC,IfcWindow,Pset_DoorWindowGlazingType,VisibleLightTransmittance,VT,17,0,17
+Ifc4_Revit_ARC,IfcWindow,_attr,OverallWidth,glazing area,17,17,0
+Ifc4_Revit_ARC,IfcWindow,_attr,OverallHeight,glazing area,17,17,0
+Ifc4_Revit_ARC,IfcWindow,_material,(association),material / EPD mapping,17,17,0
+Ifc4_Revit_ARC,IfcSlab,Pset_SlabCommon,ThermalTransmittance,U-value,35,4,31
+Ifc4_Revit_ARC,IfcSlab,Pset_SlabCommon,IsExternal,envelope classification,35,35,0
+Ifc4_Revit_ARC,IfcSlab,Qto_SlabBaseQuantities,NetArea,quantity take-off,35,35,0
+Ifc4_Revit_ARC,IfcSlab,_material,(association),material / EPD mapping,35,33,2
+Ifc4_Revit_ARC,IfcRoof,Pset_RoofCommon,ThermalTransmittance,U-value,2,1,1
+Ifc4_Revit_ARC,IfcRoof,_material,(association),material / EPD mapping,2,1,1
+Ifc4_Revit_ARC,IfcSpace,Qto_SpaceBaseQuantities,NetFloorArea,floor area,0,0,0
+Ifc4_Revit_ARC,IfcSpace,Pset_SpaceOccupancyRequirements,OccupancyNumber,internal gains,0,0,0
+Ifc4_Revit_ARC,IfcSpace,Pset_SpaceThermalRequirements,SpaceTemperatureMin,heating set-point,0,0,0
+Ifc2x3_Duplex_Architecture,IfcWall,Pset_WallCommon,IsExternal,envelope classification,57,57,0
+Ifc2x3_Duplex_Architecture,IfcWall,Pset_WallCommon,ThermalTransmittance,U-value,57,0,57
+Ifc2x3_Duplex_Architecture,IfcWall,Pset_WallCommon,LoadBearing,structural role,57,57,0
+Ifc2x3_Duplex_Architecture,IfcWall,Qto_WallBaseQuantities,NetSideArea,quantity take-off,57,0,57
+Ifc2x3_Duplex_Architecture,IfcWall,_material,(association),material / EPD mapping,57,57,0
+Ifc2x3_Duplex_Architecture,IfcWindow,Pset_WindowCommon,ThermalTransmittance,U-value,24,0,24
+Ifc2x3_Duplex_Architecture,IfcWindow,Pset_WindowCommon,IsExternal,envelope classification,24,24,0
+Ifc2x3_Duplex_Architecture,IfcWindow,Pset_DoorWindowGlazingType,SolarHeatGainTransmittance,g-value,24,0,24
+Ifc2x3_Duplex_Architecture,IfcWindow,Pset_DoorWindowGlazingType,VisibleLightTransmittance,VT,24,0,24
+Ifc2x3_Duplex_Architecture,IfcWindow,_attr,OverallWidth,glazing area,24,24,0
+Ifc2x3_Duplex_Architecture,IfcWindow,_attr,OverallHeight,glazing area,24,24,0
+Ifc2x3_Duplex_Architecture,IfcWindow,_material,(association),material / EPD mapping,24,0,24
+Ifc2x3_Duplex_Architecture,IfcSlab,Pset_SlabCommon,ThermalTransmittance,U-value,21,0,21
+Ifc2x3_Duplex_Architecture,IfcSlab,Pset_SlabCommon,IsExternal,envelope classification,21,20,1
+Ifc2x3_Duplex_Architecture,IfcSlab,Qto_SlabBaseQuantities,NetArea,quantity take-off,21,0,21
+Ifc2x3_Duplex_Architecture,IfcSlab,_material,(association),material / EPD mapping,21,20,1
+Ifc2x3_Duplex_Architecture,IfcRoof,Pset_RoofCommon,ThermalTransmittance,U-value,1,0,1
+Ifc2x3_Duplex_Architecture,IfcRoof,_material,(association),material / EPD mapping,1,1,0
+Ifc2x3_Duplex_Architecture,IfcSpace,Qto_SpaceBaseQuantities,NetFloorArea,floor area,21,0,21
+Ifc2x3_Duplex_Architecture,IfcSpace,Pset_SpaceOccupancyRequirements,OccupancyNumber,internal gains,21,0,21
+Ifc2x3_Duplex_Architecture,IfcSpace,Pset_SpaceThermalRequirements,SpaceTemperatureMin,heating set-point,21,0,21

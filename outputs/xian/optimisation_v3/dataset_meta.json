@@ -1,0 +1,14 @@
+{
+ "t_dataset_s": 76.86385679244995,
+ "n": 1200,
+ "t_per_eval_s": 0.2562128559748332,
+ "n_boundary": 300,
+ "t_boundary_s": 28.45254921913147,
+ "partition": {
+  "train": 600,
+  "selection": 200,
+  "calibration": 200,
+  "test": 200,
+  "seed": 0
+ }
+}

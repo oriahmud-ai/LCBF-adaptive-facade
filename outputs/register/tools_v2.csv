@@ -1,0 +1,10 @@
+tool or data,planned,used,status,note
+EnergyPlus,25.2,25.2 (pyenergyplus-lbnl),ran,adaptive datasets and re-simulation
+Radiance,annual,pyradiance binaries (rfluxmtx 2-phase),ran,all reported designs
+OpenSeesPy,3.8,3.8,ran,frames and 3D figure
+MATLAB,R2026a,R2026a on author PC,ran 2026-12-11,verification/results_v2/matlab
+Stata,18,StataMP 18 on author PC,ran 2026-12-11,verification/results_v2/stata
+Gurobi,14,14 restricted licence,ran,size limit: quadratic surrogate problems only
+scikit-opt SA,original,not installable,substituted,vectorised VFSA written for this study
+ERA5,reanalysis weather,not reachable,not used,NOAA ISD + NASA POWER used instead
+Mendeley datasets x6xwvb2r9r / 5kskbt6w2s,direct download,blocked by Cloudflare challenge,not downloaded,values from author-compiled Tausendpfund register

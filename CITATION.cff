@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "LCBF Adaptive Façade – Research Reproducibility Package"
+version: 1.0.0
+date-released: 2026-12-12
+type: software
+license: MIT
+repository-code: "https://github.com/oriahmud-ai/LCBF-adaptive-facade"
+abstract: >-
+  Computational scripts, derived data and verification records supporting the article
+  "Integrating semantic BIM and physics-checked AI optimisation for verification-gated design
+  of adaptive solar façades in low-carbon buildings". The package covers semantic IFC4 models
+  with façade decision records, EnergyPlus and Radiance workflows, surrogate-based AI
+  optimisation with conformal constraint margins, Monte Carlo and Sobol analysis, calibration
+  and validation against measured data, OpenSeesPy structural checks, IFC interoperability
+  tests, and independent MATLAB and Stata verification for three case buildings (Harare,
+  Regensburg and Xi'an).
+keywords:
+  - building information modelling
+  - IFC
+  - adaptive façade
+  - building-integrated photovoltaics
+  - building energy simulation
+  - AI optimisation
+  - whole-life carbon
+  - reproducibility
+  - automation in construction
+authors:
+  - family-names: Mudondo
+    given-names: Oriah
+    affiliation: "Chang'an University, Xi'an, China"
+  - family-names: Yuan
+    given-names: Chunyan
+    affiliation: "Chang'an University, Xi'an, China"
+  - family-names: Chen
+    given-names: Nan
+    affiliation: "Chang'an University, Xi'an, China"
+  - family-names: Bai
+    given-names: Jiayi
+    affiliation: "Chang'an University, Xi'an, China"
+  - family-names: Wei
+    given-names: Zhaoxuan
+    affiliation: "Chang'an University, Xi'an, China"

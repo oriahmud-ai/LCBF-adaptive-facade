@@ -1,0 +1,188 @@
+{
+ "period": [
+  "2020-11-01",
+  "2025-01-01"
+ ],
+ "n_months": 48,
+ "n_days": 1464,
+ "monthly": {
+  "n": 48,
+  "NMBE": 6.0324478046767265,
+  "CVRMSE": 31.846295719983235,
+  "R2": 0.8056710135098146,
+  "r2_corr": 0.8922679330283666,
+  "MAE": 92.30594566170522,
+  "RMSE": 110.24520132977062
+ },
+ "daily": {
+  "n": 1464,
+  "NMBE": 5.797825030470605,
+  "CVRMSE": 48.9239074312617,
+  "R2": 0.7276998995831062,
+  "r2_corr": 0.7439425345779185,
+  "MAE": 4.259977072604805,
+  "RMSE": 5.610647507148078
+ },
+ "annual_ratio_sim_meas": 1.0603244780467673,
+ "monthly_snowfree_Apr_Sep": {
+  "n": 21,
+  "NMBE": -11.592533103316162,
+  "CVRMSE": 22.64777934376816,
+  "R2": 0.5433401949777731,
+  "r2_corr": 0.7555731642669725,
+  "MAE": 95.95239572918757,
+  "RMSE": 123.53385463651017
+ },
+ "ratio_meas_sim_by_month": {
+  "1": 0.43644892455538004,
+  "2": 0.6258105897769871,
+  "3": 0.9744385875681298,
+  "4": 1.0951127353539527,
+  "5": 1.3581530091122862,
+  "6": 1.3185921977781543,
+  "7": 1.1122542922155783,
+  "8": 1.011926923246921,
+  "9": 0.7835514244001587,
+  "10": 0.7164369461406446,
+  "11": 0.5112281136129309,
+  "12": 0.33439714439266244
+ },
+ "rolling_12_month": [
+  {
+   "start": "2021-09-01",
+   "ratio_meas_sim": 1.0555477352326448
+  },
+  {
+   "start": "2021-10-01",
+   "ratio_meas_sim": 1.0068661936745666
+  },
+  {
+   "start": "2021-11-01",
+   "ratio_meas_sim": 0.9753565497491739
+  },
+  {
+   "start": "2021-12-01",
+   "ratio_meas_sim": 0.9857002045058726
+  },
+  {
+   "start": "2022-01-01",
+   "ratio_meas_sim": 0.9822857866405419
+  },
+  {
+   "start": "2022-02-01",
+   "ratio_meas_sim": 0.9834533069501689
+  },
+  {
+   "start": "2022-03-01",
+   "ratio_meas_sim": 0.9650195106530064
+  },
+  {
+   "start": "2022-04-01",
+   "ratio_meas_sim": 0.9640333934460171
+  },
+  {
+   "start": "2022-05-01",
+   "ratio_meas_sim": 0.9538540570877875
+  },
+  {
+   "start": "2022-06-01",
+   "ratio_meas_sim": 0.9370848566118213
+  },
+  {
+   "start": "2022-07-01",
+   "ratio_meas_sim": 0.8969281739378447
+  },
+  {
+   "start": "2022-08-01",
+   "ratio_meas_sim": 0.8842009085518162
+  },
+  {
+   "start": "2022-09-01",
+   "ratio_meas_sim": 0.899415691216152
+  },
+  {
+   "start": "2022-10-01",
+   "ratio_meas_sim": 0.9418636138882583
+  },
+  {
+   "start": "2022-11-01",
+   "ratio_meas_sim": 0.9681319310262771
+  },
+  {
+   "start": "2022-12-01",
+   "ratio_meas_sim": 0.9637230101291704
+  },
+  {
+   "start": "2023-01-01",
+   "ratio_meas_sim": 0.9656648758521574
+  },
+  {
+   "start": "2023-02-01",
+   "ratio_meas_sim": 0.9545957347241479
+  },
+  {
+   "start": "2023-03-01",
+   "ratio_meas_sim": 0.9609907178127431
+  },
+  {
+   "start": "2023-04-01",
+   "ratio_meas_sim": 0.9403279598808078
+  },
+  {
+   "start": "2023-05-01",
+   "ratio_meas_sim": 0.9337724667677036
+  },
+  {
+   "start": "2023-06-01",
+   "ratio_meas_sim": 0.9171455729167522
+  },
+  {
+   "start": "2023-07-01",
+   "ratio_meas_sim": 0.9420870490502796
+  },
+  {
+   "start": "2023-08-01",
+   "ratio_meas_sim": 0.9355556407919111
+  },
+  {
+   "start": "2023-09-01",
+   "ratio_meas_sim": 0.92244545655932
+  },
+  {
+   "start": "2023-10-01",
+   "ratio_meas_sim": 0.9091805274951525
+  },
+  {
+   "start": "2023-11-01",
+   "ratio_meas_sim": 0.9092198540198327
+  },
+  {
+   "start": "2023-12-01",
+   "ratio_meas_sim": 0.9136713175705387
+  },
+  {
+   "start": "2024-01-01",
+   "ratio_meas_sim": 0.9240219276100379
+  },
+  {
+   "start": "2024-02-01",
+   "ratio_meas_sim": 0.932111606616944
+  }
+ ],
+ "n_windows": 30,
+ "window_ratio_mean": 0.9474751876989816,
+ "window_ratio_sd": 0.036032630875758836,
+ "window_ratio_min": 0.8842009085518162,
+ "window_ratio_max": 1.0555477352326448,
+ "nmbe_bootstrap_95": [
+  -2.563379059622712,
+  17.980010920362464
+ ],
+ "golden_annual_ratio_meas_sim": 1.0078211141990823,
+ "mc_pv_yield_multiplier": {
+  "distribution": "normal(1, sd) truncated to [0.5, 1.5]",
+  "sd": 0.06234115587533659,
+  "basis": "RMS of (meas/sim - 1) over rolling 12-month windows of PVDAQ 11227 and the Golden 2012 annual ratio"
+ },
+ "note": "Vertical-facade PV: extended validation period and the measured error model propagated to the Monte Carlo analysis.\n\nPVDAQ 11227 (Palmer AK, 5.85 kWp, tilt 90, azimuth 180) is used from 2020-11-01 (the 5.85 kWp configuration; the\nJan-Oct 2020 series belongs to a smaller earlier array and is excluded) to 2025-01-31. The LCBF PV chain is applied\nwithout tuning (pv_validation_v4.chain, albedo 0.25 as in LCBF). Months with fewer than 25 measured days are excluded.\nMeasured error model: ratio meas/sim of energy in every complete 12-month window (rolling, monthly step, windows made\nonly of valid months). The Monte Carlo multiplier on PV yield is N(1, s) truncated to [0.5, 1.5], where s is the root mean\nsquare of (ratio - 1) over the windows of the vertical array and the annual ratio of the tilted Golden array, i.e. bias\nand variability are both treated as uncertainty; no bias correction is applied to the design model.\nOutput: outputs/pv_validation_v4/pv_uncertainty_v5.json, system11227_monthly_extended.csv"
+}

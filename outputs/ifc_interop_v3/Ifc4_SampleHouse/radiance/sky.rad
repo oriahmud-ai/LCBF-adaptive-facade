@@ -1,0 +1,24 @@
+# gensky 3 21 12 +s -a 34.3 -o -108.93 -m -120.0
+# Local solar time: 11.14
+# Solar altitude and azimuth: 53.2 -21.9
+# Ground ambient level: 15.2
+
+void light solar
+0
+0
+3 6.948e+06 6.948e+06 6.948e+06
+
+solar source sun
+0
+0
+4 0.223595 -0.555065 0.801192 0.5
+
+void brightfunc skyfunc
+2 skybr skybright.cal
+0
+7 1 1.217e+01 2.430e+01 7.284e-01 0.223595 -0.555065 0.801192
+
+skyfunc glow sky_glow 0 0 4 .9 .9 1.15 0
+sky_glow source sky 0 0 4 0 0 1 180
+skyfunc glow grnd_glow 0 0 4 1.4 .9 .6 0
+grnd_glow source ground 0 0 4 0 0 -1 180
