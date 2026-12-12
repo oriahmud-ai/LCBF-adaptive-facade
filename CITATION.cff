@@ -4,7 +4,12 @@ title: "LCBF Adaptive Façade – Research Reproducibility Package"
 version: 1.0.0
 date-released: 2026-12-12
 type: software
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25125590
+    description: "Zenodo archive of release v1.0.0"
 license: MIT
+doi: 10.5281/zenodo.25125590
 repository-code: "https://github.com/oriahmud-ai/LCBF-adaptive-facade"
 abstract: >-
   Computational scripts, derived data and verification records supporting the article

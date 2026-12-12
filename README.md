@@ -1,5 +1,6 @@
 # LCBF Adaptive Façade – Research Reproducibility Package
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25125590.svg)](https://doi.org/10.5281/zenodo.25125590)
 [![Code licence: MIT](https://img.shields.io/badge/code%20licence-MIT-blue.svg)](LICENSE)
 [![Data licence: CC BY 4.0](https://img.shields.io/badge/data%20licence-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 
@@ -76,5 +77,7 @@ Measured energy, weather, PV, irradiance, LCA and external IFC datasets are not 
 Details: [LICENSING.md](LICENSING.md).
 
 ## Citation
+
+Archived on Zenodo: **https://doi.org/10.5281/zenodo.25125590** (release v1.0.0).
 
 Please cite this repository using the metadata in [`CITATION.cff`](CITATION.cff); GitHub shows it under "Cite this repository".
