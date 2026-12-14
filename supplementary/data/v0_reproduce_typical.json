@@ -1,0 +1,1316 @@
+{
+ "Harare": {
+  "D0": {
+   "WLC": {
+    "reeval": 1096.0667916227721,
+    "archive": 1096.0667916227721,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 501.63391038753286,
+    "archive": 501.63391038753286,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 12.33871897681371,
+    "archive": 12.33871897681371,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 34.096920857417196,
+    "archive": 34.096920857417196,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 42.48254661141031,
+    "archive": 42.48254661141031,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.773071104387292,
+    "archive": 0.773071104387292,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.1764642316835963,
+    "archive": 0.1764642316835963,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 1885.5,
+    "archive": 1885.5,
+    "rel_diff": 0.0
+   }
+  },
+  "D0_ECL": {
+   "WLC": {
+    "reeval": 1158.6146833014423,
+    "archive": 1158.6146833014423,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 91.2251178868659,
+    "archive": 91.2251178868659,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 53.91087111198276,
+    "archive": 53.91087111198276,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 5.772544006250056,
+    "archive": 5.772544006250056,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 481.9076304712425,
+    "archive": 481.9076304712425,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 21.285674020570706,
+    "archive": 21.285674020570706,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 20.13820770484662,
+    "archive": 20.13820770484662,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 40.81196057513911,
+    "archive": 40.81196057513911,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.696347525394424,
+    "archive": 0.696347525394424,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 970.5,
+    "archive": 970.5,
+    "rel_diff": 0.0
+   }
+  },
+  "O1": {
+   "WLC": {
+    "reeval": 981.3328930149712,
+    "archive": 981.3328930149712,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 11.793493699358194,
+    "archive": 11.793493699358194,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 10.175259402229434,
+    "archive": 10.175259402229434,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 0.9655052991233882,
+    "archive": 0.9655052991233882,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 376.9870152594142,
+    "archive": 376.9870152594142,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 17.218282055680724,
+    "archive": 17.218282055680724,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 21.637078111482666,
+    "archive": 21.637078111482666,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 39.95578672238779,
+    "archive": 39.95578672238779,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 18.677874765039608,
+    "archive": 18.677874765039608,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.8367192565377134,
+    "archive": 0.8367192565377134,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.004754700669980549,
+    "archive": 0.004754700669980549,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 1152.0,
+    "archive": 1152.0,
+    "rel_diff": 0.0
+   }
+  },
+  "O2": {
+   "WLC": {
+    "reeval": 1020.0147311810975,
+    "archive": 1020.0147311810975,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 55.628065042841484,
+    "archive": 55.628065042841484,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 50.34413484621421,
+    "archive": 50.34413484621421,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 7.10618382666149,
+    "archive": 7.10618382666149,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 382.4707067295133,
+    "archive": 382.4707067295133,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 19.600290595362853,
+    "archive": 19.600290595362853,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 21.488375082322936,
+    "archive": 21.488375082322936,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 40.70022189256193,
+    "archive": 40.70022189256193,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 20.417418108773557,
+    "archive": 20.417418108773557,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.8380159930840717,
+    "archive": 0.8380159930840717,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 1036.5,
+    "archive": 1036.5,
+    "rel_diff": 0.0
+   }
+  },
+  "B1_best": {
+   "WLC": {
+    "reeval": 962.53950380103,
+    "archive": 962.53950380103,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 17.962740166497507,
+    "archive": 17.962740166497507,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 17.596581310795816,
+    "archive": 17.596581310795816,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 1.6694331872203036,
+    "archive": 1.6694331872203036,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 351.4334046236305,
+    "archive": 351.4334046236305,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 16.0445849154496,
+    "archive": 16.0445849154496,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 21.879440287319426,
+    "archive": 21.879440287319426,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 39.645341734256334,
+    "archive": 39.645341734256334,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 32.31136284114717,
+    "archive": 32.31136284114717,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7498379079317052,
+    "archive": 0.7498379079317052,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.12059649881132484,
+    "archive": 0.12059649881132484,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 1204.0,
+    "archive": 1204.0,
+    "rel_diff": 0.0
+   }
+  },
+  "B4_a0": {
+   "WLC": {
+    "reeval": 993.8265866979895,
+    "archive": 993.8265866979895,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 52.065766214317016,
+    "archive": 52.065766214317016,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 46.78408160387225,
+    "archive": 46.78408160387225,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 7.438124087234272,
+    "archive": 7.438124087234272,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 361.7842310079911,
+    "archive": 361.7842310079911,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 20.03582706775045,
+    "archive": 20.03582706775045,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 19.542936635350102,
+    "archive": 19.542936635350102,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 40.19692123436685,
+    "archive": 40.19692123436685,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 31.138536884824553,
+    "archive": 31.138536884824553,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.6598227793386644,
+    "archive": 0.6598227793386644,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 966.5,
+    "archive": 966.5,
+    "rel_diff": 0.0
+   }
+  },
+  "B4_a0.05": {
+   "WLC": {
+    "reeval": 999.7334730507214,
+    "archive": 999.7334730507214,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 51.12088941414259,
+    "archive": 51.12088941414259,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 45.83774831115251,
+    "archive": 45.83774831115251,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 7.34519335761904,
+    "archive": 7.34519335761904,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 369.66022693779564,
+    "archive": 369.66022693779564,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 18.927507307933727,
+    "archive": 18.927507307933727,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 23.42321908660502,
+    "archive": 23.42321908660502,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 41.12090879817958,
+    "archive": 41.12090879817958,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 29.498979864455386,
+    "archive": 29.498979864455386,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.8358547655068078,
+    "archive": 0.8358547655068078,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 1107.0,
+    "archive": 1107.0,
+    "rel_diff": 0.0
+   }
+  }
+ },
+ "Regensburg": {
+  "D0": {
+   "WLC": {
+    "reeval": 850.9274594816122,
+    "archive": 850.9274594816122,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 850.9274594816122,
+    "archive": 850.9274594816122,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 113.54453778121999,
+    "archive": 113.54453778121999,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 18.516997053624728,
+    "archive": 18.516997053624728,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 76.07755560854825,
+    "archive": 76.07755560854825,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7312937062937063,
+    "archive": 0.7312937062937063,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.22666083916083915,
+    "archive": 0.22666083916083915,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 1225.333333333333,
+    "archive": 1225.333333333333,
+    "rel_diff": 0.0
+   }
+  },
+  "D0_ECL": {
+   "WLC": {
+    "reeval": 1066.3144563603103,
+    "archive": 1066.3144563603103,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 89.33160151038392,
+    "archive": 89.33160151038392,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 73.77507708139889,
+    "archive": 73.77507708139889,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 7.900120631690873,
+    "archive": 7.900120631690873,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 895.3076571368364,
+    "archive": 895.3076571368364,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 130.0079944099347,
+    "archive": 130.0079944099347,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 11.633889823049184,
+    "archive": 11.633889823049184,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 80.0453873166595,
+    "archive": 80.0453873166595,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7786713286713287,
+    "archive": 0.7786713286713287,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 862.0833333333333,
+    "archive": 862.0833333333333,
+    "rel_diff": 0.0
+   }
+  },
+  "O1": {
+   "WLC": {
+    "reeval": 724.7616395453015,
+    "archive": 724.7616395453015,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 46.02594787235965,
+    "archive": 46.02594787235965,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 42.42494051333141,
+    "archive": 42.42494051333141,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 4.266398494264464,
+    "archive": 4.266398494264464,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 632.044352665346,
+    "archive": 632.044352665346,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 133.5420278359146,
+    "archive": 133.5420278359146,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 8.443992833782737,
+    "archive": 8.443992833782737,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 80.42145961463386,
+    "archive": 80.42145961463386,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 47.616008652869674,
+    "archive": 47.616008652869674,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.8048076923076923,
+    "archive": 0.8048076923076923,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.05795454545454545,
+    "archive": 0.05795454545454545,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 686.5833333333333,
+    "archive": 686.5833333333333,
+    "rel_diff": 0.0
+   }
+  },
+  "O2": {
+   "WLC": {
+    "reeval": 912.1962798614719,
+    "archive": 912.1962798614719,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 79.53822544686058,
+    "archive": 79.53822544686058,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 75.61328267490319,
+    "archive": 75.61328267490319,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 9.845241481221572,
+    "archive": 9.845241481221572,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 747.1995302584866,
+    "archive": 747.1995302584866,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 142.26156362529557,
+    "archive": 142.26156362529557,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 4.439424546996441,
+    "archive": 4.439424546996441,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 82.42319945974992,
+    "archive": 82.42319945974992,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 24.713502311409503,
+    "archive": 24.713502311409503,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7222027972027972,
+    "archive": 0.7222027972027972,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 379.25,
+    "archive": 379.25,
+    "rel_diff": 0.0
+   }
+  },
+  "B1_best": {
+   "WLC": {
+    "reeval": 663.2655474914117,
+    "archive": 663.2655474914117,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 42.80348905796601,
+    "archive": 42.80348905796601,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 42.29217512084125,
+    "archive": 42.29217512084125,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 4.250773115261209,
+    "archive": 4.250773115261209,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 573.9191101973432,
+    "archive": 573.9191101973432,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 113.53046585175622,
+    "archive": 113.53046585175622,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 18.52440802885918,
+    "archive": 18.52440802885918,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 76.07458852368583,
+    "archive": 76.07458852368583,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 47.50032570464354,
+    "archive": 47.50032570464354,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7312937062937063,
+    "archive": 0.7312937062937063,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.22666083916083915,
+    "archive": 0.22666083916083915,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 1225.333333333333,
+    "archive": 1225.333333333333,
+    "rel_diff": 0.0
+   }
+  },
+  "B4_a0": {
+   "WLC": {
+    "reeval": 778.8969781652621,
+    "archive": 778.8969781652621,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 83.7400529984943,
+    "archive": 83.7400529984943,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 82.69999662121,
+    "archive": 82.69999662121,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 12.165943986878972,
+    "archive": 12.165943986878972,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 600.2909845586787,
+    "archive": 600.2909845586787,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 121.91556431633109,
+    "archive": 121.91556431633109,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 14.675253040815777,
+    "archive": 14.675253040815777,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 78.00005682784733,
+    "archive": 78.00005682784733,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 47.600074081460484,
+    "archive": 47.600074081460484,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.8423951048951049,
+    "archive": 0.8423951048951049,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 1004.0,
+    "archive": 1004.0,
+    "rel_diff": 0.0
+   }
+  },
+  "B4_a0.05": {
+   "WLC": {
+    "reeval": 778.8969781652621,
+    "archive": 778.8969781652621,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 83.7400529984943,
+    "archive": 83.7400529984943,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 82.69999662121,
+    "archive": 82.69999662121,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 12.165943986878972,
+    "archive": 12.165943986878972,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 600.2909845586787,
+    "archive": 600.2909845586787,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 121.91556431633109,
+    "archive": 121.91556431633109,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 14.675253040815777,
+    "archive": 14.675253040815777,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 78.00005682784733,
+    "archive": 78.00005682784733,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 47.600074081460484,
+    "archive": 47.600074081460484,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.8423951048951049,
+    "archive": 0.8423951048951049,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 1004.0,
+    "archive": 1004.0,
+    "rel_diff": 0.0
+   }
+  }
+ },
+ "Xian": {
+  "D0": {
+   "WLC": {
+    "reeval": 3187.642085830629,
+    "archive": 3187.642085830629,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 3187.642085830629,
+    "archive": 3187.642085830629,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 94.15126178070244,
+    "archive": 94.15126178070244,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 60.8714481829857,
+    "archive": 60.8714481829857,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 132.5500064798212,
+    "archive": 132.5500064798212,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7312762482501166,
+    "archive": 0.7312762482501166,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.07716985534297713,
+    "archive": 0.07716985534297713,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 2774.6250000000005,
+    "archive": 2774.6250000000005,
+    "rel_diff": 0.0
+   }
+  },
+  "D0_ECL": {
+   "WLC": {
+    "reeval": 3192.9652573022677,
+    "archive": 3192.9652573022677,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 81.67728860942026,
+    "archive": 81.67728860942026,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 62.2531150727467,
+    "archive": 62.2531150727467,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 6.666537717871145,
+    "archive": 6.666537717871145,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 3042.36831590223,
+    "archive": 3042.36831590223,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 90.4108076430854,
+    "archive": 90.4108076430854,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 47.29471856850909,
+    "archive": 47.29471856850909,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 126.50916543591852,
+    "archive": 126.50916543591852,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7133107792813812,
+    "archive": 0.7133107792813812,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 2224.791666666667,
+    "archive": 2224.791666666667,
+    "rel_diff": 0.0
+   }
+  },
+  "O1": {
+   "WLC": {
+    "reeval": 2800.6250330249095,
+    "archive": 2800.6250330249095,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 22.80778631007647,
+    "archive": 22.80778631007647,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 19.122643284332437,
+    "archive": 19.122643284332437,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 1.839881653181227,
+    "archive": 1.839881653181227,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 2756.8547217773194,
+    "archive": 2756.8547217773194,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 102.81127856270928,
+    "archive": 102.81127856270928,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 50.8616849926324,
+    "archive": 50.8616849926324,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 131.2348259176413,
+    "archive": 131.2348259176413,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 20.156793194841132,
+    "archive": 20.156793194841132,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7184437704153056,
+    "archive": 0.7184437704153056,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.03482267848810079,
+    "archive": 0.03482267848810079,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 2242.0,
+    "archive": 2242.0,
+    "rel_diff": 0.0
+   }
+  },
+  "O2": {
+   "WLC": {
+    "reeval": 2561.3961359046516,
+    "archive": 2561.3961359046516,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 65.24725683608952,
+    "archive": 65.24725683608952,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 63.52099776160068,
+    "archive": 63.52099776160068,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 10.188333185585243,
+    "archive": 10.188333185585243,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 2422.439548121376,
+    "archive": 2422.439548121376,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 76.1130002327801,
+    "archive": 76.1130002327801,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 40.978294880599684,
+    "archive": 40.978294880599684,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 120.24683193906934,
+    "archive": 120.24683193906934,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 25.36041364631089,
+    "archive": 25.36041364631089,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7189687354176388,
+    "archive": 0.7189687354176388,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 2269.208333333333,
+    "archive": 2269.208333333333,
+    "rel_diff": 0.0
+   }
+  },
+  "B1_best": {
+   "WLC": {
+    "reeval": 2357.7194479877326,
+    "archive": 2357.7194479877326,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 41.8778026587411,
+    "archive": 41.8778026587411,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 32.145446179401205,
+    "archive": 32.145446179401205,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 7.353744791777331,
+    "archive": 7.353744791777331,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 2276.342454357813,
+    "archive": 2276.342454357813,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 60.08811808516946,
+    "archive": 60.08811808516946,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 37.6130196727371,
+    "archive": 37.6130196727371,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 114.59934064707785,
+    "archive": 114.59934064707785,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 26.466612887152,
+    "archive": 26.466612887152,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7486000933271115,
+    "archive": 0.7486000933271115,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.009916005599626692,
+    "archive": 0.009916005599626692,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 2748.416666666667,
+    "archive": 2748.416666666667,
+    "rel_diff": 0.0
+   }
+  },
+  "B4_a0": {
+   "WLC": {
+    "reeval": 2503.7092048748573,
+    "archive": 2503.7092048748573,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 71.4802073773711,
+    "archive": 71.4802073773711,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 67.39595268145509,
+    "archive": 67.39595268145509,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 11.293477120523125,
+    "archive": 11.293477120523125,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 2353.5395676955077,
+    "archive": 2353.5395676955077,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 72.24815829102793,
+    "archive": 72.24815829102793,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 39.75159727927128,
+    "archive": 39.75159727927128,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 118.73153682201863,
+    "archive": 118.73153682201863,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 28.21815399860951,
+    "archive": 28.21815399860951,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7014115725618292,
+    "archive": 0.7014115725618292,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 2408.0416666666665,
+    "archive": 2408.0416666666665,
+    "rel_diff": 0.0
+   }
+  },
+  "B4_a0.05": {
+   "WLC": {
+    "reeval": 2506.7066726851263,
+    "archive": 2506.7066726851263,
+    "rel_diff": 0.0
+   },
+   "upfront": {
+    "reeval": 71.21918853843722,
+    "archive": 71.21918853843722,
+    "rel_diff": 0.0
+   },
+   "B4": {
+    "reeval": 67.07008937235311,
+    "archive": 67.07008937235311,
+    "rel_diff": 0.0
+   },
+   "C": {
+    "reeval": 11.260672019099156,
+    "archive": 11.260672019099156,
+    "rel_diff": 0.0
+   },
+   "B6": {
+    "reeval": 2357.156722755237,
+    "archive": 2357.156722755237,
+    "rel_diff": 0.0
+   },
+   "heat_kwh_m2": {
+    "reeval": 72.32074486883329,
+    "archive": 72.32074486883329,
+    "rel_diff": 0.0
+   },
+   "cool_kwh_m2": {
+    "reeval": 39.68506879461246,
+    "archive": 39.68506879461246,
+    "rel_diff": 0.0
+   },
+   "eui_kwh_m2": {
+    "reeval": 118.72692690670041,
+    "archive": 118.72692690670041,
+    "rel_diff": 0.0
+   },
+   "pv_kwh_m2": {
+    "reeval": 27.88408127178917,
+    "archive": 27.88408127178917,
+    "rel_diff": 0.0
+   },
+   "UDI": {
+    "reeval": 0.7007116192253849,
+    "archive": 0.7007116192253849,
+    "rel_diff": 0.0
+   },
+   "fglare": {
+    "reeval": 0.0,
+    "archive": 0.0,
+    "rel_diff": 0.0
+   },
+   "overheat_h": {
+    "reeval": 2403.625,
+    "archive": 2403.625,
+    "rel_diff": 0.0
+   }
+  }
+ },
+ "_max_rel_diff": 0,
+ "_weather": {
+  "Harare": "/home/user/oriahmud-ai/lcbf-adaptive-facade/data/raw/harare/ZWE_HA_Harare.Intl.AP.677750_TMYx.2011-2025.epw",
+  "Regensburg": "/home/user/oriahmud-ai/lcbf-adaptive-facade/data/raw/regensburg/tmyx/DEU_BY_Regensburg-Oberhub.107760_TMYx.2011-2025.epw",
+  "Xian": "/home/user/oriahmud-ai/lcbf-adaptive-facade/data/raw/xian/CHN_SN_Xian.570360_CSWD.epw"
+ }
+}

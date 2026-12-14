@@ -1,0 +1,218 @@
+{
+ "Harare": {
+  "limits": {
+   "fglare": 0.1764642316835963,
+   "overheat_h": 1885.5,
+   "LCC": 157.43003589901383
+  },
+  "margins90": {
+   "overheat_h": 25.97679664204884,
+   "fglare": 0.000865383469030527,
+   "LCC": 10.129895495235587,
+   "WLC": 15.797454613184982
+  },
+  "plain": {
+   "median_v": {
+    "wwr_n": 0.0734,
+    "wwr_e": 0.0285,
+    "ec": 0.0,
+    "g1": 145.3018,
+    "g2": 797.612,
+    "louvre": 0.0,
+    "hood": 0.0343,
+    "roof_pv": 0.2626,
+    "bipv": 0.0022,
+    "m_al": 1.0,
+    "m_pv": 1.0
+   },
+   "WLC_median": 968.243500405354,
+   "phys_WLC_median_before_repair": 968.243500405354,
+   "n_feasible": 30,
+   "slack_median": {
+    "overheat_h": -528.0,
+    "fglare": -0.025718608169440244,
+    "LCC": -46.009338835752516
+   },
+   "overheat_median": 1357.5,
+   "LCC_median": 111.42069706326131,
+   "E_net_median": 0.45033619230457944,
+   "upfront_median": 22.097916330668312
+  },
+  "UA": {
+   "median_v": {
+    "wwr_n": 0.0734,
+    "wwr_e": 0.0226,
+    "ec": 0.0,
+    "g1": 145.3209,
+    "g2": 797.6734,
+    "louvre": 0.0,
+    "hood": 0.0343,
+    "roof_pv": 0.2627,
+    "bipv": 0.0012,
+    "m_al": 1.0,
+    "m_pv": 1.0
+   },
+   "WLC_median": 968.1831910736844,
+   "phys_WLC_median_before_repair": 968.1831910736844,
+   "n_feasible": 30,
+   "slack_median": {
+    "overheat_h": -526.5,
+    "fglare": -0.025556516101145454,
+    "LCC": -45.9658066869444
+   },
+   "overheat_median": 1359.0,
+   "LCC_median": 111.46422921206943,
+   "E_net_median": 0.44242677317449974,
+   "upfront_median": 22.152695733604027
+  },
+  "UA_penalty_pct": -0.006228736019853187,
+  "margin_to_constraint_scale": {
+   "overheat_h": 0.01377713956088509,
+   "LCC": 0.0643453800755885
+  }
+ },
+ "Regensburg": {
+  "limits": {
+   "fglare": 0.22666083916083915,
+   "overheat_h": 1225.333333333333,
+   "LCC": 704.8125210169321
+  },
+  "margins90": {
+   "overheat_h": 20.26209403570101,
+   "fglare": 0.001225362779960451,
+   "LCC": 3.6308179948623547,
+   "WLC": 6.833547340411656
+  },
+  "plain": {
+   "median_v": {
+    "ec": 0.0,
+    "g1": 297.157,
+    "g2": 799.7267,
+    "louvre": 0.0,
+    "hood": 0.0153,
+    "roof_pv": 0.9992,
+    "bipv": 0.4629,
+    "m_al": 1.0,
+    "m_pv": 1.0
+   },
+   "WLC_median": 664.0510925254492,
+   "phys_WLC_median_before_repair": 664.0510925254492,
+   "n_feasible": 30,
+   "slack_median": {
+    "overheat_h": -3.08333333333303,
+    "fglare": -0.0013986013986014012,
+    "LCC": -242.76465031533084
+   },
+   "overheat_median": 1222.25,
+   "LCC_median": 462.04787070160125,
+   "E_net_median": 29.164807309518718,
+   "upfront_median": 42.170290558606844
+  },
+  "UA": {
+   "median_v": {
+    "ec": 0.0,
+    "g1": 297.1463,
+    "g2": 799.5062,
+    "louvre": 0.0,
+    "hood": 0.0771,
+    "roof_pv": 0.9988,
+    "bipv": 0.4929,
+    "m_al": 1.0,
+    "m_pv": 1.0
+   },
+   "WLC_median": 664.8222114637992,
+   "phys_WLC_median_before_repair": 664.8222114637992,
+   "n_feasible": 30,
+   "slack_median": {
+    "overheat_h": -25.249999999999545,
+    "fglare": -0.008916083916083895,
+    "LCC": -239.14334216544603
+   },
+   "overheat_median": 1200.0833333333335,
+   "LCC_median": 465.6691788514861,
+   "E_net_median": 28.627054896210463,
+   "upfront_median": 42.8408276545665
+  },
+  "UA_penalty_pct": 0.11612343493290211,
+  "margin_to_constraint_scale": {
+   "overheat_h": 0.016535985339255453,
+   "LCC": 0.005151466363883069
+  }
+ },
+ "Xian": {
+  "limits": {
+   "fglare": 0.06287914139057396,
+   "overheat_h": 2458.4166666666665,
+   "LCC": 370.81365596747196
+  },
+  "margins90": {
+   "overheat_h": 132.92951474714755,
+   "fglare": 0.0005026170703742415,
+   "LCC": 1.9401881456403771,
+   "WLC": 23.666463006691174
+  },
+  "plain": {
+   "median_v": {
+    "ec": 0.0,
+    "g1": 92.8984,
+    "g2": 337.451,
+    "louvre": 1.0,
+    "hood": 0.886,
+    "roof_pv": 0.9723,
+    "bipv": 0.4988,
+    "wall_ins": 0.0214,
+    "roof_ins": 0.148,
+    "new_window": 0.0,
+    "m_al": 1.0,
+    "m_pv": 1.0,
+    "m_ins": 1.0
+   },
+   "WLC_median": 2437.0985686206654,
+   "phys_WLC_median_before_repair": 2437.0985686206654,
+   "n_feasible": 21,
+   "slack_median": {
+    "overheat_h": -48.33333333333303,
+    "fglare": -0.06287914139057396,
+    "LCC": -1.4508755768812023
+   },
+   "overheat_median": 2410.0833333333335,
+   "LCC_median": 369.36278039059073,
+   "E_net_median": 91.19311999712356,
+   "upfront_median": 43.115981476935104
+  },
+  "UA": {
+   "median_v": {
+    "ec": 0.0,
+    "g1": 199.5802,
+    "g2": 347.7694,
+    "louvre": 0.0,
+    "hood": 1.1566,
+    "roof_pv": 0.9724,
+    "bipv": 0.4671,
+    "wall_ins": 0.0054,
+    "roof_ins": 0.148,
+    "new_window": 0.0,
+    "m_al": 1.0,
+    "m_pv": 1.0,
+    "m_ins": 1.0
+   },
+   "WLC_median": 2546.8827833293735,
+   "phys_WLC_median_before_repair": 2546.8827833293735,
+   "n_feasible": 30,
+   "slack_median": {
+    "overheat_h": -244.56249999999955,
+    "fglare": -0.04071395240317312,
+    "LCC": -54.464622881759055
+   },
+   "overheat_median": 2213.854166666667,
+   "LCC_median": 316.3490330857129,
+   "E_net_median": 96.19309326261505,
+   "upfront_median": 40.40753853111725
+  },
+  "UA_penalty_pct": 4.504709662639672,
+  "margin_to_constraint_scale": {
+   "overheat_h": 0.05407119002629642,
+   "LCC": 0.0052322456695353525
+  }
+ }
+}
